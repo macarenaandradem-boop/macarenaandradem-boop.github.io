@@ -1,0 +1,4269 @@
+{
+  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
+  "data": {"name": "data-2995f43fdda93f77669c1fd6aa879f5f"},
+  "facet": {
+    "field": "region",
+    "sort": [
+      "Arica y Parinacota",
+      "Tarapacá",
+      "Antofagasta",
+      "Atacama",
+      "Coquimbo",
+      "Valparaíso",
+      "Metropolitana",
+      "O'Higgins",
+      "Maule",
+      "Ñuble",
+      "Biobío",
+      "La Araucanía",
+      "Los Ríos",
+      "Los Lagos",
+      "Aysén",
+      "Magallanes"
+    ],
+    "title": null,
+    "type": "nominal"
+  },
+  "spec": {
+    "mark": {"type": "line", "point": true, "strokeWidth": 1.8},
+    "encoding": {
+      "color": {
+        "field": "type",
+        "scale": {"scheme": {"name": "tealblues", "extent": [0.25, 1]}},
+        "sort": [
+          "Slight injuries",
+          "Less serious injuries",
+          "Serious injuries",
+          "Fatalities"
+        ],
+        "title": "Outcome",
+        "type": "nominal"
+      },
+      "tooltip": [
+        {"field": "region", "title": "Region", "type": "nominal"},
+        {"field": "anio", "title": "Year", "type": "ordinal"},
+        {"field": "type", "title": "Outcome", "type": "nominal"},
+        {
+          "field": "ciclistas",
+          "format": ",",
+          "title": "Cyclists",
+          "type": "quantitative"
+        }
+      ],
+      "x": {
+        "axis": {"labelAngle": 0, "values": [2012, 2018, 2023]},
+        "field": "anio",
+        "title": null,
+        "type": "ordinal"
+      },
+      "y": {"field": "ciclistas", "title": "Cyclists", "type": "quantitative"}
+    },
+    "height": 100,
+    "width": 150
+  },
+  "columns": 4,
+  "resolve": {"scale": {"y": "independent"}},
+  "title": {
+    "text": "Cyclists injured or killed in traffic accidents, by region, 2012–2023",
+    "subtitle": "Source: BCN, Estadísticas Territoriales. Ñuble appears from 2018. Each panel has its own vertical scale."
+  },
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-2995f43fdda93f77669c1fd6aa879f5f": [
+      {
+        "region": "Tarapacá",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 21
+      },
+      {
+        "region": "Atacama",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 67
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 195
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 150
+      },
+      {
+        "region": "Maule",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 327
+      },
+      {
+        "region": "Biobío",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 416
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 193
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 64
+      },
+      {
+        "region": "Aysén",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 894
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 62
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2012,
+        "type": "Slight injuries",
+        "ciclistas": 40
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 29
+      },
+      {
+        "region": "Atacama",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 25
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 61
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 215
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 214
+      },
+      {
+        "region": "Maule",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 405
+      },
+      {
+        "region": "Biobío",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 382
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 207
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 70
+      },
+      {
+        "region": "Aysén",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 18
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 15
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 937
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 69
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2013,
+        "type": "Slight injuries",
+        "ciclistas": 50
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 25
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 23
+      },
+      {
+        "region": "Atacama",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 25
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 63
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 125
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 278
+      },
+      {
+        "region": "Maule",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 366
+      },
+      {
+        "region": "Biobío",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 381
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 238
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 52
+      },
+      {
+        "region": "Aysén",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 808
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 79
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2014,
+        "type": "Slight injuries",
+        "ciclistas": 48
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 16
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 28
+      },
+      {
+        "region": "Atacama",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 25
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 36
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 164
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 210
+      },
+      {
+        "region": "Maule",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 414
+      },
+      {
+        "region": "Biobío",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 299
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 204
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 51
+      },
+      {
+        "region": "Aysén",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 793
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 60
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2015,
+        "type": "Slight injuries",
+        "ciclistas": 60
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 28
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 45
+      },
+      {
+        "region": "Atacama",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 26
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 45
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 161
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 195
+      },
+      {
+        "region": "Maule",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 352
+      },
+      {
+        "region": "Biobío",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 298
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 191
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 46
+      },
+      {
+        "region": "Aysén",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 21
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 15
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 865
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 63
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2016,
+        "type": "Slight injuries",
+        "ciclistas": 41
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 28
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 51
+      },
+      {
+        "region": "Atacama",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 14
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 73
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 159
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 231
+      },
+      {
+        "region": "Maule",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 321
+      },
+      {
+        "region": "Biobío",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 268
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 181
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 49
+      },
+      {
+        "region": "Aysén",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 15
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 880
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 70
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2017,
+        "type": "Slight injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 20
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 52
+      },
+      {
+        "region": "Atacama",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 70
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 185
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 285
+      },
+      {
+        "region": "Maule",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 323
+      },
+      {
+        "region": "Biobío",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 186
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 174
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 40
+      },
+      {
+        "region": "Aysén",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 870
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 77
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 33
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2018,
+        "type": "Slight injuries",
+        "ciclistas": 76
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 19
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 41
+      },
+      {
+        "region": "Atacama",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 31
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 78
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 200
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 265
+      },
+      {
+        "region": "Maule",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 344
+      },
+      {
+        "region": "Biobío",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 143
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 160
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 50
+      },
+      {
+        "region": "Aysén",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 827
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 58
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 35
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2019,
+        "type": "Slight injuries",
+        "ciclistas": 69
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 46
+      },
+      {
+        "region": "Atacama",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 59
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 130
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 180
+      },
+      {
+        "region": "Maule",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 263
+      },
+      {
+        "region": "Biobío",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 150
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 118
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 43
+      },
+      {
+        "region": "Aysén",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 506
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 44
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 20
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2020,
+        "type": "Slight injuries",
+        "ciclistas": 57
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 24
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "Atacama",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 60
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 138
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 207
+      },
+      {
+        "region": "Maule",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 227
+      },
+      {
+        "region": "Biobío",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 181
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 178
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 29
+      },
+      {
+        "region": "Aysén",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 561
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 45
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 32
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2021,
+        "type": "Slight injuries",
+        "ciclistas": 65
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 15
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 27
+      },
+      {
+        "region": "Atacama",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 63
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 116
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 209
+      },
+      {
+        "region": "Maule",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 230
+      },
+      {
+        "region": "Biobío",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 166
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 161
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 37
+      },
+      {
+        "region": "Aysén",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 485
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 48
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 33
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2022,
+        "type": "Slight injuries",
+        "ciclistas": 57
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 16
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 36
+      },
+      {
+        "region": "Atacama",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 21
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 51
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 119
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 145
+      },
+      {
+        "region": "Maule",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 217
+      },
+      {
+        "region": "Biobío",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 137
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 145
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "Aysén",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 408
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 46
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2023,
+        "type": "Slight injuries",
+        "ciclistas": 67
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Atacama",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 24
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 36
+      },
+      {
+        "region": "Maule",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 23
+      },
+      {
+        "region": "Biobío",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 51
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 24
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Aysén",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 97
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2012,
+        "type": "Less serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Atacama",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 20
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 27
+      },
+      {
+        "region": "Maule",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 55
+      },
+      {
+        "region": "Biobío",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 49
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 20
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Aysén",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 107
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2013,
+        "type": "Less serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Atacama",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 25
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "Maule",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 44
+      },
+      {
+        "region": "Biobío",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 34
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 20
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Aysén",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 79
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2014,
+        "type": "Less serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Atacama",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 17
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 24
+      },
+      {
+        "region": "Maule",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 42
+      },
+      {
+        "region": "Biobío",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 28
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Aysén",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 79
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2015,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Atacama",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 17
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 26
+      },
+      {
+        "region": "Maule",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 35
+      },
+      {
+        "region": "Biobío",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 31
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 17
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Aysén",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 117
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2016,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Atacama",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 34
+      },
+      {
+        "region": "Maule",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 33
+      },
+      {
+        "region": "Biobío",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 29
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Aysén",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 99
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2017,
+        "type": "Less serious injuries",
+        "ciclistas": 16
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Atacama",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 19
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 25
+      },
+      {
+        "region": "Maule",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 36
+      },
+      {
+        "region": "Biobío",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 19
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 16
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Aysén",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 98
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2018,
+        "type": "Less serious injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Atacama",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 22
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 36
+      },
+      {
+        "region": "Maule",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 55
+      },
+      {
+        "region": "Biobío",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 28
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 18
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Aysén",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 90
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2019,
+        "type": "Less serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Atacama",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 15
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 24
+      },
+      {
+        "region": "Maule",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 42
+      },
+      {
+        "region": "Biobío",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 21
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 17
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Aysén",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 71
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2020,
+        "type": "Less serious injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Atacama",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 18
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 27
+      },
+      {
+        "region": "Maule",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 42
+      },
+      {
+        "region": "Biobío",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 18
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 22
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Aysén",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 96
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2021,
+        "type": "Less serious injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Atacama",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 33
+      },
+      {
+        "region": "Maule",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 26
+      },
+      {
+        "region": "Biobío",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 14
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Aysén",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 78
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2022,
+        "type": "Less serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Atacama",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 16
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 19
+      },
+      {
+        "region": "Maule",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 36
+      },
+      {
+        "region": "Biobío",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 18
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Aysén",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 53
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2023,
+        "type": "Less serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Atacama",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 14
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 47
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 35
+      },
+      {
+        "region": "Maule",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 62
+      },
+      {
+        "region": "Biobío",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 89
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 43
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "Aysén",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 179
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2012,
+        "type": "Serious injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Atacama",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 46
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 53
+      },
+      {
+        "region": "Maule",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 67
+      },
+      {
+        "region": "Biobío",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 84
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 47
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 14
+      },
+      {
+        "region": "Aysén",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 186
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2013,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Atacama",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 21
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 37
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 56
+      },
+      {
+        "region": "Maule",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 76
+      },
+      {
+        "region": "Biobío",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 90
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 57
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 16
+      },
+      {
+        "region": "Aysén",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 204
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 18
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2014,
+        "type": "Serious injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Atacama",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 50
+      },
+      {
+        "region": "Maule",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 74
+      },
+      {
+        "region": "Biobío",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 76
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 48
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Aysén",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 192
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 18
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2015,
+        "type": "Serious injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Atacama",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 14
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 38
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 44
+      },
+      {
+        "region": "Maule",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 75
+      },
+      {
+        "region": "Biobío",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 80
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 45
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "Aysén",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 266
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 25
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2016,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Atacama",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 21
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 65
+      },
+      {
+        "region": "Maule",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 54
+      },
+      {
+        "region": "Biobío",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 64
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 37
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Aysén",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 242
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 14
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2017,
+        "type": "Serious injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "Atacama",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 15
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 29
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 64
+      },
+      {
+        "region": "Maule",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "Biobío",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 55
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 37
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Aysén",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 269
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 17
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2018,
+        "type": "Serious injuries",
+        "ciclistas": 25
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Atacama",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 25
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 38
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 69
+      },
+      {
+        "region": "Maule",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 53
+      },
+      {
+        "region": "Biobío",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 51
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 36
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Aysén",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 230
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 15
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2019,
+        "type": "Serious injuries",
+        "ciclistas": 23
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Atacama",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 17
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 42
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 62
+      },
+      {
+        "region": "Maule",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 45
+      },
+      {
+        "region": "Biobío",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 50
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 52
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 12
+      },
+      {
+        "region": "Aysén",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 3
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 6
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 184
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2020,
+        "type": "Serious injuries",
+        "ciclistas": 23
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Atacama",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 14
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 35
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 61
+      },
+      {
+        "region": "Maule",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 56
+      },
+      {
+        "region": "Biobío",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 37
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 49
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Aysén",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 5
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 198
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2021,
+        "type": "Serious injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 7
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Atacama",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 19
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 63
+      },
+      {
+        "region": "Maule",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 63
+      },
+      {
+        "region": "Biobío",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 43
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 43
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 15
+      },
+      {
+        "region": "Aysén",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 0
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 172
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 13
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2022,
+        "type": "Serious injuries",
+        "ciclistas": 22
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 4
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Atacama",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 8
+      },
+      {
+        "region": "Coquimbo",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 39
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 48
+      },
+      {
+        "region": "Maule",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 54
+      },
+      {
+        "region": "Biobío",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 35
+      },
+      {
+        "region": "La Araucanía",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 40
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 10
+      },
+      {
+        "region": "Aysén",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 1
+      },
+      {
+        "region": "Magallanes",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 2
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 138
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 9
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 11
+      },
+      {
+        "region": "Ñuble",
+        "anio": 2023,
+        "type": "Serious injuries",
+        "ciclistas": 18
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {"region": "Atacama", "anio": 2012, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Coquimbo",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 6
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 13
+      },
+      {"region": "Maule", "anio": 2012, "type": "Fatalities", "ciclistas": 18},
+      {"region": "Biobío", "anio": 2012, "type": "Fatalities", "ciclistas": 11},
+      {
+        "region": "La Araucanía",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {"region": "Aysén", "anio": 2012, "type": "Fatalities", "ciclistas": 2},
+      {
+        "region": "Magallanes",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 22
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 5
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2012,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {"region": "Atacama", "anio": 2013, "type": "Fatalities", "ciclistas": 1},
+      {
+        "region": "Coquimbo",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 7
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 23
+      },
+      {"region": "Maule", "anio": 2013, "type": "Fatalities", "ciclistas": 22},
+      {"region": "Biobío", "anio": 2013, "type": "Fatalities", "ciclistas": 12},
+      {
+        "region": "La Araucanía",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 10
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {"region": "Aysén", "anio": 2013, "type": "Fatalities", "ciclistas": 1},
+      {
+        "region": "Magallanes",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 43
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2013,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 4
+      },
+      {"region": "Atacama", "anio": 2014, "type": "Fatalities", "ciclistas": 1},
+      {
+        "region": "Coquimbo",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 4
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 8
+      },
+      {"region": "Maule", "anio": 2014, "type": "Fatalities", "ciclistas": 18},
+      {"region": "Biobío", "anio": 2014, "type": "Fatalities", "ciclistas": 16},
+      {
+        "region": "La Araucanía",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 9
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {"region": "Aysén", "anio": 2014, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 41
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2014,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {"region": "Atacama", "anio": 2015, "type": "Fatalities", "ciclistas": 3},
+      {
+        "region": "Coquimbo",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 5
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 21
+      },
+      {"region": "Maule", "anio": 2015, "type": "Fatalities", "ciclistas": 21},
+      {"region": "Biobío", "anio": 2015, "type": "Fatalities", "ciclistas": 16},
+      {
+        "region": "La Araucanía",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 12
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {"region": "Aysén", "anio": 2015, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 37
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 5
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2015,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {"region": "Atacama", "anio": 2016, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Coquimbo",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 4
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 6
+      },
+      {"region": "Maule", "anio": 2016, "type": "Fatalities", "ciclistas": 28},
+      {"region": "Biobío", "anio": 2016, "type": "Fatalities", "ciclistas": 14},
+      {
+        "region": "La Araucanía",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 4
+      },
+      {"region": "Aysén", "anio": 2016, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 31
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2016,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {"region": "Atacama", "anio": 2017, "type": "Fatalities", "ciclistas": 1},
+      {
+        "region": "Coquimbo",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 12
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 12
+      },
+      {"region": "Maule", "anio": 2017, "type": "Fatalities", "ciclistas": 20},
+      {"region": "Biobío", "anio": 2017, "type": "Fatalities", "ciclistas": 7},
+      {
+        "region": "La Araucanía",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 6
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {"region": "Aysén", "anio": 2017, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 27
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2017,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Tarapacá",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {"region": "Atacama", "anio": 2018, "type": "Fatalities", "ciclistas": 2},
+      {
+        "region": "Coquimbo",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 5
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 9
+      },
+      {"region": "Maule", "anio": 2018, "type": "Fatalities", "ciclistas": 14},
+      {"region": "Biobío", "anio": 2018, "type": "Fatalities", "ciclistas": 7},
+      {
+        "region": "La Araucanía",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 5
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {"region": "Aysén", "anio": 2018, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 27
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2018,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {"region": "Ñuble", "anio": 2018, "type": "Fatalities", "ciclistas": 5},
+      {
+        "region": "Tarapacá",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {"region": "Atacama", "anio": 2019, "type": "Fatalities", "ciclistas": 2},
+      {
+        "region": "Coquimbo",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 4
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 10
+      },
+      {"region": "Maule", "anio": 2019, "type": "Fatalities", "ciclistas": 15},
+      {"region": "Biobío", "anio": 2019, "type": "Fatalities", "ciclistas": 3},
+      {
+        "region": "La Araucanía",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 10
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 4
+      },
+      {"region": "Aysén", "anio": 2019, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 25
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2019,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {"region": "Ñuble", "anio": 2019, "type": "Fatalities", "ciclistas": 7},
+      {
+        "region": "Tarapacá",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {"region": "Atacama", "anio": 2020, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Coquimbo",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 6
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 13
+      },
+      {"region": "Maule", "anio": 2020, "type": "Fatalities", "ciclistas": 19},
+      {"region": "Biobío", "anio": 2020, "type": "Fatalities", "ciclistas": 8},
+      {
+        "region": "La Araucanía",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 7
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 4
+      },
+      {"region": "Aysén", "anio": 2020, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 36
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2020,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {"region": "Ñuble", "anio": 2020, "type": "Fatalities", "ciclistas": 9},
+      {
+        "region": "Tarapacá",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {"region": "Atacama", "anio": 2021, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Coquimbo",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 4
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 5
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 7
+      },
+      {"region": "Maule", "anio": 2021, "type": "Fatalities", "ciclistas": 21},
+      {"region": "Biobío", "anio": 2021, "type": "Fatalities", "ciclistas": 5},
+      {
+        "region": "La Araucanía",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {"region": "Aysén", "anio": 2021, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 20
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2021,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {"region": "Ñuble", "anio": 2021, "type": "Fatalities", "ciclistas": 2},
+      {
+        "region": "Tarapacá",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 3
+      },
+      {"region": "Atacama", "anio": 2022, "type": "Fatalities", "ciclistas": 1},
+      {
+        "region": "Coquimbo",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 11
+      },
+      {"region": "Maule", "anio": 2022, "type": "Fatalities", "ciclistas": 11},
+      {"region": "Biobío", "anio": 2022, "type": "Fatalities", "ciclistas": 7},
+      {
+        "region": "La Araucanía",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {"region": "Aysén", "anio": 2022, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 16
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2022,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {"region": "Ñuble", "anio": 2022, "type": "Fatalities", "ciclistas": 3},
+      {
+        "region": "Tarapacá",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 1
+      },
+      {
+        "region": "Antofagasta",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {"region": "Atacama", "anio": 2023, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Coquimbo",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Valparaíso",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 5
+      },
+      {
+        "region": "O'Higgins",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 6
+      },
+      {"region": "Maule", "anio": 2023, "type": "Fatalities", "ciclistas": 11},
+      {"region": "Biobío", "anio": 2023, "type": "Fatalities", "ciclistas": 4},
+      {
+        "region": "La Araucanía",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Los Lagos",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {"region": "Aysén", "anio": 2023, "type": "Fatalities", "ciclistas": 0},
+      {
+        "region": "Magallanes",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {
+        "region": "Metropolitana",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 11
+      },
+      {
+        "region": "Los Ríos",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 2
+      },
+      {
+        "region": "Arica y Parinacota",
+        "anio": 2023,
+        "type": "Fatalities",
+        "ciclistas": 0
+      },
+      {"region": "Ñuble", "anio": 2023, "type": "Fatalities", "ciclistas": 1}
+    ]
+  }
+}
