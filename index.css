@@ -202,3 +202,5 @@ img {
 .chart-btn:focus-visible { outline: 3px solid #f4b400; outline-offset: 2px; }
 
 .chart-panel[hidden] { display: none; }
+
+
