@@ -122,11 +122,10 @@ Through different visualisations, this project aims to identify the real possibi
         </div>
 
   
-        <h2>Let's try with buttons</h2>
        <div class="chart-switcher">
            <div class="chart-buttons" role="group" aria-label="Choose a chart">
-               <button type="button" class="chart-btn is-active" data-target="Location5" aria-pressed="true"> Chart name 1</button>
-               <button type="button" class="chart-btn" data-target="Location6" aria-pressed="false"> Chart name 2</button>
+               <button type="button" class="chart-btn is-active" data-target="Location5" aria-pressed="true"> Compare all outcomes</button>
+               <button type="button" class="chart-btn" data-target="Location6" aria-pressed="false"> Show per outcome </button>
           </div>
 
           <!-- vega-lite charts, rendered by VegaEmbed as you already do -->
@@ -180,20 +179,6 @@ Through different visualisations, this project aims to identify the real possibi
 
         vegaEmbed ('#Location6', figure_6_spec)
 
-window.addEventListener("load", () => {
-  const f = document.getElementById("Location5");
-  if (!f) { document.body.prepend("No existe #Location5"); return; }
-  if (typeof vegaEmbed === "undefined") {
-    f.textContent = "vegaEmbed no se cargó: revisa las etiquetas <script> de vega, vega-lite y vega-embed";
-    return;
-  }
-  vegaEmbed("#Location5", {
-    "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-    "data": {"values": [{"a": 1, "b": 2}, {"a": 2, "b": 3}, {"a": 3, "b": 5}]},
-    "mark": "line",
-    "encoding": {"x": {"field": "a", "type": "quantitative"}, "y": {"field": "b", "type": "quantitative"}}
-  }).catch(e => { f.textContent = "Error: " + e.message; });
-});
 
     </script>
 
