@@ -140,6 +140,20 @@ Through different visualisations, this project aims to identify the real possibi
     <!-- This is a script, it's a way to run JavaScript code on the page -->
     <script>
         // This is a comment in JavaScript - it's a different language to HTML and CSS
+        
+        const buttons = document.querySelectorAll(".chart-btn");
+        const panels = document.querySelectorAll(".chart-panel");
+        function showChart(id) {
+            panels.forEach(p => { p.hidden = (p.id !== id); });
+            buttons.forEach(b => {
+              const on = b.dataset.target === id;
+              b.classList.toggle("is-active", on);
+              b.setAttribute("aria-pressed", on);
+            });
+          }
+        
+          buttons.forEach(b => b.addEventListener("click", () => showChart(b.dataset.target)));
+
 
         let figure_1_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/kilometres.json"; // We're storing the URL of the graph we want to display in a variable
         // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
@@ -169,20 +183,6 @@ Through different visualisations, this project aims to identify the real possibi
         vegaEmbed ('#Location6', figure_6_spec)
 
         //button for charts
-        
-        const buttons = document.querySelectorAll(".chart-btn");
-        const panels = document.querySelectorAll(".chart-panel");
-        function showChart(id) {
-            panels.forEach(p => { p.hidden = (p.id !== id); });
-            buttons.forEach(b => {
-              const on = b.dataset.target === id;
-              b.classList.toggle("is-active", on);
-              b.setAttribute("aria-pressed", on);
-            });
-          }
-        
-          buttons.forEach(b => b.addEventListener("click", () => showChart(b.dataset.target)));
-
 
 
     </script>
