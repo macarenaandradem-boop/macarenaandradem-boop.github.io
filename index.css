@@ -186,29 +186,19 @@ img {
 /*Chart buttons*/
 
 
-(function () {
-  function init() {
-    const root = document.querySelector(".chart-switcher");
-    if (!root) { console.error("No encuentro .chart-switcher en la página"); return; }
+.chart-buttons { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
 
-    const buttons = root.querySelectorAll(".chart-btn");
-    const panels = root.querySelectorAll(".chart-panel");
+.chart-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #2f7f9e;
+  border-radius: 999px;
+  background: #fff;
+  color: #2f7f9e;
+  font: inherit;
+  cursor: pointer;
+}
+.chart-btn:hover { background: #eaf4f8; }
+.chart-btn.is-active { background: #2f7f9e; color: #fff; }
+.chart-btn:focus-visible { outline: 3px solid #f4b400; outline-offset: 2px; }
 
-    function showChart(id) {
-      panels.forEach(p => { p.hidden = (p.id !== id); });
-      buttons.forEach(b => {
-        const on = b.dataset.target === id;
-        b.classList.toggle("is-active", on);
-        b.setAttribute("aria-pressed", on);
-      });
-    }
-
-    root.addEventListener("click", e => {
-      const b = e.target.closest(".chart-btn");
-      if (b) showChart(b.dataset.target);
-    });
-  }
-
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
-  else init();
-})();
+.chart-panel[hidden] { display: none; }
