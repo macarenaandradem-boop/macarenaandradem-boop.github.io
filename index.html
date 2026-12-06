@@ -124,7 +124,22 @@ Through different visualisations, this project aims to identify the real possibi
 
         <!-- This element will contain our vega-lite chart -->
         <figure id="Location5"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+        <figure id="Location6"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
 
+        <div class="chart-switcher">
+            <div class="chart-buttons" role="group" aria-label="Choose a chart">
+                <button type="button" class="chart-btn is-active" data-target="Location5" aria-pressed="true">
+                    Same time
+                </button>
+                <button type="button" class="chart-btn" data-target="Location6" aria-pressed="false">
+                    Dropdown
+                </button>
+        </div>
+
+  <!-- vega-lite charts, rendered by VegaEmbed as you already do -->
+  <figure id="Location5" class="chart-panel"></figure>
+  <figure id="Location6" class="chart-panel" hidden></figure>
+</div>
     </section>
     <!-- This is a script, it's a way to run JavaScript code on the page -->
     <script>
@@ -149,9 +164,27 @@ Through different visualisations, this project aims to identify the real possibi
 
         vegaEmbed ('#Location4', figure_4_spec)
 
-        let figure_5_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/visualization.vl%20(3).json"
+        let figure_5_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/Region_injuries.json"
 
         vegaEmbed ('#Location5', figure_5_spec)
+
+        let figure_6_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/Region_injuries_dropdown.json"
+
+        vegaEmbed ('#Location6', figure_6_spec)
+
+        //button for charts
+        const buttons = document.querySelectorAll(".chart-btn");
+        const panels = document.querySelectorAll(".chart-panel");
+        function showChart(id) {
+            panels.forEach(p => { p.hidden = (p.id !== id); });
+            buttons.forEach(b => {
+                const on = b.dataset.target === id;
+                b.classList.toggle("is-active", on);
+                b.setAttribute("aria-pressed", on);
+            });
+        }
+        buttons.forEach(b => b.addEventListener("click", () => showChart(b.dataset.target)));
+
 
     </script>
 
