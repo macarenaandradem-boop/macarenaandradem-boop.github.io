@@ -181,7 +181,8 @@ Through different visualisations, this project aims to identify the real possibi
         let figure_6_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/Region_injuries_dropdown.json"
 
         vegaEmbed ('#Location6', figure_6_spec)
-
+vegaEmbed("#Location5", tuEspecificacion)
+  .catch(e => { document.getElementById("Location5").textContent = "Error: " + e.message; });
         //button for charts
 
 
