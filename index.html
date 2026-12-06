@@ -168,17 +168,34 @@ Through different visualisations, this project aims to identify the real possibi
         vegaEmbed ('#Location6', figure_6_spec)
 
         //button for charts
-        const buttons = document.querySelectorAll(".chart-btn");
-        const panels = document.querySelectorAll(".chart-panel");
-        function showChart(id) {
-            panels.forEach(p => { p.hidden = (p.id !== id); });
-            buttons.forEach(b => {
+
+        (function () {
+          function init() {
+            const root = document.querySelector(".chart-switcher");
+            if (!root) { console.error("No encuentro .chart-switcher en la página"); return; }
+        
+            const buttons = root.querySelectorAll(".chart-btn");
+            const panels = root.querySelectorAll(".chart-panel");
+        
+            function showChart(id) {
+              panels.forEach(p => { p.hidden = (p.id !== id); });
+              buttons.forEach(b => {
                 const on = b.dataset.target === id;
                 b.classList.toggle("is-active", on);
                 b.setAttribute("aria-pressed", on);
+              });
+            }
+        
+            root.addEventListener("click", e => {
+              const b = e.target.closest(".chart-btn");
+              if (b) showChart(b.dataset.target);
             });
-        }
-        buttons.forEach(b => b.addEventListener("click", () => showChart(b.dataset.target)));
+          }
+        
+          if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+          else init();
+        })();
+
 
 
     </script>
