@@ -185,7 +185,7 @@ img {
 }
 /*Chart buttons*/
 
-<script>
+
 (function () {
   function init() {
     const root = document.querySelector(".chart-switcher");
@@ -212,4 +212,3 @@ img {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
-</script>
