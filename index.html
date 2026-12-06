@@ -125,20 +125,16 @@ Through different visualisations, this project aims to identify the real possibi
         <figure id="Location6"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
         
         <h2>Let's try with buttons</h2>
-        <div class="chart-switcher">
-            <div class="chart-buttons" role="group" aria-label="Choose a chart">
-                <button type="button" class="chart-btn is-active" data-target="Location5" aria-pressed="true">
-                    Same time
-                </button>
-                <button type="button" class="chart-btn" data-target="Location6" aria-pressed="false">
-                    Dropdown
-                </button>
-                <figure id="Location5" class="chart-panel" hidden></figure>
-                <figure id="Location6" class="chart-panel"></figure>
-            </div>
+       <div class="chart-switcher">
+           <div class="chart-buttons" role="group" aria-label="Choose a chart">
+               <button type="button" class="chart-btn is-active" data-target="Location5" aria-pressed="true"> Chart name 1</button>
+               <button type="button" class="chart-btn" data-target="Location6" aria-pressed="false"> Chart name 2</button>
+          </div>
 
-            
-        </div>
+          <!-- vega-lite charts, rendered by VegaEmbed as you already do -->
+          <figure id="Location5" class="chart-panel"></figure>
+          <figure id="Location6" class="chart-panel" hidden></figure>
+       </div>
 
     </section>
     <!-- This is a script, it's a way to run JavaScript code on the page -->
@@ -173,33 +169,19 @@ Through different visualisations, this project aims to identify the real possibi
         vegaEmbed ('#Location6', figure_6_spec)
 
         //button for charts
-
-        (function () {
-          function init() {
-            const root = document.querySelector(".chart-switcher");
-            if (!root) { console.error("No encuentro .chart-switcher en la página"); return; }
         
-            const buttons = root.querySelectorAll(".chart-btn");
-            const panels = root.querySelectorAll(".chart-panel");
-        
-            function showChart(id) {
-              panels.forEach(p => { p.hidden = (p.id !== id); });
-              buttons.forEach(b => {
-                const on = b.dataset.target === id;
-                b.classList.toggle("is-active", on);
-                b.setAttribute("aria-pressed", on);
-              });
-            }
-        
-            root.addEventListener("click", e => {
-              const b = e.target.closest(".chart-btn");
-              if (b) showChart(b.dataset.target);
+        const buttons = document.querySelectorAll(".chart-btn");
+        const panels = document.querySelectorAll(".chart-panel");
+        function showChart(id) {
+            panels.forEach(p => { p.hidden = (p.id !== id); });
+            buttons.forEach(b => {
+              const on = b.dataset.target === id;
+              b.classList.toggle("is-active", on);
+              b.setAttribute("aria-pressed", on);
             });
           }
         
-          if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
-          else init();
-        })();
+          buttons.forEach(b => b.addEventListener("click", () => showChart(b.dataset.target)));
 
 
 
