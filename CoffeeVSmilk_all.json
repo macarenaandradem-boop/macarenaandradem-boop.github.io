@@ -1,0 +1,329 @@
+{
+  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
+  "layer": [
+    {
+      "mark": {"type": "area", "opacity": 0.15},
+      "encoding": {
+        "color": {
+          "condition": {
+            "param": "param_345f64f0bf878909",
+            "field": "canon",
+            "title": "Product",
+            "type": "nominal"
+          },
+          "value": "lightgray"
+        },
+        "x": {
+          "axis": {"labelAngle": 0},
+          "field": "year",
+          "title": "Year",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "p_min",
+          "stack": null,
+          "title": "Price (£)",
+          "type": "quantitative"
+        },
+        "y2": {"field": "p_max"}
+      }
+    },
+    {
+      "mark": {"type": "line", "point": {"size": 100}, "strokeWidth": 3},
+      "encoding": {
+        "color": {
+          "condition": {
+            "param": "param_345f64f0bf878909",
+            "field": "canon",
+            "title": "Product",
+            "type": "nominal"
+          },
+          "value": "lightgray"
+        },
+        "tooltip": [
+          {"field": "canon", "title": "Product", "type": "nominal"},
+          {"field": "year", "title": "Year", "type": "ordinal"},
+          {
+            "field": "price",
+            "format": ".2f",
+            "title": "Mean price",
+            "type": "quantitative"
+          },
+          {
+            "field": "p_min",
+            "format": ".2f",
+            "title": "P10",
+            "type": "quantitative"
+          },
+          {
+            "field": "p_max",
+            "format": ".2f",
+            "title": "P90",
+            "type": "quantitative"
+          },
+          {
+            "field": "n_venues",
+            "title": "Number of venues",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "axis": {"labelAngle": 0},
+          "field": "year",
+          "title": "Year",
+          "type": "ordinal"
+        },
+        "y": {"field": "price", "type": "quantitative"}
+      },
+      "name": "view_52b51583495ca5d1_1"
+    }
+  ],
+  "data": {"name": "data-a1d6b07ee6309f9ee20ba606e63380ae"},
+  "height": 350,
+  "params": [
+    {
+      "name": "param_345f64f0bf878909",
+      "select": {
+        "type": "point",
+        "clear": "mouseout",
+        "fields": ["canon"],
+        "on": "mouseover"
+      },
+      "views": ["view_52b51583495ca5d1_1"]
+    }
+  ],
+  "title": {
+    "text": "Mean price of coffe versus milk. All venues. 2019 to 2025",
+    "subtitle": "Source: LSE Growth Lab, AutoCPI (menu photos) and Consumer price inflation time series (MM23)"
+  },
+  "width": 650,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-a1d6b07ee6309f9ee20ba606e63380ae": [
+      {
+        "canon": "cappuccino",
+        "year": 2019,
+        "price": 2.5278957804319884,
+        "p_min": 1.8,
+        "p_max": 3.1,
+        "n_venues": 1519
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2020,
+        "price": 2.5856789955418784,
+        "p_min": 1.9,
+        "p_max": 3.2,
+        "n_venues": 1207
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2021,
+        "price": 2.676647648492439,
+        "p_min": 2,
+        "p_max": 3.2,
+        "n_venues": 1813
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2022,
+        "price": 2.8549411904373074,
+        "p_min": 2.2,
+        "p_max": 3.45,
+        "n_venues": 3026
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2023,
+        "price": 3.07407313833827,
+        "p_min": 2.4,
+        "p_max": 3.65,
+        "n_venues": 4180
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2024,
+        "price": 3.237767075541418,
+        "p_min": 2.5,
+        "p_max": 3.9,
+        "n_venues": 4940
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2025,
+        "price": 3.439857157379382,
+        "p_min": 2.656666666666668,
+        "p_max": 4,
+        "n_venues": 6425
+      },
+      {
+        "canon": "flat white",
+        "year": 2019,
+        "price": 2.6178647198629896,
+        "p_min": 2,
+        "p_max": 3.05,
+        "n_venues": 867
+      },
+      {
+        "canon": "flat white",
+        "year": 2020,
+        "price": 2.703567674113009,
+        "p_min": 2.2,
+        "p_max": 3.15,
+        "n_venues": 761
+      },
+      {
+        "canon": "flat white",
+        "year": 2021,
+        "price": 2.7381082677165356,
+        "p_min": 2.3,
+        "p_max": 3.15,
+        "n_venues": 1270
+      },
+      {
+        "canon": "flat white",
+        "year": 2022,
+        "price": 2.923062696010457,
+        "p_min": 2.4,
+        "p_max": 3.4,
+        "n_venues": 2211
+      },
+      {
+        "canon": "flat white",
+        "year": 2023,
+        "price": 3.1202099966542396,
+        "p_min": 2.5,
+        "p_max": 3.6,
+        "n_venues": 3170
+      },
+      {
+        "canon": "flat white",
+        "year": 2024,
+        "price": 3.2733368873399056,
+        "p_min": 2.7,
+        "p_max": 3.8,
+        "n_venues": 3893
+      },
+      {
+        "canon": "flat white",
+        "year": 2025,
+        "price": 3.4820736054681465,
+        "p_min": 2.9,
+        "p_max": 4,
+        "n_venues": 5239
+      },
+      {
+        "canon": "latte",
+        "year": 2019,
+        "price": 2.6994634869136274,
+        "p_min": 1.9,
+        "p_max": 3.3723376623376624,
+        "n_venues": 1494
+      },
+      {
+        "canon": "latte",
+        "year": 2020,
+        "price": 2.706999504976869,
+        "p_min": 1.95,
+        "p_max": 3.4291666666666667,
+        "n_venues": 1226
+      },
+      {
+        "canon": "latte",
+        "year": 2021,
+        "price": 2.8273351078547337,
+        "p_min": 2,
+        "p_max": 3.5,
+        "n_venues": 1874
+      },
+      {
+        "canon": "latte",
+        "year": 2022,
+        "price": 3.05667227606968,
+        "p_min": 2.3,
+        "p_max": 3.75,
+        "n_venues": 3187
+      },
+      {
+        "canon": "latte",
+        "year": 2023,
+        "price": 3.270908556863011,
+        "p_min": 2.5,
+        "p_max": 4,
+        "n_venues": 4407
+      },
+      {
+        "canon": "latte",
+        "year": 2024,
+        "price": 3.465282964281621,
+        "p_min": 2.5,
+        "p_max": 4.252727272727274,
+        "n_venues": 5325
+      },
+      {
+        "canon": "latte",
+        "year": 2025,
+        "price": 3.7191595802539017,
+        "p_min": 2.8,
+        "p_max": 4.569147727272728,
+        "n_venues": 7020
+      },
+      {
+        "canon": "milk (pint)",
+        "year": 2019,
+        "price": 0.44083333333333335,
+        "p_min": 0.44083333333333335,
+        "p_max": 0.44083333333333335,
+        "n_venues": null
+      },
+      {
+        "canon": "milk (pint)",
+        "year": 2020,
+        "price": 0.43083333333333335,
+        "p_min": 0.43083333333333335,
+        "p_max": 0.43083333333333335,
+        "n_venues": null
+      },
+      {
+        "canon": "milk (pint)",
+        "year": 2021,
+        "price": 0.42916666666666664,
+        "p_min": 0.42916666666666664,
+        "p_max": 0.42916666666666664,
+        "n_venues": null
+      },
+      {
+        "canon": "milk (pint)",
+        "year": 2022,
+        "price": 0.5725,
+        "p_min": 0.5725,
+        "p_max": 0.5725,
+        "n_venues": null
+      },
+      {
+        "canon": "milk (pint)",
+        "year": 2023,
+        "price": 0.6716666666666667,
+        "p_min": 0.6716666666666667,
+        "p_max": 0.6716666666666667,
+        "n_venues": null
+      },
+      {
+        "canon": "milk (pint)",
+        "year": 2024,
+        "price": 0.6508333333333333,
+        "p_min": 0.6508333333333333,
+        "p_max": 0.6508333333333333,
+        "n_venues": null
+      },
+      {
+        "canon": "milk (pint)",
+        "year": 2025,
+        "price": 0.65,
+        "p_min": 0.65,
+        "p_max": 0.65,
+        "n_venues": null
+      }
+    ]
+  }
+}
