@@ -28,7 +28,7 @@ NAV BAR
   +++++++++++++++++++++++++++++++++++++++ */
 .navbar {
   display: flex;
-  height: 5vh;
+  height: 4vh;
   justify-content: space-between;
   align-items: center;
   background-color: #333;
@@ -56,7 +56,7 @@ NAV BAR
    +++++++++++++++++++++++++++++++++++++++ */
 
   .hero {
-    height: 80vh;
+    height: 75vh;
     background-image: url('238A9884.jpg');
     background-size: cover;
     background-position: center;
@@ -165,7 +165,7 @@ section {
 /* Links */
 /* We want the links to be a little more visible  and a different color */
 a {
-  color: #065f46;
+  color: #8be8ce;
   text-decoration: none;
 }
 
