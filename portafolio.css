@@ -181,3 +181,24 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+/*Chart buttons*/
+
+.chart-buttons { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
+
+.chart-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #2f7f9e;
+  border-radius: 999px;
+  background: #fff;
+  color: #2f7f9e;
+  font: inherit;
+  cursor: pointer;
+}
+.chart-btn:hover { background: #eaf4f8; }
+.chart-btn.is-active { background: #2f7f9e; color: #fff; }
+.chart-btn:focus-visible { outline: 3px solid #f4b400; outline-offset: 2px; }
+
+.chart-panel[hidden] { display: none; }  
+
+.chart-panel[hidden] { display: none; }
