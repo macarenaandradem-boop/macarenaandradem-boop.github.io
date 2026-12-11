@@ -29,7 +29,7 @@ GRID CONFIGURATION
    +++++++++++++++++++++++++++++++++++++++ */
 
   .hero {
-    height: 70vh;
+    height: 100vh;
     background-image: url('238A9884.jpg');
     background-size: cover;
     background-position: center;
