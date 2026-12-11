@@ -1,0 +1,1635 @@
+{
+  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
+  "data": {"name": "data-623e923b0e96caaa95e026e3dcbe9d22"},
+  "facet": {
+    "field": "vtype",
+    "header": {"labelFontSize": 13, "labelFontWeight": "bold"},
+    "sort": [
+      "Cafe & coffee",
+      "Restaurant",
+      "Takeaway & fast food",
+      "Other",
+      "Bakery & dessert",
+      "Pub & bar"
+    ],
+    "title": null,
+    "type": "nominal"
+  },
+  "spec": {
+    "layer": [
+      {
+        "mark": {"type": "area", "opacity": 0.15},
+        "encoding": {
+          "color": {
+            "condition": {
+              "param": "param_345f64f0bf878909",
+              "field": "canon",
+              "title": "Product",
+              "type": "nominal"
+            },
+            "value": "lightgray"
+          },
+          "x": {
+            "axis": {"labelAngle": -45},
+            "field": "year",
+            "title": "Year",
+            "type": "ordinal"
+          },
+          "y": {
+            "field": "p_min",
+            "stack": null,
+            "title": "Price (£)",
+            "type": "quantitative"
+          },
+          "y2": {"field": "p_max"}
+        }
+      },
+      {
+        "mark": {"type": "line", "point": {"size": 60}, "strokeWidth": 2.5},
+        "encoding": {
+          "color": {
+            "condition": {
+              "param": "param_345f64f0bf878909",
+              "field": "canon",
+              "title": "Product",
+              "type": "nominal"
+            },
+            "value": "lightgray"
+          },
+          "tooltip": [
+            {"field": "vtype", "title": "Venue type", "type": "nominal"},
+            {"field": "canon", "title": "Product", "type": "nominal"},
+            {"field": "year", "title": "Year", "type": "ordinal"},
+            {
+              "field": "price",
+              "format": ".2f",
+              "title": "Mean price",
+              "type": "quantitative"
+            },
+            {
+              "field": "p_min",
+              "format": ".2f",
+              "title": "P10",
+              "type": "quantitative"
+            },
+            {
+              "field": "p_max",
+              "format": ".2f",
+              "title": "P90",
+              "type": "quantitative"
+            },
+            {
+              "field": "n_venues",
+              "title": "Number of venues",
+              "type": "quantitative"
+            }
+          ],
+          "x": {
+            "axis": {"labelAngle": -45},
+            "field": "year",
+            "title": "Year",
+            "type": "ordinal"
+          },
+          "y": {"field": "price", "type": "quantitative"}
+        },
+        "name": "view_54834856c1577700_1"
+      }
+    ],
+    "height": 190,
+    "width": 230
+  },
+  "columns": 3,
+  "params": [
+    {
+      "name": "param_345f64f0bf878909",
+      "select": {
+        "type": "point",
+        "clear": "mouseout",
+        "fields": ["canon"],
+        "on": "mouseover"
+      },
+      "views": ["view_54834856c1577700_1"]
+    }
+  ],
+  "title": {
+    "text": "Mean price of coffee and milk by venue type: 2019 to 2025",
+    "subtitle": "Source: LSE Growth Lab, AutoCPI (menu photos) and ONS - Consumer price inflation time series (MM23)."
+  },
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-623e923b0e96caaa95e026e3dcbe9d22": [
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "cappuccino",
+        "year": 2019,
+        "price": 2.694619341563786,
+        "p_min": 2,
+        "p_max": 3.2,
+        "n_venues": 108
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "cappuccino",
+        "year": 2020,
+        "price": 2.673055555555556,
+        "p_min": 1.9,
+        "p_max": 3.2,
+        "n_venues": 66
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "cappuccino",
+        "year": 2021,
+        "price": 2.7333792958423455,
+        "p_min": 2.05,
+        "p_max": 3.2,
+        "n_venues": 146
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "cappuccino",
+        "year": 2022,
+        "price": 2.865055393586006,
+        "p_min": 2.27,
+        "p_max": 3.45,
+        "n_venues": 245
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "cappuccino",
+        "year": 2023,
+        "price": 3.1516749179909116,
+        "p_min": 2.5,
+        "p_max": 3.7,
+        "n_venues": 322
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "cappuccino",
+        "year": 2024,
+        "price": 3.240980100179053,
+        "p_min": 2.5,
+        "p_max": 3.7741666666666673,
+        "n_venues": 382
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "cappuccino",
+        "year": 2025,
+        "price": 3.5164596535190227,
+        "p_min": 2.8,
+        "p_max": 4.15,
+        "n_venues": 539
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "flat white",
+        "year": 2019,
+        "price": 2.6843776371308015,
+        "p_min": 2.29,
+        "p_max": 3.0100000000000002,
+        "n_venues": 79
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "flat white",
+        "year": 2020,
+        "price": 2.6939236111111113,
+        "p_min": 2.2849999999999997,
+        "p_max": 3,
+        "n_venues": 48
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "flat white",
+        "year": 2021,
+        "price": 2.7176005747126437,
+        "p_min": 2.2874999999999996,
+        "p_max": 3.1500000000000004,
+        "n_venues": 116
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "flat white",
+        "year": 2022,
+        "price": 2.903019323671497,
+        "p_min": 2.38,
+        "p_max": 3.37,
+        "n_venues": 207
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "flat white",
+        "year": 2023,
+        "price": 3.1384123711340206,
+        "p_min": 2.5,
+        "p_max": 3.6,
+        "n_venues": 291
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "flat white",
+        "year": 2024,
+        "price": 3.284000625676407,
+        "p_min": 2.7,
+        "p_max": 3.8,
+        "n_venues": 320
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "flat white",
+        "year": 2025,
+        "price": 3.5090981470271725,
+        "p_min": 2.9,
+        "p_max": 4,
+        "n_venues": 472
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "latte",
+        "year": 2019,
+        "price": 2.8768453602176653,
+        "p_min": 2.18,
+        "p_max": 3.62,
+        "n_venues": 119
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "latte",
+        "year": 2020,
+        "price": 2.88754305200341,
+        "p_min": 2.02,
+        "p_max": 3.8300000000000005,
+        "n_venues": 85
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "latte",
+        "year": 2021,
+        "price": 2.963652064907345,
+        "p_min": 2,
+        "p_max": 4,
+        "n_venues": 170
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "latte",
+        "year": 2022,
+        "price": 3.2211135810627436,
+        "p_min": 2.4,
+        "p_max": 4.2725,
+        "n_venues": 286
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "latte",
+        "year": 2023,
+        "price": 3.542317453701375,
+        "p_min": 2.5,
+        "p_max": 4.75,
+        "n_venues": 412
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "latte",
+        "year": 2024,
+        "price": 3.6568172607261586,
+        "p_min": 2.7,
+        "p_max": 4.8,
+        "n_venues": 454
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "latte",
+        "year": 2025,
+        "price": 4.0451019501493874,
+        "p_min": 2.99,
+        "p_max": 5.366666666666666,
+        "n_venues": 638
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "cappuccino",
+        "year": 2019,
+        "price": 2.5381208847736625,
+        "p_min": 1.9,
+        "p_max": 3.0275000000000003,
+        "n_venues": 540
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "cappuccino",
+        "year": 2020,
+        "price": 2.530594440245234,
+        "p_min": 1.9,
+        "p_max": 3.1,
+        "n_venues": 567
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "cappuccino",
+        "year": 2021,
+        "price": 2.682567924636682,
+        "p_min": 2,
+        "p_max": 3.175,
+        "n_venues": 829
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "cappuccino",
+        "year": 2022,
+        "price": 2.842684278970151,
+        "p_min": 2.2,
+        "p_max": 3.366666666666667,
+        "n_venues": 1359
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "cappuccino",
+        "year": 2023,
+        "price": 3.060118056477719,
+        "p_min": 2.4925,
+        "p_max": 3.6,
+        "n_venues": 1956
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "cappuccino",
+        "year": 2024,
+        "price": 3.227079488981221,
+        "p_min": 2.5,
+        "p_max": 3.8,
+        "n_venues": 2338
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "cappuccino",
+        "year": 2025,
+        "price": 3.4402701866336014,
+        "p_min": 2.8,
+        "p_max": 4,
+        "n_venues": 3075
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "flat white",
+        "year": 2019,
+        "price": 2.6959983700081502,
+        "p_min": 2.2,
+        "p_max": 3,
+        "n_venues": 409
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "flat white",
+        "year": 2020,
+        "price": 2.681253012048193,
+        "p_min": 2.2,
+        "p_max": 3.0770000000000013,
+        "n_venues": 415
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "flat white",
+        "year": 2021,
+        "price": 2.7574080793420417,
+        "p_min": 2.3,
+        "p_max": 3.1,
+        "n_venues": 689
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "flat white",
+        "year": 2022,
+        "price": 2.924623863219061,
+        "p_min": 2.5,
+        "p_max": 3.35,
+        "n_venues": 1187
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "flat white",
+        "year": 2023,
+        "price": 3.115438849947384,
+        "p_min": 2.6,
+        "p_max": 3.55,
+        "n_venues": 1699
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "flat white",
+        "year": 2024,
+        "price": 3.270681097367586,
+        "p_min": 2.75,
+        "p_max": 3.8,
+        "n_venues": 2102
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "flat white",
+        "year": 2025,
+        "price": 3.472240831203358,
+        "p_min": 2.95,
+        "p_max": 3.95,
+        "n_venues": 2842
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "latte",
+        "year": 2019,
+        "price": 2.7317941393000065,
+        "p_min": 2,
+        "p_max": 3.3352380952380956,
+        "n_venues": 589
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "latte",
+        "year": 2020,
+        "price": 2.7340445800795066,
+        "p_min": 2,
+        "p_max": 3.4000000000000004,
+        "n_venues": 576
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "latte",
+        "year": 2021,
+        "price": 2.8577193952431794,
+        "p_min": 2.2,
+        "p_max": 3.475,
+        "n_venues": 899
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "latte",
+        "year": 2022,
+        "price": 3.0499407242414804,
+        "p_min": 2.375,
+        "p_max": 3.6795,
+        "n_venues": 1492
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "latte",
+        "year": 2023,
+        "price": 3.27212946723681,
+        "p_min": 2.5,
+        "p_max": 3.9717857142857147,
+        "n_venues": 2110
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "latte",
+        "year": 2024,
+        "price": 3.4654819797395633,
+        "p_min": 2.660000000000001,
+        "p_max": 4.175,
+        "n_venues": 2585
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "latte",
+        "year": 2025,
+        "price": 3.7180638238731465,
+        "p_min": 2.9,
+        "p_max": 4.5,
+        "n_venues": 3481
+      },
+      {
+        "vtype": "Other",
+        "canon": "cappuccino",
+        "year": 2019,
+        "price": 2.5645768229166666,
+        "p_min": 2,
+        "p_max": 3.0499999999999994,
+        "n_venues": 128
+      },
+      {
+        "vtype": "Other",
+        "canon": "cappuccino",
+        "year": 2020,
+        "price": 2.656205673758865,
+        "p_min": 1.965,
+        "p_max": 3,
+        "n_venues": 94
+      },
+      {
+        "vtype": "Other",
+        "canon": "cappuccino",
+        "year": 2021,
+        "price": 2.719748774509804,
+        "p_min": 2.05,
+        "p_max": 3.325,
+        "n_venues": 136
+      },
+      {
+        "vtype": "Other",
+        "canon": "cappuccino",
+        "year": 2022,
+        "price": 2.856863069016153,
+        "p_min": 2.36,
+        "p_max": 3.37,
+        "n_venues": 227
+      },
+      {
+        "vtype": "Other",
+        "canon": "cappuccino",
+        "year": 2023,
+        "price": 3.0464814814814813,
+        "p_min": 2.4,
+        "p_max": 3.6,
+        "n_venues": 288
+      },
+      {
+        "vtype": "Other",
+        "canon": "cappuccino",
+        "year": 2024,
+        "price": 3.249335166384659,
+        "p_min": 2.5,
+        "p_max": 3.9,
+        "n_venues": 394
+      },
+      {
+        "vtype": "Other",
+        "canon": "cappuccino",
+        "year": 2025,
+        "price": 3.3917576041242707,
+        "p_min": 2.745,
+        "p_max": 4,
+        "n_venues": 450
+      },
+      {
+        "vtype": "Other",
+        "canon": "flat white",
+        "year": 2019,
+        "price": 2.6182999999999996,
+        "p_min": 2.1,
+        "p_max": 3.0250000000000004,
+        "n_venues": 50
+      },
+      {
+        "vtype": "Other",
+        "canon": "flat white",
+        "year": 2020,
+        "price": 2.778974358974359,
+        "p_min": 2.16,
+        "p_max": 3.5,
+        "n_venues": 39
+      },
+      {
+        "vtype": "Other",
+        "canon": "flat white",
+        "year": 2021,
+        "price": 2.7496019900497513,
+        "p_min": 2.4,
+        "p_max": 3,
+        "n_venues": 67
+      },
+      {
+        "vtype": "Other",
+        "canon": "flat white",
+        "year": 2022,
+        "price": 3.0236515151515153,
+        "p_min": 2.5,
+        "p_max": 3.4050000000000002,
+        "n_venues": 110
+      },
+      {
+        "vtype": "Other",
+        "canon": "flat white",
+        "year": 2023,
+        "price": 3.0732855626326963,
+        "p_min": 2.5,
+        "p_max": 3.5,
+        "n_venues": 157
+      },
+      {
+        "vtype": "Other",
+        "canon": "flat white",
+        "year": 2024,
+        "price": 3.2027088708393054,
+        "p_min": 2.6975000000000002,
+        "p_max": 3.6723076923076925,
+        "n_venues": 230
+      },
+      {
+        "vtype": "Other",
+        "canon": "flat white",
+        "year": 2025,
+        "price": 3.4537248291777907,
+        "p_min": 2.9,
+        "p_max": 3.95,
+        "n_venues": 287
+      },
+      {
+        "vtype": "Other",
+        "canon": "latte",
+        "year": 2019,
+        "price": 2.6042010218463707,
+        "p_min": 1.99,
+        "p_max": 3.2525,
+        "n_venues": 129
+      },
+      {
+        "vtype": "Other",
+        "canon": "latte",
+        "year": 2020,
+        "price": 2.693024054982818,
+        "p_min": 2,
+        "p_max": 3.3800000000000012,
+        "n_venues": 97
+      },
+      {
+        "vtype": "Other",
+        "canon": "latte",
+        "year": 2021,
+        "price": 2.829118852459016,
+        "p_min": 2.2583333333333333,
+        "p_max": 3.5,
+        "n_venues": 122
+      },
+      {
+        "vtype": "Other",
+        "canon": "latte",
+        "year": 2022,
+        "price": 2.974482215669142,
+        "p_min": 2.278,
+        "p_max": 3.5075000000000003,
+        "n_venues": 218
+      },
+      {
+        "vtype": "Other",
+        "canon": "latte",
+        "year": 2023,
+        "price": 3.1782616959064325,
+        "p_min": 2.5,
+        "p_max": 3.8899999999999997,
+        "n_venues": 285
+      },
+      {
+        "vtype": "Other",
+        "canon": "latte",
+        "year": 2024,
+        "price": 3.39304105245337,
+        "p_min": 2.5,
+        "p_max": 4.24,
+        "n_venues": 399
+      },
+      {
+        "vtype": "Other",
+        "canon": "latte",
+        "year": 2025,
+        "price": 3.6235466272343215,
+        "p_min": 2.8233333333333337,
+        "p_max": 4.4,
+        "n_venues": 448
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "cappuccino",
+        "year": 2019,
+        "price": 2.5333125,
+        "p_min": 1.59,
+        "p_max": 3.25,
+        "n_venues": 160
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "cappuccino",
+        "year": 2020,
+        "price": 2.6203079710144928,
+        "p_min": 1.76,
+        "p_max": 3.245,
+        "n_venues": 92
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "cappuccino",
+        "year": 2021,
+        "price": 2.6352009456264773,
+        "p_min": 1.85,
+        "p_max": 3.25,
+        "n_venues": 141
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "cappuccino",
+        "year": 2022,
+        "price": 2.8060763148542995,
+        "p_min": 1.8,
+        "p_max": 3.5,
+        "n_venues": 268
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "cappuccino",
+        "year": 2023,
+        "price": 3.122531285551763,
+        "p_min": 2.35,
+        "p_max": 3.75,
+        "n_venues": 293
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "cappuccino",
+        "year": 2024,
+        "price": 3.191224279835391,
+        "p_min": 2.35,
+        "p_max": 3.95,
+        "n_venues": 324
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "cappuccino",
+        "year": 2025,
+        "price": 3.4889988525530695,
+        "p_min": 2.6,
+        "p_max": 4.25,
+        "n_venues": 415
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "flat white",
+        "year": 2019,
+        "price": 2.392359550561798,
+        "p_min": 1.3,
+        "p_max": 3.25,
+        "n_venues": 89
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "flat white",
+        "year": 2020,
+        "price": 2.7035897435897436,
+        "p_min": 1.35,
+        "p_max": 3.2249999999999996,
+        "n_venues": 52
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "flat white",
+        "year": 2021,
+        "price": 2.584074074074074,
+        "p_min": 1.2,
+        "p_max": 3.2,
+        "n_venues": 81
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "flat white",
+        "year": 2022,
+        "price": 2.8030016471997605,
+        "p_min": 1.5460000000000003,
+        "p_max": 3.5,
+        "n_venues": 159
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "flat white",
+        "year": 2023,
+        "price": 3.198152958152958,
+        "p_min": 2.5,
+        "p_max": 3.75,
+        "n_venues": 231
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "flat white",
+        "year": 2024,
+        "price": 3.2239145658263304,
+        "p_min": 2.25,
+        "p_max": 3.95,
+        "n_venues": 238
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "flat white",
+        "year": 2025,
+        "price": 3.4795839112343967,
+        "p_min": 2.648,
+        "p_max": 4.25,
+        "n_venues": 309
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "latte",
+        "year": 2019,
+        "price": 2.6486645299145297,
+        "p_min": 1.55,
+        "p_max": 3.25,
+        "n_venues": 156
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "latte",
+        "year": 2020,
+        "price": 2.552142857142857,
+        "p_min": 1.6,
+        "p_max": 3.25,
+        "n_venues": 91
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "latte",
+        "year": 2021,
+        "price": 2.751101398601399,
+        "p_min": 1.85,
+        "p_max": 3.5,
+        "n_venues": 143
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "latte",
+        "year": 2022,
+        "price": 2.9565228937728936,
+        "p_min": 1.947,
+        "p_max": 3.75,
+        "n_venues": 260
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "latte",
+        "year": 2023,
+        "price": 3.2274611111111113,
+        "p_min": 2.35,
+        "p_max": 3.95,
+        "n_venues": 300
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "latte",
+        "year": 2024,
+        "price": 3.3994596242111306,
+        "p_min": 2.405,
+        "p_max": 4.25,
+        "n_venues": 332
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "latte",
+        "year": 2025,
+        "price": 3.634049807422969,
+        "p_min": 2.6350000000000002,
+        "p_max": 4.45,
+        "n_venues": 408
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "cappuccino",
+        "year": 2019,
+        "price": 2.60062740569669,
+        "p_min": 2,
+        "p_max": 3.2,
+        "n_venues": 433
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "cappuccino",
+        "year": 2020,
+        "price": 2.706146170442287,
+        "p_min": 2,
+        "p_max": 3.4,
+        "n_venues": 309
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "cappuccino",
+        "year": 2021,
+        "price": 2.780825599381284,
+        "p_min": 2.2,
+        "p_max": 3.4,
+        "n_venues": 431
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "cappuccino",
+        "year": 2022,
+        "price": 2.9848833786231883,
+        "p_min": 2.5,
+        "p_max": 3.5,
+        "n_venues": 736
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "cappuccino",
+        "year": 2023,
+        "price": 3.188747691129432,
+        "p_min": 2.5,
+        "p_max": 3.8,
+        "n_venues": 1057
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "cappuccino",
+        "year": 2024,
+        "price": 3.3623631441907724,
+        "p_min": 2.5,
+        "p_max": 4,
+        "n_venues": 1227
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "cappuccino",
+        "year": 2025,
+        "price": 3.527087730200661,
+        "p_min": 2.75,
+        "p_max": 4.2,
+        "n_venues": 1581
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "flat white",
+        "year": 2019,
+        "price": 2.7083891547049443,
+        "p_min": 2.25,
+        "p_max": 3.25,
+        "n_venues": 171
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "flat white",
+        "year": 2020,
+        "price": 2.794360465116279,
+        "p_min": 2.4,
+        "p_max": 3.3900000000000006,
+        "n_venues": 172
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "flat white",
+        "year": 2021,
+        "price": 2.8059450830140484,
+        "p_min": 2.4,
+        "p_max": 3.2,
+        "n_venues": 261
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "flat white",
+        "year": 2022,
+        "price": 3.0108807439824945,
+        "p_min": 2.5,
+        "p_max": 3.5,
+        "n_venues": 457
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "flat white",
+        "year": 2023,
+        "price": 3.2034490389479005,
+        "p_min": 2.69,
+        "p_max": 3.6600000000000024,
+        "n_venues": 659
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "flat white",
+        "year": 2024,
+        "price": 3.3791908963585433,
+        "p_min": 2.8,
+        "p_max": 3.95,
+        "n_venues": 850
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "flat white",
+        "year": 2025,
+        "price": 3.5738453683750935,
+        "p_min": 2.95,
+        "p_max": 4.15,
+        "n_venues": 1127
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "latte",
+        "year": 2019,
+        "price": 2.811197647946967,
+        "p_min": 2,
+        "p_max": 3.5,
+        "n_venues": 367
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "latte",
+        "year": 2020,
+        "price": 2.7719483294483296,
+        "p_min": 2,
+        "p_max": 3.5,
+        "n_venues": 286
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "latte",
+        "year": 2021,
+        "price": 2.8968040748637764,
+        "p_min": 2.25,
+        "p_max": 3.5,
+        "n_venues": 402
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "latte",
+        "year": 2022,
+        "price": 3.1804510587507697,
+        "p_min": 2.5,
+        "p_max": 3.875,
+        "n_venues": 736
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "latte",
+        "year": 2023,
+        "price": 3.339153374976117,
+        "p_min": 2.5,
+        "p_max": 4,
+        "n_venues": 1036
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "latte",
+        "year": 2024,
+        "price": 3.563949737696087,
+        "p_min": 2.7,
+        "p_max": 4.5,
+        "n_venues": 1277
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "latte",
+        "year": 2025,
+        "price": 3.7781178533633786,
+        "p_min": 2.8133333333333335,
+        "p_max": 4.7,
+        "n_venues": 1669
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "cappuccino",
+        "year": 2019,
+        "price": 2.124013492063492,
+        "p_min": 1.5,
+        "p_max": 2.7539999999999996,
+        "n_venues": 150
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "cappuccino",
+        "year": 2020,
+        "price": 2.3125949367088605,
+        "p_min": 1.672,
+        "p_max": 2.95,
+        "n_venues": 79
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "cappuccino",
+        "year": 2021,
+        "price": 2.2296538461538464,
+        "p_min": 1.5,
+        "p_max": 2.9410000000000003,
+        "n_venues": 130
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "cappuccino",
+        "year": 2022,
+        "price": 2.494738219895288,
+        "p_min": 1.69,
+        "p_max": 3.2,
+        "n_venues": 191
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "cappuccino",
+        "year": 2023,
+        "price": 2.6000031565656565,
+        "p_min": 1.8,
+        "p_max": 3.435000000000001,
+        "n_venues": 264
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "cappuccino",
+        "year": 2024,
+        "price": 2.806504761904762,
+        "p_min": 1.99,
+        "p_max": 3.7399999999999998,
+        "n_venues": 275
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "cappuccino",
+        "year": 2025,
+        "price": 2.948845238095238,
+        "p_min": 2,
+        "p_max": 3.7960000000000003,
+        "n_venues": 365
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "flat white",
+        "year": 2019,
+        "price": 2.1447826086956523,
+        "p_min": 1.59,
+        "p_max": 2.7400000000000007,
+        "n_venues": 69
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "flat white",
+        "year": 2020,
+        "price": 2.451142857142857,
+        "p_min": 1.576,
+        "p_max": 3.06,
+        "n_venues": 35
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "flat white",
+        "year": 2021,
+        "price": 2.4360119047619047,
+        "p_min": 1.49,
+        "p_max": 3,
+        "n_venues": 56
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "flat white",
+        "year": 2022,
+        "price": 2.5954578754578757,
+        "p_min": 1.69,
+        "p_max": 3.2,
+        "n_venues": 91
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "flat white",
+        "year": 2023,
+        "price": 2.64890977443609,
+        "p_min": 1.89,
+        "p_max": 3.4,
+        "n_venues": 133
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "flat white",
+        "year": 2024,
+        "price": 2.8824945533769064,
+        "p_min": 1.99,
+        "p_max": 3.6400000000000006,
+        "n_venues": 153
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "flat white",
+        "year": 2025,
+        "price": 3.0893399339933993,
+        "p_min": 2,
+        "p_max": 3.845,
+        "n_venues": 202
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "latte",
+        "year": 2019,
+        "price": 2.2446564795072255,
+        "p_min": 1.59,
+        "p_max": 2.935,
+        "n_venues": 134
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "latte",
+        "year": 2020,
+        "price": 2.3328021978021978,
+        "p_min": 1.59,
+        "p_max": 3.15,
+        "n_venues": 91
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "latte",
+        "year": 2021,
+        "price": 2.3365229468599034,
+        "p_min": 1.5,
+        "p_max": 3.20075,
+        "n_venues": 138
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "latte",
+        "year": 2022,
+        "price": 2.6252279202279203,
+        "p_min": 1.79,
+        "p_max": 3.5,
+        "n_venues": 195
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "latte",
+        "year": 2023,
+        "price": 2.7191675384800384,
+        "p_min": 1.8,
+        "p_max": 3.5654166666666667,
+        "n_venues": 264
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "latte",
+        "year": 2024,
+        "price": 2.8797051820082396,
+        "p_min": 2,
+        "p_max": 3.836500000000001,
+        "n_venues": 278
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "latte",
+        "year": 2025,
+        "price": 3.1208115175309326,
+        "p_min": 2.09,
+        "p_max": 4.01,
+        "n_venues": 376
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "milk (pint)",
+        "year": 2019,
+        "price": 0.44083333333333335,
+        "p_min": 0.44083333333333335,
+        "p_max": 0.44083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "milk (pint)",
+        "year": 2019,
+        "price": 0.44083333333333335,
+        "p_min": 0.44083333333333335,
+        "p_max": 0.44083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "milk (pint)",
+        "year": 2019,
+        "price": 0.44083333333333335,
+        "p_min": 0.44083333333333335,
+        "p_max": 0.44083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Other",
+        "canon": "milk (pint)",
+        "year": 2019,
+        "price": 0.44083333333333335,
+        "p_min": 0.44083333333333335,
+        "p_max": 0.44083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "milk (pint)",
+        "year": 2019,
+        "price": 0.44083333333333335,
+        "p_min": 0.44083333333333335,
+        "p_max": 0.44083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "milk (pint)",
+        "year": 2019,
+        "price": 0.44083333333333335,
+        "p_min": 0.44083333333333335,
+        "p_max": 0.44083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "milk (pint)",
+        "year": 2020,
+        "price": 0.43083333333333335,
+        "p_min": 0.43083333333333335,
+        "p_max": 0.43083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "milk (pint)",
+        "year": 2020,
+        "price": 0.43083333333333335,
+        "p_min": 0.43083333333333335,
+        "p_max": 0.43083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "milk (pint)",
+        "year": 2020,
+        "price": 0.43083333333333335,
+        "p_min": 0.43083333333333335,
+        "p_max": 0.43083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Other",
+        "canon": "milk (pint)",
+        "year": 2020,
+        "price": 0.43083333333333335,
+        "p_min": 0.43083333333333335,
+        "p_max": 0.43083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "milk (pint)",
+        "year": 2020,
+        "price": 0.43083333333333335,
+        "p_min": 0.43083333333333335,
+        "p_max": 0.43083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "milk (pint)",
+        "year": 2020,
+        "price": 0.43083333333333335,
+        "p_min": 0.43083333333333335,
+        "p_max": 0.43083333333333335,
+        "n_venues": null
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "milk (pint)",
+        "year": 2021,
+        "price": 0.42916666666666664,
+        "p_min": 0.42916666666666664,
+        "p_max": 0.42916666666666664,
+        "n_venues": null
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "milk (pint)",
+        "year": 2021,
+        "price": 0.42916666666666664,
+        "p_min": 0.42916666666666664,
+        "p_max": 0.42916666666666664,
+        "n_venues": null
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "milk (pint)",
+        "year": 2021,
+        "price": 0.42916666666666664,
+        "p_min": 0.42916666666666664,
+        "p_max": 0.42916666666666664,
+        "n_venues": null
+      },
+      {
+        "vtype": "Other",
+        "canon": "milk (pint)",
+        "year": 2021,
+        "price": 0.42916666666666664,
+        "p_min": 0.42916666666666664,
+        "p_max": 0.42916666666666664,
+        "n_venues": null
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "milk (pint)",
+        "year": 2021,
+        "price": 0.42916666666666664,
+        "p_min": 0.42916666666666664,
+        "p_max": 0.42916666666666664,
+        "n_venues": null
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "milk (pint)",
+        "year": 2021,
+        "price": 0.42916666666666664,
+        "p_min": 0.42916666666666664,
+        "p_max": 0.42916666666666664,
+        "n_venues": null
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "milk (pint)",
+        "year": 2022,
+        "price": 0.5725,
+        "p_min": 0.5725,
+        "p_max": 0.5725,
+        "n_venues": null
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "milk (pint)",
+        "year": 2022,
+        "price": 0.5725,
+        "p_min": 0.5725,
+        "p_max": 0.5725,
+        "n_venues": null
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "milk (pint)",
+        "year": 2022,
+        "price": 0.5725,
+        "p_min": 0.5725,
+        "p_max": 0.5725,
+        "n_venues": null
+      },
+      {
+        "vtype": "Other",
+        "canon": "milk (pint)",
+        "year": 2022,
+        "price": 0.5725,
+        "p_min": 0.5725,
+        "p_max": 0.5725,
+        "n_venues": null
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "milk (pint)",
+        "year": 2022,
+        "price": 0.5725,
+        "p_min": 0.5725,
+        "p_max": 0.5725,
+        "n_venues": null
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "milk (pint)",
+        "year": 2022,
+        "price": 0.5725,
+        "p_min": 0.5725,
+        "p_max": 0.5725,
+        "n_venues": null
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "milk (pint)",
+        "year": 2023,
+        "price": 0.6716666666666667,
+        "p_min": 0.6716666666666667,
+        "p_max": 0.6716666666666667,
+        "n_venues": null
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "milk (pint)",
+        "year": 2023,
+        "price": 0.6716666666666667,
+        "p_min": 0.6716666666666667,
+        "p_max": 0.6716666666666667,
+        "n_venues": null
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "milk (pint)",
+        "year": 2023,
+        "price": 0.6716666666666667,
+        "p_min": 0.6716666666666667,
+        "p_max": 0.6716666666666667,
+        "n_venues": null
+      },
+      {
+        "vtype": "Other",
+        "canon": "milk (pint)",
+        "year": 2023,
+        "price": 0.6716666666666667,
+        "p_min": 0.6716666666666667,
+        "p_max": 0.6716666666666667,
+        "n_venues": null
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "milk (pint)",
+        "year": 2023,
+        "price": 0.6716666666666667,
+        "p_min": 0.6716666666666667,
+        "p_max": 0.6716666666666667,
+        "n_venues": null
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "milk (pint)",
+        "year": 2023,
+        "price": 0.6716666666666667,
+        "p_min": 0.6716666666666667,
+        "p_max": 0.6716666666666667,
+        "n_venues": null
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "milk (pint)",
+        "year": 2024,
+        "price": 0.6508333333333333,
+        "p_min": 0.6508333333333333,
+        "p_max": 0.6508333333333333,
+        "n_venues": null
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "milk (pint)",
+        "year": 2024,
+        "price": 0.6508333333333333,
+        "p_min": 0.6508333333333333,
+        "p_max": 0.6508333333333333,
+        "n_venues": null
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "milk (pint)",
+        "year": 2024,
+        "price": 0.6508333333333333,
+        "p_min": 0.6508333333333333,
+        "p_max": 0.6508333333333333,
+        "n_venues": null
+      },
+      {
+        "vtype": "Other",
+        "canon": "milk (pint)",
+        "year": 2024,
+        "price": 0.6508333333333333,
+        "p_min": 0.6508333333333333,
+        "p_max": 0.6508333333333333,
+        "n_venues": null
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "milk (pint)",
+        "year": 2024,
+        "price": 0.6508333333333333,
+        "p_min": 0.6508333333333333,
+        "p_max": 0.6508333333333333,
+        "n_venues": null
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "milk (pint)",
+        "year": 2024,
+        "price": 0.6508333333333333,
+        "p_min": 0.6508333333333333,
+        "p_max": 0.6508333333333333,
+        "n_venues": null
+      },
+      {
+        "vtype": "Cafe & coffee",
+        "canon": "milk (pint)",
+        "year": 2025,
+        "price": 0.65,
+        "p_min": 0.65,
+        "p_max": 0.65,
+        "n_venues": null
+      },
+      {
+        "vtype": "Restaurant",
+        "canon": "milk (pint)",
+        "year": 2025,
+        "price": 0.65,
+        "p_min": 0.65,
+        "p_max": 0.65,
+        "n_venues": null
+      },
+      {
+        "vtype": "Takeaway & fast food",
+        "canon": "milk (pint)",
+        "year": 2025,
+        "price": 0.65,
+        "p_min": 0.65,
+        "p_max": 0.65,
+        "n_venues": null
+      },
+      {
+        "vtype": "Other",
+        "canon": "milk (pint)",
+        "year": 2025,
+        "price": 0.65,
+        "p_min": 0.65,
+        "p_max": 0.65,
+        "n_venues": null
+      },
+      {
+        "vtype": "Bakery & dessert",
+        "canon": "milk (pint)",
+        "year": 2025,
+        "price": 0.65,
+        "p_min": 0.65,
+        "p_max": 0.65,
+        "n_venues": null
+      },
+      {
+        "vtype": "Pub & bar",
+        "canon": "milk (pint)",
+        "year": 2025,
+        "price": 0.65,
+        "p_min": 0.65,
+        "p_max": 0.65,
+        "n_venues": null
+      }
+    ]
+  }
+}
