@@ -40,6 +40,7 @@ NAV BAR
   list-style: none;
   display: flex;
   gap: 1.5rem;
+  color: white;
 }
 
 .nav-links a:hover {
