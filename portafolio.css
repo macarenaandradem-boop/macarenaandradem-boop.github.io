@@ -58,6 +58,7 @@ NAV BAR
    +++++++++++++++++++++++++++++++++++++++ */
 
   .hero {
+    position: relative;
     height: 85vh;
     background-image: url('238A9884.jpg');
     background-size: cover;
