@@ -28,11 +28,12 @@ NAV BAR
   +++++++++++++++++++++++++++++++++++++++ */
 .navbar {
   display: flex;
-  height: 4vh;
   justify-content: space-between;
   align-items: center;
   background-color: #052954;
-  padding: 1rem 2rem;
+  padding: 0 2rem;
+  height: 4rem;
+  box-sizing: border-box;
   color: white;
 }
 
