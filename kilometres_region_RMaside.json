@@ -1,0 +1,2791 @@
+{
+  "config": {
+    "view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}
+  },
+  "vconcat": [
+    {
+      "hconcat": [
+        {
+          "layer": [
+            {
+              "data": {"name": "data-9d35beaebf4aae6b2f3e8bb074c633f1"},
+              "mark": {"type": "line", "point": true, "strokeWidth": 2},
+              "encoding": {
+                "color": {
+                  "field": "Region",
+                  "legend": {
+                    "symbolType": "stroke",
+                    "title": "Region (click to select)"
+                  },
+                  "scale": {
+                    "domain": [
+                      "Arica y Parinacota",
+                      "Tarapacá",
+                      "Antofagasta",
+                      "Atacama",
+                      "Coquimbo",
+                      "Valparaíso",
+                      "O'Higgins",
+                      "Maule",
+                      "Ñuble",
+                      "Biobío",
+                      "La Araucanía",
+                      "Los Ríos",
+                      "Los Lagos",
+                      "Aysén",
+                      "Magallanes",
+                      "Metropolitana"
+                    ],
+                    "scheme": "category20b"
+                  },
+                  "sort": [
+                    "Arica y Parinacota",
+                    "Tarapacá",
+                    "Antofagasta",
+                    "Atacama",
+                    "Coquimbo",
+                    "Valparaíso",
+                    "O'Higgins",
+                    "Maule",
+                    "Ñuble",
+                    "Biobío",
+                    "La Araucanía",
+                    "Los Ríos",
+                    "Los Lagos",
+                    "Aysén",
+                    "Magallanes",
+                    "Metropolitana"
+                  ],
+                  "type": "nominal"
+                },
+                "opacity": {
+                  "condition": {"param": "param_c980b39b12244e34", "value": 1},
+                  "value": 0.12
+                },
+                "tooltip": [
+                  {"field": "Region", "title": "Region", "type": "nominal"},
+                  {
+                    "field": "fecha",
+                    "format": "%Y",
+                    "title": "Year",
+                    "type": "temporal"
+                  },
+                  {
+                    "field": "km_acum",
+                    "format": ",.1f",
+                    "title": "Cumulative km",
+                    "type": "quantitative"
+                  }
+                ],
+                "x": {
+                  "axis": {
+                    "format": "%Y",
+                    "grid": false,
+                    "labelAngle": 0,
+                    "tickCount": "year"
+                  },
+                  "field": "fecha",
+                  "title": "Year",
+                  "type": "temporal"
+                },
+                "y": {
+                  "field": "km_acum",
+                  "title": "Cumulative length of bicycle lanes (km)",
+                  "type": "quantitative"
+                }
+              },
+              "name": "view_b4df7fba2a60a5ba_0"
+            },
+            {
+              "data": {"name": "data-1ba5fdd4a51ea6c4a2a6695fed44e5bd"},
+              "mark": {
+                "type": "rule",
+                "strokeDash": [4, 4],
+                "strokeWidth": 1.5
+              },
+              "encoding": {
+                "color": {
+                  "field": "evento",
+                  "legend": null,
+                  "scale": {
+                    "domain": [
+                      "Amendment to the traffic law",
+                      "Change and/or re-election of governor"
+                    ],
+                    "range": ["#c0392b", "#888888"]
+                  },
+                  "type": "nominal"
+                },
+                "tooltip": [
+                  {"field": "evento", "title": "Event", "type": "nominal"},
+                  {
+                    "field": "fecha",
+                    "format": "%Y",
+                    "title": "Year",
+                    "type": "temporal"
+                  }
+                ],
+                "x": {"field": "fecha", "type": "temporal"}
+              }
+            }
+          ],
+          "height": 500,
+          "resolve": {"scale": {"color": "independent"}},
+          "title": "Other regions",
+          "width": 400
+        },
+        {
+          "layer": [
+            {
+              "data": {"name": "data-7a5871b8c327fc908f15e2f3598a0bde"},
+              "mark": {"type": "line", "point": true, "strokeWidth": 2},
+              "encoding": {
+                "color": {
+                  "field": "Region",
+                  "legend": null,
+                  "scale": {
+                    "domain": [
+                      "Arica y Parinacota",
+                      "Tarapacá",
+                      "Antofagasta",
+                      "Atacama",
+                      "Coquimbo",
+                      "Valparaíso",
+                      "O'Higgins",
+                      "Maule",
+                      "Ñuble",
+                      "Biobío",
+                      "La Araucanía",
+                      "Los Ríos",
+                      "Los Lagos",
+                      "Aysén",
+                      "Magallanes",
+                      "Metropolitana"
+                    ],
+                    "scheme": "category20b"
+                  },
+                  "sort": [
+                    "Arica y Parinacota",
+                    "Tarapacá",
+                    "Antofagasta",
+                    "Atacama",
+                    "Coquimbo",
+                    "Valparaíso",
+                    "O'Higgins",
+                    "Maule",
+                    "Ñuble",
+                    "Biobío",
+                    "La Araucanía",
+                    "Los Ríos",
+                    "Los Lagos",
+                    "Aysén",
+                    "Magallanes",
+                    "Metropolitana"
+                  ],
+                  "type": "nominal"
+                },
+                "opacity": {
+                  "condition": {"param": "param_c980b39b12244e34", "value": 1},
+                  "value": 0.12
+                },
+                "tooltip": [
+                  {"field": "Region", "title": "Region", "type": "nominal"},
+                  {
+                    "field": "fecha",
+                    "format": "%Y",
+                    "title": "Year",
+                    "type": "temporal"
+                  },
+                  {
+                    "field": "km_acum",
+                    "format": ",.1f",
+                    "title": "Cumulative km",
+                    "type": "quantitative"
+                  }
+                ],
+                "x": {
+                  "axis": {
+                    "format": "%Y",
+                    "grid": false,
+                    "labelAngle": 0,
+                    "tickCount": "year"
+                  },
+                  "field": "fecha",
+                  "title": "Year",
+                  "type": "temporal"
+                },
+                "y": {
+                  "field": "km_acum",
+                  "title": "Cumulative length of bicycle lanes (km)",
+                  "type": "quantitative"
+                }
+              },
+              "name": "view_1e0775290392ea27_1"
+            },
+            {
+              "data": {"name": "data-1ba5fdd4a51ea6c4a2a6695fed44e5bd"},
+              "mark": {
+                "type": "rule",
+                "strokeDash": [4, 4],
+                "strokeWidth": 1.5
+              },
+              "encoding": {
+                "color": {
+                  "field": "evento",
+                  "legend": null,
+                  "scale": {
+                    "domain": [
+                      "Amendment to the traffic law",
+                      "Change and/or re-election of governor"
+                    ],
+                    "range": ["#c0392b", "#888888"]
+                  },
+                  "type": "nominal"
+                },
+                "tooltip": [
+                  {"field": "evento", "title": "Event", "type": "nominal"},
+                  {
+                    "field": "fecha",
+                    "format": "%Y",
+                    "title": "Year",
+                    "type": "temporal"
+                  }
+                ],
+                "x": {"field": "fecha", "type": "temporal"}
+              }
+            }
+          ],
+          "height": 500,
+          "resolve": {"scale": {"color": "independent"}},
+          "title": "Metropolitan Region",
+          "width": 340
+        }
+      ],
+      "resolve": {"scale": {"y": "independent"}}
+    },
+    {
+      "data": {"name": "data-d285a7403ed98ae579761d64a864032b"},
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "top",
+        "color": "#444444",
+        "fontSize": 11,
+        "text": [
+          "Note: In 2018 there was an amendment to the Traffic Law (red line). In 2021 and 2024, there were regional governor elections (grey lines).",
+          "The first election of governors took place in 2021; previously, they were appointed by the President of the Republic."
+        ]
+      },
+      "encoding": {"x": {"value": 0}, "y": {"value": 0}},
+      "height": 40,
+      "width": 700
+    }
+  ],
+  "params": [
+    {
+      "name": "param_c980b39b12244e34",
+      "select": {"type": "point", "fields": ["Region"]},
+      "bind": "legend",
+      "views": [
+        "view_b4df7fba2a60a5ba_0",
+        "view_1e0775290392ea27_0",
+        "view_1e0775290392ea27_1"
+      ]
+    }
+  ],
+  "title": {
+    "text": "Bicycle Lanes in Chile: cumulative kilometres | December 2025",
+    "anchor": "middle",
+    "color": "#000000",
+    "fontSize": 14,
+    "subtitle": "Source: Geoportal - IDE Chile and Ministerio de Bienes Nacionales. Note: the two panels use different y-axis scales.",
+    "subtitleColor": "#000000",
+    "subtitleFontSize": 12
+  },
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-9d35beaebf4aae6b2f3e8bb074c633f1": [
+      {
+        "Region": "Antofagasta",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2006,
+        "KM": 8.299999999999999,
+        "km_acum": 8.299999999999999,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 8.299999999999999,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 8.299999999999999,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 8.299999999999999,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 8.299999999999999,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 8.299999999999999,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2012,
+        "KM": 3.43,
+        "km_acum": 11.729999999999999,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2013,
+        "KM": 0,
+        "km_acum": 11.729999999999999,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2014,
+        "KM": 1.9500000000000002,
+        "km_acum": 13.68,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2015,
+        "KM": 5.2,
+        "km_acum": 18.88,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2016,
+        "KM": 0,
+        "km_acum": 18.88,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2017,
+        "KM": 24.17,
+        "km_acum": 43.05,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2018,
+        "KM": 0.74,
+        "km_acum": 43.79,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2019,
+        "KM": 0,
+        "km_acum": 43.79,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2020,
+        "KM": 0,
+        "km_acum": 43.79,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2021,
+        "KM": 0,
+        "km_acum": 43.79,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2022,
+        "KM": 0,
+        "km_acum": 43.79,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2023,
+        "KM": 0,
+        "km_acum": 43.79,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2024,
+        "KM": 5.2700000000000005,
+        "km_acum": 49.06,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Antofagasta",
+        "anio": 2025,
+        "KM": 11.361,
+        "km_acum": 60.42100000000001,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2012,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2013,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2014,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2015,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2016,
+        "KM": 2.99,
+        "km_acum": 2.99,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2017,
+        "KM": 10.76,
+        "km_acum": 13.75,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2018,
+        "KM": 0.99,
+        "km_acum": 14.74,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2019,
+        "KM": 0,
+        "km_acum": 14.74,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2020,
+        "KM": 11.2,
+        "km_acum": 25.939999999999998,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2021,
+        "KM": 0.6,
+        "km_acum": 26.54,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2022,
+        "KM": 2.5,
+        "km_acum": 29.04,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2023,
+        "KM": 0.311,
+        "km_acum": 29.351,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2024,
+        "KM": 1.8800000000000001,
+        "km_acum": 31.230999999999998,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Arica y Parinacota",
+        "anio": 2025,
+        "KM": 2.33,
+        "km_acum": 33.561,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2011,
+        "KM": 1.3800000000000001,
+        "km_acum": 1.3800000000000001,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2012,
+        "KM": 1.68,
+        "km_acum": 3.06,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2013,
+        "KM": 0,
+        "km_acum": 3.06,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2014,
+        "KM": 0.42,
+        "km_acum": 3.48,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2015,
+        "KM": 8.93,
+        "km_acum": 12.41,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2016,
+        "KM": 0,
+        "km_acum": 12.41,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2017,
+        "KM": 27.330000000000002,
+        "km_acum": 39.74,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2018,
+        "KM": 2.29,
+        "km_acum": 42.03,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2019,
+        "KM": 1.01,
+        "km_acum": 43.04,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2020,
+        "KM": 2.0700000000000003,
+        "km_acum": 45.11,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2021,
+        "KM": 0.77,
+        "km_acum": 45.88,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2022,
+        "KM": 0,
+        "km_acum": 45.88,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2023,
+        "KM": 3.23,
+        "km_acum": 49.11,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2024,
+        "KM": 2.69,
+        "km_acum": 51.800000000000004,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Atacama",
+        "anio": 2025,
+        "KM": 0.271,
+        "km_acum": 52.071000000000005,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2012,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2013,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2014,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2015,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2016,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2017,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2018,
+        "KM": 8.96,
+        "km_acum": 8.96,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2019,
+        "KM": 0,
+        "km_acum": 8.96,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2020,
+        "KM": 0,
+        "km_acum": 8.96,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2021,
+        "KM": 1,
+        "km_acum": 9.96,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2022,
+        "KM": 0,
+        "km_acum": 9.96,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2023,
+        "KM": 0,
+        "km_acum": 9.96,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2024,
+        "KM": 1.9,
+        "km_acum": 11.860000000000001,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Aysén",
+        "anio": 2025,
+        "KM": 0,
+        "km_acum": 11.860000000000001,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2005,
+        "KM": 21.52,
+        "km_acum": 21.52,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 21.52,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 21.52,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 21.52,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2009,
+        "KM": 10.105,
+        "km_acum": 31.625,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 31.625,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2011,
+        "KM": 0.9,
+        "km_acum": 32.525,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2012,
+        "KM": 2.3,
+        "km_acum": 34.825,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2013,
+        "KM": 5.699999999999999,
+        "km_acum": 40.525,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2014,
+        "KM": 18.8,
+        "km_acum": 59.325,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2015,
+        "KM": 11.5,
+        "km_acum": 70.825,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2016,
+        "KM": 3.3200000000000003,
+        "km_acum": 74.145,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2017,
+        "KM": 56.532000000000004,
+        "km_acum": 130.67700000000002,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2018,
+        "KM": 52.82,
+        "km_acum": 183.497,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2019,
+        "KM": 16.68,
+        "km_acum": 200.17700000000002,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2020,
+        "KM": 5.28,
+        "km_acum": 205.457,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2021,
+        "KM": 10.43,
+        "km_acum": 215.887,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2022,
+        "KM": 14.89,
+        "km_acum": 230.77700000000002,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2023,
+        "KM": 23.16,
+        "km_acum": 253.937,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2024,
+        "KM": 10.687,
+        "km_acum": 264.624,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Biobío",
+        "anio": 2025,
+        "KM": 10.217,
+        "km_acum": 274.841,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2012,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2013,
+        "KM": 1.21,
+        "km_acum": 1.21,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2014,
+        "KM": 6.263999999999999,
+        "km_acum": 7.473999999999999,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2015,
+        "KM": 0.56,
+        "km_acum": 8.033999999999999,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2016,
+        "KM": 7.915,
+        "km_acum": 15.949,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2017,
+        "KM": 17.67,
+        "km_acum": 33.619,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2018,
+        "KM": 11.15,
+        "km_acum": 44.769,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2019,
+        "KM": 12.84,
+        "km_acum": 57.609,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2020,
+        "KM": 2.81,
+        "km_acum": 60.419,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2021,
+        "KM": 0.21,
+        "km_acum": 60.629,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2022,
+        "KM": 0.34,
+        "km_acum": 60.969,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2023,
+        "KM": 0,
+        "km_acum": 60.969,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2024,
+        "KM": 3.25,
+        "km_acum": 64.219,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Coquimbo",
+        "anio": 2025,
+        "KM": 0.27,
+        "km_acum": 64.489,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2005,
+        "KM": 1.7000000000000002,
+        "km_acum": 1.7000000000000002,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 1.7000000000000002,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 1.7000000000000002,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 1.7000000000000002,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2009,
+        "KM": 7.036,
+        "km_acum": 8.736,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2010,
+        "KM": 11.28,
+        "km_acum": 20.016,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2011,
+        "KM": 4,
+        "km_acum": 24.016,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2012,
+        "KM": 0.64,
+        "km_acum": 24.656,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2013,
+        "KM": 5.970000000000001,
+        "km_acum": 30.625999999999998,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2014,
+        "KM": 1.5,
+        "km_acum": 32.126,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2015,
+        "KM": 2.16,
+        "km_acum": 34.286,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2016,
+        "KM": 15.08,
+        "km_acum": 49.366,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2017,
+        "KM": 77.75999999999999,
+        "km_acum": 127.12599999999999,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2018,
+        "KM": 7.75,
+        "km_acum": 134.87599999999998,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2019,
+        "KM": 14.1,
+        "km_acum": 148.976,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2020,
+        "KM": 0.31,
+        "km_acum": 149.286,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2021,
+        "KM": 0.35,
+        "km_acum": 149.636,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2022,
+        "KM": 11.33,
+        "km_acum": 160.96599999999998,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2023,
+        "KM": 8.08,
+        "km_acum": 169.046,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2024,
+        "KM": 2.8099999999999996,
+        "km_acum": 171.856,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "La Araucanía",
+        "anio": 2025,
+        "KM": 6.27,
+        "km_acum": 178.12599999999998,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2010,
+        "KM": 0.88,
+        "km_acum": 0.88,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 0.88,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2012,
+        "KM": 1.69,
+        "km_acum": 2.57,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2013,
+        "KM": 0,
+        "km_acum": 2.57,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2014,
+        "KM": 0,
+        "km_acum": 2.57,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2015,
+        "KM": 0,
+        "km_acum": 2.57,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2016,
+        "KM": 8.19,
+        "km_acum": 10.76,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2017,
+        "KM": 15.620000000000001,
+        "km_acum": 26.380000000000003,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2018,
+        "KM": 127.47,
+        "km_acum": 153.85,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2019,
+        "KM": 9.01,
+        "km_acum": 162.85999999999999,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2020,
+        "KM": 0,
+        "km_acum": 162.85999999999999,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2021,
+        "KM": 4.11,
+        "km_acum": 166.97,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2022,
+        "KM": 4.25,
+        "km_acum": 171.22,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2023,
+        "KM": 2.12,
+        "km_acum": 173.34,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2024,
+        "KM": 1.73,
+        "km_acum": 175.07,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Lagos",
+        "anio": 2025,
+        "KM": 1.72,
+        "km_acum": 176.79,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2006,
+        "KM": 6.2,
+        "km_acum": 6.2,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 6.2,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2008,
+        "KM": 5.57,
+        "km_acum": 11.77,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 11.77,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 11.77,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2011,
+        "KM": 0.697,
+        "km_acum": 12.467,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2012,
+        "KM": 0,
+        "km_acum": 12.467,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2013,
+        "KM": 1.75,
+        "km_acum": 14.217,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2014,
+        "KM": 2.59,
+        "km_acum": 16.807000000000002,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2015,
+        "KM": 0.2,
+        "km_acum": 17.007,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2016,
+        "KM": 44.923,
+        "km_acum": 61.93000000000001,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2017,
+        "KM": 50.513999999999996,
+        "km_acum": 112.444,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2018,
+        "KM": 38.87,
+        "km_acum": 151.314,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2019,
+        "KM": 2.88,
+        "km_acum": 154.194,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2020,
+        "KM": 0,
+        "km_acum": 154.194,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2021,
+        "KM": 5.16,
+        "km_acum": 159.354,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2022,
+        "KM": 1.56,
+        "km_acum": 160.914,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2023,
+        "KM": 9.61,
+        "km_acum": 170.524,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2024,
+        "KM": 5.52,
+        "km_acum": 176.044,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Los Ríos",
+        "anio": 2025,
+        "KM": 0,
+        "km_acum": 176.044,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2012,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2013,
+        "KM": 4.28,
+        "km_acum": 4.28,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2014,
+        "KM": 10.49,
+        "km_acum": 14.77,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2015,
+        "KM": 0,
+        "km_acum": 14.770000000000001,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2016,
+        "KM": 3.12,
+        "km_acum": 17.89,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2017,
+        "KM": 8.34,
+        "km_acum": 26.23,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2018,
+        "KM": 7.3,
+        "km_acum": 33.53,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2019,
+        "KM": 1.62,
+        "km_acum": 35.15,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2020,
+        "KM": 0.39,
+        "km_acum": 35.54,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2021,
+        "KM": 6.79,
+        "km_acum": 42.33,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2022,
+        "KM": 1.66,
+        "km_acum": 43.99,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2023,
+        "KM": 0.89,
+        "km_acum": 44.88,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2024,
+        "KM": 7.5600000000000005,
+        "km_acum": 52.44,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Magallanes",
+        "anio": 2025,
+        "KM": 1.04,
+        "km_acum": 53.480000000000004,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2005,
+        "KM": 1.612,
+        "km_acum": 1.612,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 1.612,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 1.612,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 1.612,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 1.612,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 1.612,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 1.612,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2012,
+        "KM": 0,
+        "km_acum": 1.612,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2013,
+        "KM": 29.792,
+        "km_acum": 31.404000000000003,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2014,
+        "KM": 3.77,
+        "km_acum": 35.17400000000001,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2015,
+        "KM": 6.9,
+        "km_acum": 42.074000000000005,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2016,
+        "KM": 4.109999999999999,
+        "km_acum": 46.184000000000005,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2017,
+        "KM": 37.32,
+        "km_acum": 83.504,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2018,
+        "KM": 43.096,
+        "km_acum": 126.6,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2019,
+        "KM": 12.68,
+        "km_acum": 139.28,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2020,
+        "KM": 10.85,
+        "km_acum": 150.13,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2021,
+        "KM": 8.61,
+        "km_acum": 158.74,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2022,
+        "KM": 13.7,
+        "km_acum": 172.44,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2023,
+        "KM": 4.92,
+        "km_acum": 177.36,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2024,
+        "KM": 14.379999999999999,
+        "km_acum": 191.74,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Maule",
+        "anio": 2025,
+        "KM": 3.766,
+        "km_acum": 195.506,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2004,
+        "KM": 1.013,
+        "km_acum": 1.013,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2005,
+        "KM": 16.4,
+        "km_acum": 17.412999999999997,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2006,
+        "KM": 12.168,
+        "km_acum": 29.580999999999996,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2007,
+        "KM": 1.584,
+        "km_acum": 31.164999999999996,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2008,
+        "KM": 12.649999999999999,
+        "km_acum": 43.815,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2009,
+        "KM": 4.7,
+        "km_acum": 48.51499999999999,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2010,
+        "KM": 8.28,
+        "km_acum": 56.794999999999995,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2011,
+        "KM": 27.24,
+        "km_acum": 84.035,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2012,
+        "KM": 3.44,
+        "km_acum": 87.475,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2013,
+        "KM": 24.71,
+        "km_acum": 112.185,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2014,
+        "KM": 8.879999999999999,
+        "km_acum": 121.065,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2015,
+        "KM": 15.47,
+        "km_acum": 136.535,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2016,
+        "KM": 23.26,
+        "km_acum": 159.795,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2017,
+        "KM": 22.165,
+        "km_acum": 181.95999999999998,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2018,
+        "KM": 18.689999999999998,
+        "km_acum": 200.64999999999998,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2019,
+        "KM": 1.44,
+        "km_acum": 202.09,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2020,
+        "KM": 8.85,
+        "km_acum": 210.94,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2021,
+        "KM": 3.982,
+        "km_acum": 214.922,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2022,
+        "KM": 10.01,
+        "km_acum": 224.932,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2023,
+        "KM": 5.91,
+        "km_acum": 230.84199999999998,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2024,
+        "KM": 12.7,
+        "km_acum": 243.542,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "O'Higgins",
+        "anio": 2025,
+        "KM": 0,
+        "km_acum": 243.542,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2010,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2012,
+        "KM": 2.3,
+        "km_acum": 2.3,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2013,
+        "KM": 0,
+        "km_acum": 2.3,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2014,
+        "KM": 0,
+        "km_acum": 2.3,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2015,
+        "KM": 0,
+        "km_acum": 2.3,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2016,
+        "KM": 0.3,
+        "km_acum": 2.5999999999999996,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2017,
+        "KM": 11.68,
+        "km_acum": 14.28,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2018,
+        "KM": 0,
+        "km_acum": 14.28,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2019,
+        "KM": 0,
+        "km_acum": 14.28,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2020,
+        "KM": 1.8,
+        "km_acum": 16.08,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2021,
+        "KM": 0,
+        "km_acum": 16.08,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2022,
+        "KM": 8.99,
+        "km_acum": 25.07,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2023,
+        "KM": 0,
+        "km_acum": 25.07,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2024,
+        "KM": 0,
+        "km_acum": 25.07,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Tarapacá",
+        "anio": 2025,
+        "KM": 0,
+        "km_acum": 25.07,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2006,
+        "KM": 2.67,
+        "km_acum": 2.67,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2007,
+        "KM": 1,
+        "km_acum": 3.67,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2008,
+        "KM": 1.92,
+        "km_acum": 5.59,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 5.59,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2010,
+        "KM": 1.96,
+        "km_acum": 7.55,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2011,
+        "KM": 3.77,
+        "km_acum": 11.32,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2012,
+        "KM": 25.43,
+        "km_acum": 36.75,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2013,
+        "KM": 4.53,
+        "km_acum": 41.28,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2014,
+        "KM": 6.16,
+        "km_acum": 47.44,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2015,
+        "KM": 5.83,
+        "km_acum": 53.27,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2016,
+        "KM": 0.45,
+        "km_acum": 53.72,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2017,
+        "KM": 18.84,
+        "km_acum": 72.56,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2018,
+        "KM": 30.330000000000002,
+        "km_acum": 102.89,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2019,
+        "KM": 26.98,
+        "km_acum": 129.87,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2020,
+        "KM": 12.8,
+        "km_acum": 142.67000000000002,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2021,
+        "KM": 16.88,
+        "km_acum": 159.55,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2022,
+        "KM": 7.86,
+        "km_acum": 167.41,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2023,
+        "KM": 40.366,
+        "km_acum": 207.776,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2024,
+        "KM": 11.86,
+        "km_acum": 219.636,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Valparaíso",
+        "anio": 2025,
+        "KM": 0.94,
+        "km_acum": 220.576,
+        "fecha": "2025-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2004,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2006,
+        "KM": 3.6,
+        "km_acum": 3.6,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 3.6,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2008,
+        "KM": 8.25,
+        "km_acum": 11.85,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 11.85,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2010,
+        "KM": 0.77,
+        "km_acum": 12.62,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 12.62,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2012,
+        "KM": 0,
+        "km_acum": 12.62,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2013,
+        "KM": 3.8,
+        "km_acum": 16.419999999999998,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2014,
+        "KM": 1.55,
+        "km_acum": 17.97,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2015,
+        "KM": 11.572000000000001,
+        "km_acum": 29.542,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2016,
+        "KM": 1.6,
+        "km_acum": 31.142,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2017,
+        "KM": 9.274999999999999,
+        "km_acum": 40.417,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2018,
+        "KM": 1.6,
+        "km_acum": 42.016999999999996,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2019,
+        "KM": 11.89,
+        "km_acum": 53.907,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2020,
+        "KM": 3.16,
+        "km_acum": 57.067,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2021,
+        "KM": 0,
+        "km_acum": 57.067,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2022,
+        "KM": 8.49,
+        "km_acum": 65.557,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2023,
+        "KM": 8.25,
+        "km_acum": 73.807,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2024,
+        "KM": 3.49,
+        "km_acum": 77.297,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Ñuble",
+        "anio": 2025,
+        "KM": 1.5,
+        "km_acum": 78.797,
+        "fecha": "2025-01-01T00:00:00"
+      }
+    ],
+    "data-1ba5fdd4a51ea6c4a2a6695fed44e5bd": [
+      {
+        "fecha": "2018-01-01T00:00:00",
+        "evento": "Amendment to the traffic law"
+      },
+      {
+        "fecha": "2021-01-01T00:00:00",
+        "evento": "Change and/or re-election of governor"
+      },
+      {
+        "fecha": "2024-01-01T00:00:00",
+        "evento": "Change and/or re-election of governor"
+      }
+    ],
+    "data-7a5871b8c327fc908f15e2f3598a0bde": [
+      {
+        "Region": "Metropolitana",
+        "anio": 2004,
+        "KM": 0.27,
+        "km_acum": 0.27,
+        "fecha": "2004-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2005,
+        "KM": 0,
+        "km_acum": 0.27,
+        "fecha": "2005-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2006,
+        "KM": 0,
+        "km_acum": 0.27,
+        "fecha": "2006-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2007,
+        "KM": 0,
+        "km_acum": 0.27,
+        "fecha": "2007-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2008,
+        "KM": 0,
+        "km_acum": 0.27,
+        "fecha": "2008-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2009,
+        "KM": 0,
+        "km_acum": 0.27,
+        "fecha": "2009-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2010,
+        "KM": 2.67,
+        "km_acum": 2.94,
+        "fecha": "2010-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2011,
+        "KM": 0,
+        "km_acum": 2.94,
+        "fecha": "2011-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2012,
+        "KM": 46.25,
+        "km_acum": 49.19,
+        "fecha": "2012-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2013,
+        "KM": 14.680000000000001,
+        "km_acum": 63.87,
+        "fecha": "2013-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2014,
+        "KM": 146.743,
+        "km_acum": 210.613,
+        "fecha": "2014-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2015,
+        "KM": 10.93,
+        "km_acum": 221.543,
+        "fecha": "2015-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2016,
+        "KM": 1.586,
+        "km_acum": 223.129,
+        "fecha": "2016-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2017,
+        "KM": 341.761,
+        "km_acum": 564.89,
+        "fecha": "2017-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2018,
+        "KM": 11.114999999999998,
+        "km_acum": 576.005,
+        "fecha": "2018-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2019,
+        "KM": 114.69,
+        "km_acum": 690.695,
+        "fecha": "2019-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2020,
+        "KM": 83.702,
+        "km_acum": 774.397,
+        "fecha": "2020-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2021,
+        "KM": 40.846000000000004,
+        "km_acum": 815.243,
+        "fecha": "2021-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2022,
+        "KM": 39.573,
+        "km_acum": 854.816,
+        "fecha": "2022-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2023,
+        "KM": 38.64,
+        "km_acum": 893.456,
+        "fecha": "2023-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2024,
+        "KM": 19.834,
+        "km_acum": 913.2900000000001,
+        "fecha": "2024-01-01T00:00:00"
+      },
+      {
+        "Region": "Metropolitana",
+        "anio": 2025,
+        "KM": 13.11,
+        "km_acum": 926.4000000000001,
+        "fecha": "2025-01-01T00:00:00"
+      }
+    ],
+    "data-d285a7403ed98ae579761d64a864032b": [{"x": 0}]
+  }
+}
