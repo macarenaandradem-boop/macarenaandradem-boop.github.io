@@ -1,0 +1,208 @@
+{
+  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
+  "layer": [
+    {
+      "data": {"name": "data-da4e7e713dc9242eb31e7a1c80fc5dfc"},
+      "mark": {
+        "type": "rule",
+        "color": "#bbbbbb",
+        "strokeDash": [6, 4],
+        "strokeWidth": 0.5
+      },
+      "encoding": {"x": {"field": "anio", "type": "ordinal"}}
+    },
+    {
+      "data": {"name": "data-da4e7e713dc9242eb31e7a1c80fc5dfc"},
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "angle": 270,
+        "baseline": "middle",
+        "color": "#808080",
+        "dx": 16,
+        "fontSize": 11,
+        "lineBreak": "\n"
+      },
+      "encoding": {
+        "text": {"field": "texto", "type": "nominal"},
+        "x": {"field": "anio", "type": "ordinal"},
+        "y": {"datum": 1500}
+      }
+    },
+    {
+      "data": {"name": "data-edcaad8f8b6845d6fafa8ede0a6805f1"},
+      "mark": {"type": "line", "point": true, "strokeWidth": 2},
+      "encoding": {
+        "color": {
+          "field": "type",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "Slight injuries",
+              "Less serious injuries",
+              "Serious injuries",
+              "Fatalities"
+            ],
+            "scheme": {"name": "category20b", "extent": [0.25, 1]}
+          },
+          "sort": [
+            "Slight injuries",
+            "Less serious injuries",
+            "Serious injuries",
+            "Fatalities"
+          ],
+          "title": "Outcome",
+          "type": "nominal"
+        },
+        "opacity": {
+          "condition": {"param": "param_9221d95044d87aa0", "value": 1},
+          "value": 0.15
+        },
+        "tooltip": [
+          {"field": "type", "title": "Type", "type": "nominal"},
+          {"field": "anio", "title": "Year", "type": "ordinal"},
+          {
+            "field": "ciclistas",
+            "format": ",",
+            "title": "Cyclists",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "axis": {"labelAngle": 0},
+          "field": "anio",
+          "title": "",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "ciclistas",
+          "scale": {"domain": [0, 3000]},
+          "title": "Cyclists",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {"name": "data-f5a618a6aedb722288ec61e32216ac5d"},
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "dx": 10,
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "color": {
+          "field": "type",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "Slight injuries",
+              "Less serious injuries",
+              "Serious injuries",
+              "Fatalities"
+            ],
+            "scheme": {"name": "category20b", "extent": [0.25, 1]}
+          },
+          "sort": [
+            "Slight injuries",
+            "Less serious injuries",
+            "Serious injuries",
+            "Fatalities"
+          ],
+          "type": "nominal"
+        },
+        "opacity": {
+          "condition": {"param": "param_9221d95044d87aa0", "value": 1},
+          "value": 0.25
+        },
+        "text": {"field": "type", "type": "nominal"},
+        "x": {"field": "anio", "type": "ordinal"},
+        "y": {"field": "ciclistas", "type": "quantitative"}
+      },
+      "name": "view_34b53f4cc6edb2ce_3"
+    }
+  ],
+  "height": 380,
+  "padding": {"right": 150, "left": 5, "top": 5, "bottom": 5},
+  "params": [
+    {
+      "name": "param_9221d95044d87aa0",
+      "select": {
+        "type": "point",
+        "clear": "dblclick",
+        "fields": ["type"],
+        "on": "click"
+      },
+      "views": ["view_34b53f4cc6edb2ce_3"]
+    }
+  ],
+  "title": {
+    "text": "Total cyclists, by severity of injury, 2012–2023",
+    "subtitle": "Source: BCN, Estadísticas Territoriales"
+  },
+  "width": 650,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-da4e7e713dc9242eb31e7a1c80fc5dfc": [
+      {"anio": 2018, "texto": "Amendment to the traffic law"}
+    ],
+    "data-edcaad8f8b6845d6fafa8ede0a6805f1": [
+      {"anio": 2012, "type": "Slight injuries", "ciclistas": 2471},
+      {"anio": 2013, "type": "Slight injuries", "ciclistas": 2707},
+      {"anio": 2014, "type": "Slight injuries", "ciclistas": 2536},
+      {"anio": 2015, "type": "Slight injuries", "ciclistas": 2378},
+      {"anio": 2016, "type": "Slight injuries", "ciclistas": 2392},
+      {"anio": 2017, "type": "Slight injuries", "ciclistas": 2388},
+      {"anio": 2018, "type": "Slight injuries", "ciclistas": 2420},
+      {"anio": 2019, "type": "Slight injuries", "ciclistas": 2339},
+      {"anio": 2020, "type": "Slight injuries", "ciclistas": 1660},
+      {"anio": 2021, "type": "Slight injuries", "ciclistas": 1806},
+      {"anio": 2022, "type": "Slight injuries", "ciclistas": 1674},
+      {"anio": 2023, "type": "Slight injuries", "ciclistas": 1499},
+      {"anio": 2012, "type": "Less serious injuries", "ciclistas": 291},
+      {"anio": 2013, "type": "Less serious injuries", "ciclistas": 322},
+      {"anio": 2014, "type": "Less serious injuries", "ciclistas": 277},
+      {"anio": 2015, "type": "Less serious injuries", "ciclistas": 224},
+      {"anio": 2016, "type": "Less serious injuries", "ciclistas": 293},
+      {"anio": 2017, "type": "Less serious injuries", "ciclistas": 266},
+      {"anio": 2018, "type": "Less serious injuries", "ciclistas": 260},
+      {"anio": 2019, "type": "Less serious injuries", "ciclistas": 280},
+      {"anio": 2020, "type": "Less serious injuries", "ciclistas": 235},
+      {"anio": 2021, "type": "Less serious injuries", "ciclistas": 271},
+      {"anio": 2022, "type": "Less serious injuries", "ciclistas": 204},
+      {"anio": 2023, "type": "Less serious injuries", "ciclistas": 187},
+      {"anio": 2012, "type": "Serious injuries", "ciclistas": 521},
+      {"anio": 2013, "type": "Serious injuries", "ciclistas": 551},
+      {"anio": 2014, "type": "Serious injuries", "ciclistas": 600},
+      {"anio": 2015, "type": "Serious injuries", "ciclistas": 542},
+      {"anio": 2016, "type": "Serious injuries", "ciclistas": 641},
+      {"anio": 2017, "type": "Serious injuries", "ciclistas": 582},
+      {"anio": 2018, "type": "Serious injuries", "ciclistas": 592},
+      {"anio": 2019, "type": "Serious injuries", "ciclistas": 580},
+      {"anio": 2020, "type": "Serious injuries", "ciclistas": 526},
+      {"anio": 2021, "type": "Serious injuries", "ciclistas": 505},
+      {"anio": 2022, "type": "Serious injuries", "ciclistas": 521},
+      {"anio": 2023, "type": "Serious injuries", "ciclistas": 439},
+      {"anio": 2012, "type": "Fatalities", "ciclistas": 85},
+      {"anio": 2013, "type": "Fatalities", "ciclistas": 124},
+      {"anio": 2014, "type": "Fatalities", "ciclistas": 109},
+      {"anio": 2015, "type": "Fatalities", "ciclistas": 125},
+      {"anio": 2016, "type": "Fatalities", "ciclistas": 95},
+      {"anio": 2017, "type": "Fatalities", "ciclistas": 95},
+      {"anio": 2018, "type": "Fatalities", "ciclistas": 85},
+      {"anio": 2019, "type": "Fatalities", "ciclistas": 85},
+      {"anio": 2020, "type": "Fatalities", "ciclistas": 109},
+      {"anio": 2021, "type": "Fatalities", "ciclistas": 75},
+      {"anio": 2022, "type": "Fatalities", "ciclistas": 61},
+      {"anio": 2023, "type": "Fatalities", "ciclistas": 49}
+    ],
+    "data-f5a618a6aedb722288ec61e32216ac5d": [
+      {"anio": 2023, "type": "Slight injuries", "ciclistas": 1499},
+      {"anio": 2023, "type": "Less serious injuries", "ciclistas": 187},
+      {"anio": 2023, "type": "Serious injuries", "ciclistas": 439},
+      {"anio": 2023, "type": "Fatalities", "ciclistas": 49}
+    ]
+  }
+}
