@@ -30,10 +30,11 @@ NAV BAR
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #024473;
   padding: 0 2rem;
   box-sizing: border-box;
   color: white;
+  background-color: rgba(2, 68, 115, 0.25);
+  backdrop-filter: blur(8px);
 }
 
 .nav-links {
