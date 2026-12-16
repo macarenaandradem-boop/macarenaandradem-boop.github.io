@@ -1,0 +1,432 @@
+{
+  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
+  "layer": [
+    {
+      "layer": [
+        {
+          "data": {"name": "data-7800568589badde6ba84d7e991382c1b"},
+          "mark": {"type": "line", "point": {"size": 80}, "strokeWidth": 3},
+          "encoding": {
+            "color": {
+              "condition": {
+                "param": "param_345f64f0bf878909",
+                "field": "canon",
+                "legend": null,
+                "scale": {"domain": ["latte", "cappuccino", "flat white"]},
+                "type": "nominal"
+              },
+              "value": "lightgray"
+            },
+            "tooltip": [
+              {"field": "canon", "title": "Coffee", "type": "nominal"},
+              {"field": "year", "title": "", "type": "ordinal"},
+              {
+                "field": "value",
+                "format": ".2f",
+                "title": "Mean price (£)",
+                "type": "quantitative"
+              }
+            ],
+            "x": {
+              "axis": {"labelAngle": 0, "title": null},
+              "field": "year",
+              "scale": {"padding": 1.1},
+              "title": null,
+              "type": "ordinal"
+            },
+            "y": {
+              "axis": {"format": ".2f", "orient": "left"},
+              "field": "value",
+              "scale": {"zero": false},
+              "title": "Mean price across venues (£) · solid lines",
+              "type": "quantitative"
+            }
+          },
+          "name": "view_52b4eda39a8d2a5a_0"
+        },
+        {
+          "data": {"name": "data-e1f5243018c042c5cad23eb24f4443d2"},
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 10,
+            "fontSize": 12,
+            "fontWeight": "bold"
+          },
+          "encoding": {
+            "color": {
+              "condition": {
+                "param": "param_345f64f0bf878909",
+                "field": "canon",
+                "legend": null,
+                "scale": {"domain": ["latte", "cappuccino", "flat white"]},
+                "type": "nominal"
+              },
+              "value": "lightgray"
+            },
+            "text": {"field": "canon", "type": "nominal"},
+            "x": {
+              "axis": {"labelAngle": 0, "title": null},
+              "field": "year",
+              "scale": {"padding": 1.1},
+              "title": null,
+              "type": "ordinal"
+            },
+            "y": {
+              "field": "label_y",
+              "scale": {"zero": true},
+              "title": "Mean price across venues (£) · solid lines",
+              "type": "quantitative"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "data": {"name": "data-8fb6b1d23c950d408eab7d84b24533b0"},
+      "mark": {
+        "type": "line",
+        "point": {"filled": false, "size": 80},
+        "strokeDash": [6, 4],
+        "strokeWidth": 3
+      },
+      "encoding": {
+        "color": {
+          "condition": {
+            "param": "param_345f64f0bf878909",
+            "field": "canon",
+            "legend": null,
+            "scale": {"domain": ["latte", "cappuccino", "flat white"]},
+            "type": "nominal"
+          },
+          "value": "lightgray"
+        },
+        "tooltip": [
+          {"field": "canon", "title": "Coffee", "type": "nominal"},
+          {"field": "year", "title": "", "type": "ordinal"},
+          {
+            "field": "value",
+            "format": ".1f",
+            "title": "Search interest",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "axis": {"labelAngle": 0, "title": null},
+          "field": "year",
+          "scale": {"padding": 1.1},
+          "title": null,
+          "type": "ordinal"
+        },
+        "y": {
+          "axis": {"orient": "right"},
+          "field": "value",
+          "scale": {"zero": true},
+          "title": "Search interest (yearly mean of monthly index) · dashed lines",
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "height": 350,
+  "params": [
+    {
+      "name": "param_345f64f0bf878909",
+      "select": {
+        "type": "point",
+        "clear": "mouseout",
+        "fields": ["canon"],
+        "on": "mouseover"
+      },
+      "views": ["view_52b4eda39a8d2a5a_0"]
+    }
+  ],
+  "resolve": {"scale": {"y": "independent"}},
+  "title": {
+    "text": "Coffee prices vs. search interest, 2019 to 2025",
+    "subtitle": "Source: LSE Growth Lab, AutoCPI (menu photos) and GoogleTrends"
+  },
+  "width": 650,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-7800568589badde6ba84d7e991382c1b": [
+      {
+        "canon": "cappuccino",
+        "year": 2019,
+        "value": 2.5278957804319884,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2020,
+        "value": 2.5856789955418784,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2021,
+        "value": 2.676647648492439,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2022,
+        "value": 2.8549411904373074,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2023,
+        "value": 3.07407313833827,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2024,
+        "value": 3.237767075541418,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2025,
+        "value": 3.439857157379382,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2019,
+        "value": 2.6178647198629896,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2020,
+        "value": 2.703567674113009,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2021,
+        "value": 2.7381082677165356,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2022,
+        "value": 2.923062696010457,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2023,
+        "value": 3.1202099966542396,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2024,
+        "value": 3.2733368873399056,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2025,
+        "value": 3.4820736054681465,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "latte",
+        "year": 2019,
+        "value": 2.6994634869136274,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "latte",
+        "year": 2020,
+        "value": 2.706999504976869,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "latte",
+        "year": 2021,
+        "value": 2.8273351078547337,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "latte",
+        "year": 2022,
+        "value": 3.05667227606968,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "latte",
+        "year": 2023,
+        "value": 3.270908556863011,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "latte",
+        "year": 2024,
+        "value": 3.465282964281621,
+        "panel": "Mean price across venues (£)"
+      },
+      {
+        "canon": "latte",
+        "year": 2025,
+        "value": 3.7191595802539017,
+        "panel": "Mean price across venues (£)"
+      }
+    ],
+    "data-e1f5243018c042c5cad23eb24f4443d2": [
+      {
+        "canon": "cappuccino",
+        "year": 2025,
+        "value": 3.439857157379382,
+        "panel": "Mean price across venues (£)",
+        "label_y": 3.4192711484299974
+      },
+      {
+        "canon": "flat white",
+        "year": 2025,
+        "value": 3.4820736054681465,
+        "panel": "Mean price across venues (£)",
+        "label_y": 3.502659614417531
+      },
+      {
+        "canon": "latte",
+        "year": 2025,
+        "value": 3.7191595802539017,
+        "panel": "Mean price across venues (£)",
+        "label_y": 3.7191595802539017
+      }
+    ],
+    "data-8fb6b1d23c950d408eab7d84b24533b0": [
+      {
+        "canon": "cappuccino",
+        "year": 2019,
+        "value": 53.166666666666664,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2020,
+        "value": 41.75,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2021,
+        "value": 41.75,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2022,
+        "value": 51,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2023,
+        "value": 61.083333333333336,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2024,
+        "value": 67.25,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "cappuccino",
+        "year": 2025,
+        "value": 83.75,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2019,
+        "value": 13.083333333333334,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2020,
+        "value": 13.75,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2021,
+        "value": 8,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2022,
+        "value": 23.5,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2023,
+        "value": 51,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2024,
+        "value": 57.583333333333336,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "flat white",
+        "year": 2025,
+        "value": 66.33333333333333,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "latte",
+        "year": 2019,
+        "value": 46.083333333333336,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "latte",
+        "year": 2020,
+        "value": 47.916666666666664,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "latte",
+        "year": 2021,
+        "value": 54.916666666666664,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "latte",
+        "year": 2022,
+        "value": 58.166666666666664,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "latte",
+        "year": 2023,
+        "value": 64.83333333333333,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "latte",
+        "year": 2024,
+        "value": 70.41666666666667,
+        "panel": "Search interest (yearly mean of monthly index)"
+      },
+      {
+        "canon": "latte",
+        "year": 2025,
+        "value": 90.08333333333333,
+        "panel": "Search interest (yearly mean of monthly index)"
+      }
+    ]
+  }
+}
