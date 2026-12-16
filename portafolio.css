@@ -27,6 +27,7 @@ GRID CONFIGURATION
 NAV BAR
   +++++++++++++++++++++++++++++++++++++++ */
 .navbar {
+  position:fiexed;
   top:0;
   left:0;
   width:100%;
