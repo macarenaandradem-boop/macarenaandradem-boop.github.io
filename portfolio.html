@@ -108,35 +108,31 @@
         </div>
     </section> 
 
-<!--<section>
+<section>
         <div class="chart-description">
             <h2> CC8. Big Data. Extracting a story from millions of prices </h2>
-            <h3>Challenge!</h3>
-            <p> The only difference between a flat white, a cappuccino, and a latte is the proportion of milk (and its foam). 
-                This might explain the rise seen between 2021 and 2022—but what explains why they continued to get more expensive, especially the latte?
-            </p>
-            <p>(Choose between general view and venue view)</p>
+            <h3>Challenge! Charts 1 and 2 </h3>
+            <p> Milk and foam are the only differences between a flat white, a cappuccino, and a latte. If we compare average prices with their 2019 levels, the price of milk could account for increases through 2024, but not for variability </p>
+            <p> #InfluencerEffect shapes of mean prices and Google Trends look alike, contrary to basic economics. </p>
+            <p> Press buttons to change charts.</p>
        <div class="chart-switcher">
            <div class="chart-buttons" role="group" aria-label="Choose a chart">
                <button type="button" class="chart-btn is-active" data-target="Location7" aria-pressed="true"> General view </button>
                <button type="button" class="chart-btn" data-target="Location8" aria-pressed="false"> Venue view </button>
           </div>
 
-          <!-- vega-lite charts, rendered by VegaEmbed as you already do 
+          <!-- vega-lite charts, rendered by VegaEmbed as you already do -->
           <figure id="Location7" class="chart-panel"></figure>
           <figure id="Location8" class="chart-panel" hidden></figure>
    </div>   
 
-            <p>#InfluencerEffect
-            Coffee Prices shifted with their Google Trends. Contrary to standard economic theory, higher demand led to higher prices.
-            Bakeries proved most sensitive to these trends.
-            #InfluencerEffect, is that you?
-            </p>
+            <h3>Challenge! Bonus chart: Where should I celebrate my birthday? </h3>
+            <p> People don't just drink beer, they also eat fries. Where are the cheapest and most expensive to buy both?</p>
             <figure id="Location9"></figure>
     
         </div>
     </section>
--->
+
     <section>
         <div class="chart-description">
             <h2> CC9.  Two interactive charts </h2>
@@ -191,11 +187,11 @@
 
         vegaEmbed ('#Location6', figure_6_spec)
 
-        let figure_7_spec ="https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/CoffeeVSmilk_all.json"
+        let figure_7_spec ="https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/CoffeeVs_milk_final.json"
 
         vegaEmbed('#Location7', figure_7_spec)
 
-        let figure_8_spec ="https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/CoffeeVSmilk_venue.json"
+        let figure_8_spec ="https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/coffe_vs_trend.json"
 
         vegaEmbed('#Location8', figure_8_spec)
 
