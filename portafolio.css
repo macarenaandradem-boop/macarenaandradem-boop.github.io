@@ -27,18 +27,18 @@ GRID CONFIGURATION
 NAV BAR
   +++++++++++++++++++++++++++++++++++++++ */
 .navbar {
-  position:fiexed;
-  top:0;
-  left:0;
-  width:100%;
+  position: fixed;          
+  top: 0;
+  left: 0;
+  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
   box-sizing: border-box;
   z-index: 1000;
-  color: #024473;
-  background-color: rgba(255, 255, 255, 0);
+
+  background-color: rgba(255, 255, 255, 0);   /* transparente */
   transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
