@@ -1,0 +1,3348 @@
+{
+  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
+  "hconcat": [
+    {
+      "layer": [
+        {
+          "data": {"name": "data-536444e3d1e4267df5fe7b9093bd48d3"},
+          "mark": {"type": "line", "color": "gray", "strokeDash": [4, 4]},
+          "encoding": {
+            "x": {
+              "field": "v",
+              "scale": {"domain": [0, 1512.36], "type": "linear"},
+              "type": "quantitative"
+            },
+            "y": {
+              "field": "v",
+              "scale": {"domain": [0, 1512.36], "type": "linear"},
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "data": {"name": "data-f784e8f4dc9bc51be56251d53a9ba05f"},
+          "mark": {"type": "circle", "size": 45},
+          "encoding": {
+            "color": {
+              "field": "REGION_NAME",
+              "scale": {
+                "domain": [
+                  "Tarapacá",
+                  "Antofagasta",
+                  "Atacama",
+                  "Coquimbo",
+                  "Valparaíso",
+                  "O'Higgins",
+                  "Maule",
+                  "Biobío",
+                  "La Araucanía",
+                  "Los Lagos",
+                  "Aysén",
+                  "Magallanes",
+                  "Metropolitana de Santiago",
+                  "Los Ríos",
+                  "Arica y Parinacota",
+                  "Ñuble",
+                  "Sin región"
+                ],
+                "scheme": "category20"
+              },
+              "sort": [
+                "Tarapacá",
+                "Antofagasta",
+                "Atacama",
+                "Coquimbo",
+                "Valparaíso",
+                "O'Higgins",
+                "Maule",
+                "Biobío",
+                "La Araucanía",
+                "Los Lagos",
+                "Aysén",
+                "Magallanes",
+                "Metropolitana de Santiago",
+                "Los Ríos",
+                "Arica y Parinacota",
+                "Ñuble",
+                "Sin región"
+              ],
+              "title": "Region",
+              "type": "nominal"
+            },
+            "opacity": {
+              "condition": {"param": "param_ca13e5f77c7cf17e", "value": 0.95},
+              "value": 0.15
+            },
+            "tooltip": [
+              {
+                "field": "NOMBRE_CONTADOR",
+                "title": "Counter",
+                "type": "nominal"
+              },
+              {"field": "COM_NAME", "title": "Commune", "type": "nominal"},
+              {"field": "REGION_NAME", "title": "Region", "type": "nominal"},
+              {
+                "field": "Media_diaria",
+                "format": ",.0f",
+                "title": "Daily avg",
+                "type": "quantitative"
+              },
+              {
+                "field": "Promedio_dia_de_semana",
+                "format": ",.0f",
+                "title": "Weekday avg",
+                "type": "quantitative"
+              },
+              {
+                "field": "Promedio_fin_de_semana",
+                "format": ",.0f",
+                "title": "Weekend avg",
+                "type": "quantitative"
+              }
+            ],
+            "x": {
+              "field": "Promedio_dia_de_semana",
+              "scale": {"domain": [0, 1512.36], "type": "linear"},
+              "title": "Weekday average (bicycles/day)",
+              "type": "quantitative"
+            },
+            "y": {
+              "field": "Promedio_fin_de_semana",
+              "scale": {"domain": [0, 1512.36], "type": "linear"},
+              "title": "Weekend average (bicycles/day)",
+              "type": "quantitative"
+            }
+          },
+          "name": "view_f86e4f62dc5a76ab_0"
+        }
+      ],
+      "height": 450,
+      "title": {
+        "text": "Weekday vs weekend",
+        "subtitle": "Counters with more than 100 daily crossings. Above the dashed line: busier on weekends."
+      },
+      "width": 450
+    },
+    {
+      "data": {"name": "data-cbd22af7617727c6638596d385a971a9"},
+      "mark": {"type": "rule", "strokeWidth": 2},
+      "encoding": {
+        "color": {
+          "field": "REGION_NAME",
+          "scale": {
+            "domain": [
+              "Tarapacá",
+              "Antofagasta",
+              "Atacama",
+              "Coquimbo",
+              "Valparaíso",
+              "O'Higgins",
+              "Maule",
+              "Biobío",
+              "La Araucanía",
+              "Los Lagos",
+              "Aysén",
+              "Magallanes",
+              "Metropolitana de Santiago",
+              "Los Ríos",
+              "Arica y Parinacota",
+              "Ñuble",
+              "Sin región"
+            ],
+            "scheme": "category20"
+          },
+          "sort": [
+            "Tarapacá",
+            "Antofagasta",
+            "Atacama",
+            "Coquimbo",
+            "Valparaíso",
+            "O'Higgins",
+            "Maule",
+            "Biobío",
+            "La Araucanía",
+            "Los Lagos",
+            "Aysén",
+            "Magallanes",
+            "Metropolitana de Santiago",
+            "Los Ríos",
+            "Arica y Parinacota",
+            "Ñuble",
+            "Sin región"
+          ],
+          "title": "Region",
+          "type": "nominal"
+        },
+        "opacity": {
+          "condition": {"param": "param_ca13e5f77c7cf17e", "value": 0.95},
+          "value": 0.2
+        },
+        "tooltip": [
+          {"field": "NOMBRE_CONTADOR", "title": "Counter", "type": "nominal"},
+          {"field": "COM_NAME", "title": "Commune", "type": "nominal"},
+          {"field": "REGION_NAME", "title": "Region", "type": "nominal"},
+          {
+            "field": "Media_diaria",
+            "format": ",.0f",
+            "title": "Daily avg",
+            "type": "quantitative"
+          },
+          {
+            "field": "Promedio_dia_de_semana",
+            "format": ",.0f",
+            "title": "Weekday avg",
+            "type": "quantitative"
+          },
+          {
+            "field": "Promedio_fin_de_semana",
+            "format": ",.0f",
+            "title": "Weekend avg",
+            "type": "quantitative"
+          },
+          {
+            "field": "Razon",
+            "format": ".2f",
+            "title": "Ratio",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "axis": {"labels": false, "ticks": false},
+          "field": "Orden",
+          "title": "Counters (sorted by ratio)",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "Razon",
+          "scale": {"type": "linear"},
+          "title": "Weekday / weekend ratio",
+          "type": "quantitative"
+        },
+        "y2": {"field": "Uno"}
+      },
+      "height": 450,
+      "title": {
+        "text": "Weekday / weekend ratio",
+        "subtitle": "1 = same use. Above 1: weekdays busier. Below 1: weekends busier."
+      },
+      "width": 450
+    }
+  ],
+  "params": [
+    {
+      "name": "param_ca13e5f77c7cf17e",
+      "select": {
+        "type": "point",
+        "clear": "mouseout",
+        "fields": ["REGION_NAME"],
+        "on": "mouseover"
+      },
+      "views": ["view_f86e4f62dc5a76ab_0"]
+    }
+  ],
+  "resolve": {"scale": {"color": "shared"}},
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-536444e3d1e4267df5fe7b9093bd48d3": [{"v": 0}, {"v": 1512.36}],
+    "data-f784e8f4dc9bc51be56251d53a9ba05f": [
+      {
+        "NOMBRE_CONTADOR": "Grecia con Díaz Gana",
+        "COM_NAME": "Antofagasta",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 595.85,
+        "Promedio_dia_de_semana": 549.64,
+        "Promedio_fin_de_semana": 710.37
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Antonio Matta 1",
+        "COM_NAME": "Antofagasta",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 322.55,
+        "Promedio_dia_de_semana": 350.01,
+        "Promedio_fin_de_semana": 253.96
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Antonio Matta 2",
+        "COM_NAME": "Antofagasta",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 347.33,
+        "Promedio_dia_de_semana": 378.02,
+        "Promedio_fin_de_semana": 270.51
+      },
+      {
+        "NOMBRE_CONTADOR": "Valdivia",
+        "COM_NAME": "Antofagasta",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 181.76,
+        "Promedio_dia_de_semana": 196.46,
+        "Promedio_fin_de_semana": 145.02
+      },
+      {
+        "NOMBRE_CONTADOR": "Aldunate con Juan Antonio Ríos",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 206.94,
+        "Promedio_dia_de_semana": 216.18,
+        "Promedio_fin_de_semana": 183.82
+      },
+      {
+        "NOMBRE_CONTADOR": "Alonso de Ercilla con Calle Concepción",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 487.72,
+        "Promedio_dia_de_semana": 518.02,
+        "Promedio_fin_de_semana": 412.14
+      },
+      {
+        "NOMBRE_CONTADOR": "Alonso de Ercilla con Frei Bonn",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 383.04,
+        "Promedio_dia_de_semana": 404.48,
+        "Promedio_fin_de_semana": 329.39
+      },
+      {
+        "NOMBRE_CONTADOR": "Argentina con Arturo Prat",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 321.38,
+        "Promedio_dia_de_semana": 352.67,
+        "Promedio_fin_de_semana": 243.1
+      },
+      {
+        "NOMBRE_CONTADOR": "Argentina con Vasco de Gama",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 215.6,
+        "Promedio_dia_de_semana": 238.73,
+        "Promedio_fin_de_semana": 157.74
+      },
+      {
+        "NOMBRE_CONTADOR": "México con Arturo Prat",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 149.9,
+        "Promedio_dia_de_semana": 160.06,
+        "Promedio_fin_de_semana": 124.5
+      },
+      {
+        "NOMBRE_CONTADOR": "México con Tocopilla",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 144.6,
+        "Promedio_dia_de_semana": 151.53,
+        "Promedio_fin_de_semana": 127.24
+      },
+      {
+        "NOMBRE_CONTADOR": "Tocopilla Aldunate",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 208.56,
+        "Promedio_dia_de_semana": 210.47,
+        "Promedio_fin_de_semana": 203.8
+      },
+      {
+        "NOMBRE_CONTADOR": "Vasco de Gama con Argentina",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 177.78,
+        "Promedio_dia_de_semana": 187.2,
+        "Promedio_fin_de_semana": 154.21
+      },
+      {
+        "NOMBRE_CONTADOR": "Vasco de Gama con Frei Bonn",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 469.28,
+        "Promedio_dia_de_semana": 502.21,
+        "Promedio_fin_de_semana": 386.89
+      },
+      {
+        "NOMBRE_CONTADOR": "Chacabuco 1",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 301.98,
+        "Promedio_dia_de_semana": 326.49,
+        "Promedio_fin_de_semana": 240.89
+      },
+      {
+        "NOMBRE_CONTADOR": "Chacabuco 2",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 218.61,
+        "Promedio_dia_de_semana": 248.35,
+        "Promedio_fin_de_semana": 144.33
+      },
+      {
+        "NOMBRE_CONTADOR": "Colipí 1",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 442.33,
+        "Promedio_dia_de_semana": 506.17,
+        "Promedio_fin_de_semana": 282.54
+      },
+      {
+        "NOMBRE_CONTADOR": "Colipí 2",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 257.69,
+        "Promedio_dia_de_semana": 294.19,
+        "Promedio_fin_de_semana": 167.3
+      },
+      {
+        "NOMBRE_CONTADOR": "Colipí 3",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 144.66,
+        "Promedio_dia_de_semana": 161.06,
+        "Promedio_fin_de_semana": 103.39
+      },
+      {
+        "NOMBRE_CONTADOR": "El Palomar con Luis Flores",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 166.6,
+        "Promedio_dia_de_semana": 180.94,
+        "Promedio_fin_de_semana": 130.76
+      },
+      {
+        "NOMBRE_CONTADOR": "El Palomar Frente a Santa Isabel",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 240.64,
+        "Promedio_dia_de_semana": 268.37,
+        "Promedio_fin_de_semana": 171.3
+      },
+      {
+        "NOMBRE_CONTADOR": "Kaukari con Henríquez",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 266.08,
+        "Promedio_dia_de_semana": 273.67,
+        "Promedio_fin_de_semana": 247.08
+      },
+      {
+        "NOMBRE_CONTADOR": "Parque Kaukari Norte",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 632.54,
+        "Promedio_dia_de_semana": 697.43,
+        "Promedio_fin_de_semana": 470.31
+      },
+      {
+        "NOMBRE_CONTADOR": "Parque Kaukari Sur",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 110.32,
+        "Promedio_dia_de_semana": 115.18,
+        "Promedio_fin_de_semana": 98.14
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Costanera Coquimbo",
+        "COM_NAME": "Coquimbo",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 1025.74,
+        "Promedio_dia_de_semana": 973.66,
+        "Promedio_fin_de_semana": 1156.37
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Costanera 5538",
+        "COM_NAME": "Coquimbo",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 1293.92,
+        "Promedio_dia_de_semana": 1227.1,
+        "Promedio_fin_de_semana": 1461.23
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida del Mar con Cuatro Esquinas",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 1355.48,
+        "Promedio_dia_de_semana": 1292.77,
+        "Promedio_fin_de_semana": 1512.36
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida del Mar sector Faro",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 1258.93,
+        "Promedio_dia_de_semana": 1232.62,
+        "Promedio_fin_de_semana": 1324.8
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Perú con Viña del Mar",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 103.9,
+        "Promedio_dia_de_semana": 111.27,
+        "Promedio_fin_de_semana": 85.43
+      },
+      {
+        "NOMBRE_CONTADOR": "Francisco de Aguirre Norte",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 301.94,
+        "Promedio_dia_de_semana": 319,
+        "Promedio_fin_de_semana": 259.22
+      },
+      {
+        "NOMBRE_CONTADOR": "Francisco de Aguirre Sur",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 290.91,
+        "Promedio_dia_de_semana": 307.85,
+        "Promedio_fin_de_semana": 248.52
+      },
+      {
+        "NOMBRE_CONTADOR": "Gabriel González con Cuatro Esquinas",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 175.93,
+        "Promedio_dia_de_semana": 197.19,
+        "Promedio_fin_de_semana": 122.71
+      },
+      {
+        "NOMBRE_CONTADOR": "Gabriel González con Huanhualí",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 192.21,
+        "Promedio_dia_de_semana": 219.22,
+        "Promedio_fin_de_semana": 124.57
+      },
+      {
+        "NOMBRE_CONTADOR": "Gaspar Marín con Monjitas",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 106.63,
+        "Promedio_dia_de_semana": 116.53,
+        "Promedio_fin_de_semana": 81.91
+      },
+      {
+        "NOMBRE_CONTADOR": "J. Cisternas con Cerro Alegre",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 234.87,
+        "Promedio_dia_de_semana": 257.95,
+        "Promedio_fin_de_semana": 177.1
+      },
+      {
+        "NOMBRE_CONTADOR": "J. Cisternas con San Joaquín",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 157.04,
+        "Promedio_dia_de_semana": 175.11,
+        "Promedio_fin_de_semana": 111.63
+      },
+      {
+        "NOMBRE_CONTADOR": "Salvador Allende con Regimiento Arica",
+        "COM_NAME": "Coquimbo",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 111.85,
+        "Promedio_dia_de_semana": 115.73,
+        "Promedio_fin_de_semana": 102.15
+      },
+      {
+        "NOMBRE_CONTADOR": "Tótem - Francisco de Aguirre",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 650.99,
+        "Promedio_dia_de_semana": 662.69,
+        "Promedio_fin_de_semana": 621.77
+      },
+      {
+        "NOMBRE_CONTADOR": "Vicente Zorrilla con Avenida Islón",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 263.14,
+        "Promedio_dia_de_semana": 293.59,
+        "Promedio_fin_de_semana": 187.09
+      },
+      {
+        "NOMBRE_CONTADOR": "San Juan con Escrivá de Balaguer",
+        "COM_NAME": "Machalí",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 1264.17,
+        "Promedio_dia_de_semana": 1365.79,
+        "Promedio_fin_de_semana": 1009.87
+      },
+      {
+        "NOMBRE_CONTADOR": "A Tuniche 1128",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 227.97,
+        "Promedio_dia_de_semana": 248.51,
+        "Promedio_fin_de_semana": 176.72
+      },
+      {
+        "NOMBRE_CONTADOR": "Alameda",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 786.05,
+        "Promedio_dia_de_semana": 891.23,
+        "Promedio_fin_de_semana": 522.96
+      },
+      {
+        "NOMBRE_CONTADOR": "Estación - Carrera Pinto",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 302.91,
+        "Promedio_dia_de_semana": 348.38,
+        "Promedio_fin_de_semana": 188.98
+      },
+      {
+        "NOMBRE_CONTADOR": "Estación - Millan",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 779.83,
+        "Promedio_dia_de_semana": 892.38,
+        "Promedio_fin_de_semana": 497.85
+      },
+      {
+        "NOMBRE_CONTADOR": "Millan - Alcazar",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 885.72,
+        "Promedio_dia_de_semana": 1041.4,
+        "Promedio_fin_de_semana": 496.08
+      },
+      {
+        "NOMBRE_CONTADOR": "República de Chile con San Joaquín",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 503.84,
+        "Promedio_dia_de_semana": 545.51,
+        "Promedio_fin_de_semana": 399.23
+      },
+      {
+        "NOMBRE_CONTADOR": "Cabello",
+        "COM_NAME": "Santa Cruz",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 239.61,
+        "Promedio_dia_de_semana": 272.27,
+        "Promedio_fin_de_semana": 157.59
+      },
+      {
+        "NOMBRE_CONTADOR": "10 Oriente con 14 Sur",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 354.04,
+        "Promedio_dia_de_semana": 391.86,
+        "Promedio_fin_de_semana": 259.41
+      },
+      {
+        "NOMBRE_CONTADOR": "11 Oriente con 17 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 644.36,
+        "Promedio_dia_de_semana": 700.94,
+        "Promedio_fin_de_semana": 502.9
+      },
+      {
+        "NOMBRE_CONTADOR": "11 Oriente con 5 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 978.23,
+        "Promedio_dia_de_semana": 1201.81,
+        "Promedio_fin_de_semana": 418.6
+      },
+      {
+        "NOMBRE_CONTADOR": "12 Norte con Pasaje 12 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 221.55,
+        "Promedio_dia_de_semana": 239.63,
+        "Promedio_fin_de_semana": 176.2
+      },
+      {
+        "NOMBRE_CONTADOR": "18 Oriente con 2 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 310.84,
+        "Promedio_dia_de_semana": 364.57,
+        "Promedio_fin_de_semana": 176.52
+      },
+      {
+        "NOMBRE_CONTADOR": "18 Oriente con 6 Sur",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 300.14,
+        "Promedio_dia_de_semana": 350.84,
+        "Promedio_fin_de_semana": 173.83
+      },
+      {
+        "NOMBRE_CONTADOR": "5 Oriente - 11 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 314.65,
+        "Promedio_dia_de_semana": 354.21,
+        "Promedio_fin_de_semana": 212.69
+      },
+      {
+        "NOMBRE_CONTADOR": "5 Oriente - 12 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 369.57,
+        "Promedio_dia_de_semana": 405.63,
+        "Promedio_fin_de_semana": 279.82
+      },
+      {
+        "NOMBRE_CONTADOR": "5 Oriente - 19 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 563.13,
+        "Promedio_dia_de_semana": 582.09,
+        "Promedio_fin_de_semana": 514.79
+      },
+      {
+        "NOMBRE_CONTADOR": "6 Oriente - 7 norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 639.48,
+        "Promedio_dia_de_semana": 699.9,
+        "Promedio_fin_de_semana": 485.84
+      },
+      {
+        "NOMBRE_CONTADOR": "6 Oriente - Centro",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 659.35,
+        "Promedio_dia_de_semana": 733.81,
+        "Promedio_fin_de_semana": 469.13
+      },
+      {
+        "NOMBRE_CONTADOR": "8 Oriente - Plaza Civica",
+        "COM_NAME": "Chiguayante",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 415.06,
+        "Promedio_dia_de_semana": 410.64,
+        "Promedio_fin_de_semana": 426.15
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Rodríguez",
+        "COM_NAME": "Concepción",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 757.78,
+        "Promedio_dia_de_semana": 828.51,
+        "Promedio_fin_de_semana": 580.94
+      },
+      {
+        "NOMBRE_CONTADOR": "O'Higgins",
+        "COM_NAME": "Concepción",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 658.15,
+        "Promedio_dia_de_semana": 762.63,
+        "Promedio_fin_de_semana": 396.14
+      },
+      {
+        "NOMBRE_CONTADOR": "Ongolmo con Barros Arana",
+        "COM_NAME": "Concepción",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 568.46,
+        "Promedio_dia_de_semana": 646.3,
+        "Promedio_fin_de_semana": 373.49
+      },
+      {
+        "NOMBRE_CONTADOR": "Roosevelt con D. Urrejola",
+        "COM_NAME": "Concepción",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 1139.41,
+        "Promedio_dia_de_semana": 1253.62,
+        "Promedio_fin_de_semana": 853.38
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Chiflones",
+        "COM_NAME": "Coronel",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 275.21,
+        "Promedio_dia_de_semana": 293.78,
+        "Promedio_fin_de_semana": 228.67
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Robles con Los Notros",
+        "COM_NAME": "Coronel",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 206.63,
+        "Promedio_dia_de_semana": 215.03,
+        "Promedio_fin_de_semana": 185.61
+      },
+      {
+        "NOMBRE_CONTADOR": "Nueva Imperial",
+        "COM_NAME": "Hualpén",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 129.42,
+        "Promedio_dia_de_semana": 138.99,
+        "Promedio_fin_de_semana": 105.59
+      },
+      {
+        "NOMBRE_CONTADOR": "Alcázar",
+        "COM_NAME": "Los Ángeles",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 202.65,
+        "Promedio_dia_de_semana": 218.77,
+        "Promedio_fin_de_semana": 162.31
+      },
+      {
+        "NOMBRE_CONTADOR": "Lynch",
+        "COM_NAME": "Los Ángeles",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 316.76,
+        "Promedio_dia_de_semana": 359.42,
+        "Promedio_fin_de_semana": 210
+      },
+      {
+        "NOMBRE_CONTADOR": "Ricardo Vicuña 536",
+        "COM_NAME": "Los Ángeles",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 498.68,
+        "Promedio_dia_de_semana": 570.23,
+        "Promedio_fin_de_semana": 319.63
+      },
+      {
+        "NOMBRE_CONTADOR": "Alto Horno",
+        "COM_NAME": "Talcahuano",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 151.77,
+        "Promedio_dia_de_semana": 162.72,
+        "Promedio_fin_de_semana": 124.37
+      },
+      {
+        "NOMBRE_CONTADOR": "Desiderio García con Carlos Dittborn",
+        "COM_NAME": "Talcahuano",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 191.31,
+        "Promedio_dia_de_semana": 197.19,
+        "Promedio_fin_de_semana": 176.61
+      },
+      {
+        "NOMBRE_CONTADOR": "Las Hortensias",
+        "COM_NAME": "Talcahuano",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 279.92,
+        "Promedio_dia_de_semana": 285.95,
+        "Promedio_fin_de_semana": 264.82
+      },
+      {
+        "NOMBRE_CONTADOR": "Río Maule",
+        "COM_NAME": "Talcahuano",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 159.55,
+        "Promedio_dia_de_semana": 162.88,
+        "Promedio_fin_de_semana": 151.23
+      },
+      {
+        "NOMBRE_CONTADOR": "Antofagasta con Ocalindo",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 144.46,
+        "Promedio_dia_de_semana": 154.95,
+        "Promedio_fin_de_semana": 118.2
+      },
+      {
+        "NOMBRE_CONTADOR": "General Oscar Bonilla con Pampa Graneros",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 133.27,
+        "Promedio_dia_de_semana": 146.62,
+        "Promedio_fin_de_semana": 99.83
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Confines con Colima",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 385.94,
+        "Promedio_dia_de_semana": 413.36,
+        "Promedio_fin_de_semana": 317.52
+      },
+      {
+        "NOMBRE_CONTADOR": "Ocalindo 1015",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 287.39,
+        "Promedio_dia_de_semana": 306.36,
+        "Promedio_fin_de_semana": 239.9
+      },
+      {
+        "NOMBRE_CONTADOR": "Rancagua con Ocalindo",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 185.49,
+        "Promedio_dia_de_semana": 198.78,
+        "Promedio_fin_de_semana": 152.23
+      },
+      {
+        "NOMBRE_CONTADOR": "Arturo Prat esquina A. Bello",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 593.28,
+        "Promedio_dia_de_semana": 685.1,
+        "Promedio_fin_de_semana": 362.58
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Andes Temuco",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 584.65,
+        "Promedio_dia_de_semana": 649.47,
+        "Promedio_fin_de_semana": 422.44
+      },
+      {
+        "NOMBRE_CONTADOR": "Balmaceda esquina Prieto Norte",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 522.51,
+        "Promedio_dia_de_semana": 574.21,
+        "Promedio_fin_de_semana": 393.05
+      },
+      {
+        "NOMBRE_CONTADOR": "Ex Vía Férrea Ub.1",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 417.69,
+        "Promedio_dia_de_semana": 392.72,
+        "Promedio_fin_de_semana": 480.32
+      },
+      {
+        "NOMBRE_CONTADOR": "Ex Vía Férrea Ub.2",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 314.29,
+        "Promedio_dia_de_semana": 291.55,
+        "Promedio_fin_de_semana": 370.61
+      },
+      {
+        "NOMBRE_CONTADOR": "Francisco Salazar frente a Pablo VI",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 331.26,
+        "Promedio_dia_de_semana": 370.96,
+        "Promedio_fin_de_semana": 231.93
+      },
+      {
+        "NOMBRE_CONTADOR": "Gabriela Mistral - Andes",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 518.58,
+        "Promedio_dia_de_semana": 562.14,
+        "Promedio_fin_de_semana": 409.46
+      },
+      {
+        "NOMBRE_CONTADOR": "Gabriela Mistral - Recreo",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 481.64,
+        "Promedio_dia_de_semana": 527.61,
+        "Promedio_fin_de_semana": 366.55
+      },
+      {
+        "NOMBRE_CONTADOR": "Hochstetter - O'Higgins",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 572.59,
+        "Promedio_dia_de_semana": 624.99,
+        "Promedio_fin_de_semana": 441.46
+      },
+      {
+        "NOMBRE_CONTADOR": "Hochstetter - Pucón",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 280.82,
+        "Promedio_dia_de_semana": 307.96,
+        "Promedio_fin_de_semana": 212.83
+      },
+      {
+        "NOMBRE_CONTADOR": "Javiera Carrera con Simón Bolívar",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 296.77,
+        "Promedio_dia_de_semana": 321.5,
+        "Promedio_fin_de_semana": 234.87
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Creadores con Raúl Sáez",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 132.37,
+        "Promedio_dia_de_semana": 137.44,
+        "Promedio_fin_de_semana": 119.68
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Músicos con Los Creadores",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 113.25,
+        "Promedio_dia_de_semana": 111.67,
+        "Promedio_fin_de_semana": 117.23
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Pablos con Fundación",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 273.84,
+        "Promedio_dia_de_semana": 271.64,
+        "Promedio_fin_de_semana": 279.35
+      },
+      {
+        "NOMBRE_CONTADOR": "Luis Durand Norte",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 103.71,
+        "Promedio_dia_de_semana": 112.09,
+        "Promedio_fin_de_semana": 82.74
+      },
+      {
+        "NOMBRE_CONTADOR": "Luis Durand Sur",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 487.8,
+        "Promedio_dia_de_semana": 554.62,
+        "Promedio_fin_de_semana": 320.29
+      },
+      {
+        "NOMBRE_CONTADOR": "Pablo Neruda - Olimpia",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 744.93,
+        "Promedio_dia_de_semana": 791.26,
+        "Promedio_fin_de_semana": 628.92
+      },
+      {
+        "NOMBRE_CONTADOR": "Pablo Neruda con Javiera Carrera 1",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 676.1,
+        "Promedio_dia_de_semana": 713.26,
+        "Promedio_fin_de_semana": 583.08
+      },
+      {
+        "NOMBRE_CONTADOR": "Pablo Neruda con Javiera Carrera 2",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 541.47,
+        "Promedio_dia_de_semana": 567.42,
+        "Promedio_fin_de_semana": 476.47
+      },
+      {
+        "NOMBRE_CONTADOR": "San Martín con Caupolicán",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 494.3,
+        "Promedio_dia_de_semana": 569.65,
+        "Promedio_fin_de_semana": 305.54
+      },
+      {
+        "NOMBRE_CONTADOR": "San Martín con Mackenna",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 511.94,
+        "Promedio_dia_de_semana": 596.58,
+        "Promedio_fin_de_semana": 300.58
+      },
+      {
+        "NOMBRE_CONTADOR": "Simón Bolívar con Las Encinas",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 834.28,
+        "Promedio_dia_de_semana": 897.5,
+        "Promedio_fin_de_semana": 675.97
+      },
+      {
+        "NOMBRE_CONTADOR": "Chorrillos",
+        "COM_NAME": "Victoria",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 190.79,
+        "Promedio_dia_de_semana": 217.43,
+        "Promedio_fin_de_semana": 123.77
+      },
+      {
+        "NOMBRE_CONTADOR": "Circunvalación",
+        "COM_NAME": "Victoria",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 198.3,
+        "Promedio_dia_de_semana": 224.9,
+        "Promedio_fin_de_semana": 131.73
+      },
+      {
+        "NOMBRE_CONTADOR": "Victoria",
+        "COM_NAME": "Victoria",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 141.12,
+        "Promedio_dia_de_semana": 157.58,
+        "Promedio_fin_de_semana": 99.81
+      },
+      {
+        "NOMBRE_CONTADOR": "Juan Mackenna",
+        "COM_NAME": "Osorno",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 345.16,
+        "Promedio_dia_de_semana": 384.71,
+        "Promedio_fin_de_semana": 246.44
+      },
+      {
+        "NOMBRE_CONTADOR": "René Soriano",
+        "COM_NAME": "Osorno",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 134.72,
+        "Promedio_dia_de_semana": 143.6,
+        "Promedio_fin_de_semana": 112.42
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Norte Sur 2",
+        "COM_NAME": "Puerto Montt",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 108.01,
+        "Promedio_dia_de_semana": 106.45,
+        "Promedio_fin_de_semana": 111.93
+      },
+      {
+        "NOMBRE_CONTADOR": "Conexión Alerce",
+        "COM_NAME": "Puerto Montt",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 1168.78,
+        "Promedio_dia_de_semana": 1228.95,
+        "Promedio_fin_de_semana": 1017.19
+      },
+      {
+        "NOMBRE_CONTADOR": "Carlos Ibáñez con P. Servidei",
+        "COM_NAME": "Natales",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 105.5,
+        "Promedio_dia_de_semana": 113.8,
+        "Promedio_fin_de_semana": 84.74
+      },
+      {
+        "NOMBRE_CONTADOR": "Ramírez con Yungay",
+        "COM_NAME": "Natales",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 117.94,
+        "Promedio_dia_de_semana": 129.98,
+        "Promedio_fin_de_semana": 87.85
+      },
+      {
+        "NOMBRE_CONTADOR": "Costanera Club Hípico",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 220.44,
+        "Promedio_dia_de_semana": 209.34,
+        "Promedio_fin_de_semana": 248.18
+      },
+      {
+        "NOMBRE_CONTADOR": "Costanera con Kuzma Slavic",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 173.28,
+        "Promedio_dia_de_semana": 165,
+        "Promedio_fin_de_semana": 193.97
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Rodríguez con Errázuriz",
+        "COM_NAME": "Buin",
+        "REGION_NAME": "Metropolitana de Santiago",
+        "Media_diaria": 528.7,
+        "Promedio_dia_de_semana": 570.46,
+        "Promedio_fin_de_semana": 424.5
+      },
+      {
+        "NOMBRE_CONTADOR": "O'Higgins entre Topacio y J. Brancoli",
+        "COM_NAME": "Talagante",
+        "REGION_NAME": "Metropolitana de Santiago",
+        "Media_diaria": 580.29,
+        "Promedio_dia_de_semana": 601.37,
+        "Promedio_fin_de_semana": 527.87
+      },
+      {
+        "NOMBRE_CONTADOR": "O'Higgins frente a Tottus (Norte)",
+        "COM_NAME": "Talagante",
+        "REGION_NAME": "Metropolitana de Santiago",
+        "Media_diaria": 109.85,
+        "Promedio_dia_de_semana": 115.78,
+        "Promedio_fin_de_semana": 95.1
+      },
+      {
+        "NOMBRE_CONTADOR": "O'Higgins frente a Tottus (Sur)",
+        "COM_NAME": "Talagante",
+        "REGION_NAME": "Metropolitana de Santiago",
+        "Media_diaria": 111.98,
+        "Promedio_dia_de_semana": 120.19,
+        "Promedio_fin_de_semana": 91.58
+      },
+      {
+        "NOMBRE_CONTADOR": "Baquedano 1",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 143.38,
+        "Promedio_dia_de_semana": 160.33,
+        "Promedio_fin_de_semana": 92.5
+      },
+      {
+        "NOMBRE_CONTADOR": "Baquedano 2",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 190.52,
+        "Promedio_dia_de_semana": 215.53,
+        "Promedio_fin_de_semana": 128.19
+      },
+      {
+        "NOMBRE_CONTADOR": "Circunvalación 1",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 116.81,
+        "Promedio_dia_de_semana": 125.43,
+        "Promedio_fin_de_semana": 95.14
+      },
+      {
+        "NOMBRE_CONTADOR": "Circunvalación 2",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 134.57,
+        "Promedio_dia_de_semana": 141.85,
+        "Promedio_fin_de_semana": 116.24
+      },
+      {
+        "NOMBRE_CONTADOR": "Simpson Francisco Godoy",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 181.05,
+        "Promedio_dia_de_semana": 200.51,
+        "Promedio_fin_de_semana": 131.86
+      },
+      {
+        "NOMBRE_CONTADOR": "Simpson Hospital",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 146.79,
+        "Promedio_dia_de_semana": 160.03,
+        "Promedio_fin_de_semana": 113.67
+      },
+      {
+        "NOMBRE_CONTADOR": "Arata con Neghme",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 205.05,
+        "Promedio_dia_de_semana": 217.67,
+        "Promedio_fin_de_semana": 173.51
+      },
+      {
+        "NOMBRE_CONTADOR": "Neghme con Santa María",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 124.57,
+        "Promedio_dia_de_semana": 131.66,
+        "Promedio_fin_de_semana": 106.78
+      },
+      {
+        "NOMBRE_CONTADOR": "Rocca con Azolas",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 316.47,
+        "Promedio_dia_de_semana": 353.8,
+        "Promedio_fin_de_semana": 223.3
+      },
+      {
+        "NOMBRE_CONTADOR": "Rocca con Santa María",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 238.74,
+        "Promedio_dia_de_semana": 262.1,
+        "Promedio_fin_de_semana": 180.42
+      },
+      {
+        "NOMBRE_CONTADOR": "Santa María con Diego Portales",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 447.24,
+        "Promedio_dia_de_semana": 503.07,
+        "Promedio_fin_de_semana": 308.07
+      },
+      {
+        "NOMBRE_CONTADOR": "Santa María con Rocca",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 512.55,
+        "Promedio_dia_de_semana": 578.34,
+        "Promedio_fin_de_semana": 347.97
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Brasil - Avenida Ecuador",
+        "COM_NAME": "Chillán",
+        "REGION_NAME": "Ñuble",
+        "Media_diaria": 520.87,
+        "Promedio_dia_de_semana": 596.64,
+        "Promedio_fin_de_semana": 330.96
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Brasil - Maipón",
+        "COM_NAME": "Chillán",
+        "REGION_NAME": "Ñuble",
+        "Media_diaria": 717.71,
+        "Promedio_dia_de_semana": 842.88,
+        "Promedio_fin_de_semana": 405.1
+      },
+      {
+        "NOMBRE_CONTADOR": "Libertad - Avenida O'Higgins",
+        "COM_NAME": "Chillán",
+        "REGION_NAME": "Ñuble",
+        "Media_diaria": 181.98,
+        "Promedio_dia_de_semana": 215.72,
+        "Promedio_fin_de_semana": 97.16
+      },
+      {
+        "NOMBRE_CONTADOR": "Prat - Avenida Argentina",
+        "COM_NAME": "Chillán",
+        "REGION_NAME": "Ñuble",
+        "Media_diaria": 703.86,
+        "Promedio_dia_de_semana": 813.8,
+        "Promedio_fin_de_semana": 427.69
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Presidente Eduardo Frei con Enrique Abello",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 124.93,
+        "Promedio_dia_de_semana": 133.39,
+        "Promedio_fin_de_semana": 103.77
+      },
+      {
+        "NOMBRE_CONTADOR": "J. J. Pérez 233",
+        "COM_NAME": "La Calera",
+        "REGION_NAME": "Valparaíso",
+        "Media_diaria": 421.26,
+        "Promedio_dia_de_semana": 457.12,
+        "Promedio_fin_de_semana": 331.34
+      },
+      {
+        "NOMBRE_CONTADOR": "Arturo Prat 942",
+        "COM_NAME": "San Felipe",
+        "REGION_NAME": "Valparaíso",
+        "Media_diaria": 469.67,
+        "Promedio_dia_de_semana": 515.8,
+        "Promedio_fin_de_semana": 352.94
+      }
+    ],
+    "data-cbd22af7617727c6638596d385a971a9": [
+      {
+        "NOMBRE_CONTADOR": "Santiago Bueras con Lincoln",
+        "COM_NAME": "Natales",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 55.05,
+        "Promedio_dia_de_semana": 45.72,
+        "Promedio_fin_de_semana": 78.39,
+        "Razon": 0.5832376578645235,
+        "Orden": 1,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Regimiento",
+        "COM_NAME": "Puerto Montt",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 66.83,
+        "Promedio_dia_de_semana": 60.84,
+        "Promedio_fin_de_semana": 81.81,
+        "Razon": 0.7436743674367436,
+        "Orden": 2,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Grecia con Díaz Gana",
+        "COM_NAME": "Antofagasta",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 595.85,
+        "Promedio_dia_de_semana": 549.64,
+        "Promedio_fin_de_semana": 710.37,
+        "Razon": 0.7737376296859383,
+        "Orden": 3,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Ex Vía Férrea Ub.2",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 314.29,
+        "Promedio_dia_de_semana": 291.55,
+        "Promedio_fin_de_semana": 370.61,
+        "Razon": 0.7866760206146624,
+        "Orden": 4,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Costanera Manuel Bulnes",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 68.83,
+        "Promedio_dia_de_semana": 64.13,
+        "Promedio_fin_de_semana": 80.58,
+        "Razon": 0.7958550508811119,
+        "Orden": 5,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Ex Vía Férrea Ub.1",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 417.69,
+        "Promedio_dia_de_semana": 392.72,
+        "Promedio_fin_de_semana": 480.32,
+        "Razon": 0.8176215856095936,
+        "Orden": 6,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Costanera 5538",
+        "COM_NAME": "Coquimbo",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 1293.92,
+        "Promedio_dia_de_semana": 1227.1,
+        "Promedio_fin_de_semana": 1461.23,
+        "Razon": 0.8397719729269176,
+        "Orden": 7,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Costanera Coquimbo",
+        "COM_NAME": "Coquimbo",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 1025.74,
+        "Promedio_dia_de_semana": 973.66,
+        "Promedio_fin_de_semana": 1156.37,
+        "Razon": 0.8419969386960922,
+        "Orden": 8,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Costanera Club Hípico",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 220.44,
+        "Promedio_dia_de_semana": 209.34,
+        "Promedio_fin_de_semana": 248.18,
+        "Razon": 0.8435006849867032,
+        "Orden": 9,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Costanera con Kuzma Slavic",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 173.28,
+        "Promedio_dia_de_semana": 165,
+        "Promedio_fin_de_semana": 193.97,
+        "Razon": 0.8506470072691653,
+        "Orden": 10,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida del Mar con Cuatro Esquinas",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 1355.48,
+        "Promedio_dia_de_semana": 1292.77,
+        "Promedio_fin_de_semana": 1512.36,
+        "Razon": 0.8548030892115634,
+        "Orden": 11,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Salvador Allende con Circunvalación",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 32.51,
+        "Promedio_dia_de_semana": 31.22,
+        "Promedio_fin_de_semana": 35.75,
+        "Razon": 0.8732867132867133,
+        "Orden": 12,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida del Mar sector Faro",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 1258.93,
+        "Promedio_dia_de_semana": 1232.62,
+        "Promedio_fin_de_semana": 1324.8,
+        "Razon": 0.9304196859903381,
+        "Orden": 13,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Bahía Catalina - El Retiro",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 72.6,
+        "Promedio_dia_de_semana": 71.18,
+        "Promedio_fin_de_semana": 76.14,
+        "Razon": 0.9348568426582612,
+        "Orden": 14,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Carlos Condell - Avenida Caupolicán",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 19.22,
+        "Promedio_dia_de_semana": 18.92,
+        "Promedio_fin_de_semana": 20,
+        "Razon": 0.9460000000000001,
+        "Orden": 15,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Norte Sur",
+        "COM_NAME": "Puerto Montt",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 73.17,
+        "Promedio_dia_de_semana": 72.02,
+        "Promedio_fin_de_semana": 76.06,
+        "Razon": 0.9468840389166446,
+        "Orden": 16,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Norte Sur 2",
+        "COM_NAME": "Puerto Montt",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 108.01,
+        "Promedio_dia_de_semana": 106.45,
+        "Promedio_fin_de_semana": 111.93,
+        "Razon": 0.9510408290896095,
+        "Orden": 17,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Músicos con Los Creadores",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 113.25,
+        "Promedio_dia_de_semana": 111.67,
+        "Promedio_fin_de_semana": 117.23,
+        "Razon": 0.9525718672694703,
+        "Orden": 18,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Presidente Ibáñez 2",
+        "COM_NAME": "Puerto Montt",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 75.02,
+        "Promedio_dia_de_semana": 74.11,
+        "Promedio_fin_de_semana": 77.3,
+        "Razon": 0.958732212160414,
+        "Orden": 19,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Simpson - Carrera",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 8.86,
+        "Promedio_dia_de_semana": 8.76,
+        "Promedio_fin_de_semana": 9.12,
+        "Razon": 0.9605263157894738,
+        "Orden": 20,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "8 Oriente - Plaza Civica",
+        "COM_NAME": "Chiguayante",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 415.06,
+        "Promedio_dia_de_semana": 410.64,
+        "Promedio_fin_de_semana": 426.15,
+        "Razon": 0.9636043646603308,
+        "Orden": 21,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Pablos con Fundación",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 273.84,
+        "Promedio_dia_de_semana": 271.64,
+        "Promedio_fin_de_semana": 279.35,
+        "Razon": 0.9724002147843206,
+        "Orden": 22,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Pasaje 19 entre calle 5 y Océano Pacífico",
+        "COM_NAME": "Hualpén",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 24.91,
+        "Promedio_dia_de_semana": 24.8,
+        "Promedio_fin_de_semana": 25.19,
+        "Razon": 0.9845176657403731,
+        "Orden": 23,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Arturo Prat",
+        "COM_NAME": "Villarrica",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 76.08,
+        "Promedio_dia_de_semana": 76.05,
+        "Promedio_fin_de_semana": 76.16,
+        "Razon": 0.9985556722689076,
+        "Orden": 24,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "César Ercilla",
+        "COM_NAME": "Osorno",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 35.91,
+        "Promedio_dia_de_semana": 36,
+        "Promedio_fin_de_semana": 35.7,
+        "Razon": 1.0084033613445378,
+        "Orden": 25,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Tocopilla Aldunate",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 208.56,
+        "Promedio_dia_de_semana": 210.47,
+        "Promedio_fin_de_semana": 203.8,
+        "Razon": 1.032728164867517,
+        "Orden": 26,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida España con Avenida Presidente Pedro Aguirre Cerda",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 28.47,
+        "Promedio_dia_de_semana": 28.74,
+        "Promedio_fin_de_semana": 27.81,
+        "Razon": 1.0334412081984898,
+        "Orden": 27,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Eleuterio Ramírez - Manuel Rodríguez",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 65.82,
+        "Promedio_dia_de_semana": 66.73,
+        "Promedio_fin_de_semana": 63.54,
+        "Razon": 1.0502045955303747,
+        "Orden": 28,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Sargento Aldea - Manuel Rodríguez",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 54.18,
+        "Promedio_dia_de_semana": 55.01,
+        "Promedio_fin_de_semana": 52.13,
+        "Razon": 1.0552464991367734,
+        "Orden": 29,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Monseñor Fagnano con Pdte. Eduardo Frei",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 27.71,
+        "Promedio_dia_de_semana": 28.16,
+        "Promedio_fin_de_semana": 26.57,
+        "Razon": 1.0598419269853219,
+        "Orden": 30,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Dos Sur - General Medina",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 85.28,
+        "Promedio_dia_de_semana": 86.69,
+        "Promedio_fin_de_semana": 81.75,
+        "Razon": 1.060428134556575,
+        "Orden": 31,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Las Bandurrias",
+        "COM_NAME": "Padre Las Casas",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 52.92,
+        "Promedio_dia_de_semana": 53.8,
+        "Promedio_fin_de_semana": 50.7,
+        "Razon": 1.0611439842209072,
+        "Orden": 32,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Tótem - Francisco de Aguirre",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 650.99,
+        "Promedio_dia_de_semana": 662.69,
+        "Promedio_fin_de_semana": 621.77,
+        "Razon": 1.0658121170207635,
+        "Orden": 33,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Flamencos - Dos Sur",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 92.39,
+        "Promedio_dia_de_semana": 94.23,
+        "Promedio_fin_de_semana": 87.77,
+        "Razon": 1.0736014583570697,
+        "Orden": 34,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Río Maule",
+        "COM_NAME": "Talcahuano",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 159.55,
+        "Promedio_dia_de_semana": 162.88,
+        "Promedio_fin_de_semana": 151.23,
+        "Razon": 1.077034979832044,
+        "Orden": 35,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Las Hortensias",
+        "COM_NAME": "Talcahuano",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 279.92,
+        "Promedio_dia_de_semana": 285.95,
+        "Promedio_fin_de_semana": 264.82,
+        "Razon": 1.079790046069028,
+        "Orden": 36,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Carlos Condell - Bernardo O'Higgins",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 6.86,
+        "Promedio_dia_de_semana": 7.03,
+        "Promedio_fin_de_semana": 6.44,
+        "Razon": 1.091614906832298,
+        "Orden": 37,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Pasaje Padre Anselmo",
+        "COM_NAME": "Padre Las Casas",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 57.73,
+        "Promedio_dia_de_semana": 59.25,
+        "Promedio_fin_de_semana": 53.92,
+        "Razon": 1.0988501483679525,
+        "Orden": 38,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Oviedo Cavada",
+        "COM_NAME": "Antofagasta",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 42.93,
+        "Promedio_dia_de_semana": 44.11,
+        "Promedio_fin_de_semana": 39.99,
+        "Razon": 1.1030257564391097,
+        "Orden": 39,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Salvador Allende con Frei",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 71.9,
+        "Promedio_dia_de_semana": 73.92,
+        "Promedio_fin_de_semana": 66.85,
+        "Razon": 1.105759162303665,
+        "Orden": 40,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Kaukari con Henríquez",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 266.08,
+        "Promedio_dia_de_semana": 273.67,
+        "Promedio_fin_de_semana": 247.08,
+        "Razon": 1.107616966164805,
+        "Orden": 41,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Galvarino Riveros - Carlos Condell",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 9.75,
+        "Promedio_dia_de_semana": 10.03,
+        "Promedio_fin_de_semana": 9.03,
+        "Razon": 1.1107419712070874,
+        "Orden": 42,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Desiderio García con Carlos Dittborn",
+        "COM_NAME": "Talcahuano",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 191.31,
+        "Promedio_dia_de_semana": 197.19,
+        "Promedio_fin_de_semana": 176.61,
+        "Razon": 1.1165279429250892,
+        "Orden": 43,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Teniente Merino - Avenida Caupolicán",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 58.99,
+        "Promedio_dia_de_semana": 60.82,
+        "Promedio_fin_de_semana": 54.45,
+        "Razon": 1.1169880624426078,
+        "Orden": 44,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Sargento Aldea - Avenida Pangal",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 6.36,
+        "Promedio_dia_de_semana": 6.56,
+        "Promedio_fin_de_semana": 5.85,
+        "Razon": 1.1213675213675214,
+        "Orden": 45,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Independencia con Almirante Señoret",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 70.99,
+        "Promedio_dia_de_semana": 73.36,
+        "Promedio_fin_de_semana": 65.05,
+        "Razon": 1.1277478862413528,
+        "Orden": 46,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "5 Oriente - 19 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 563.13,
+        "Promedio_dia_de_semana": 582.09,
+        "Promedio_fin_de_semana": 514.79,
+        "Razon": 1.1307329202198957,
+        "Orden": 47,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Salvador Allende con Regimiento Arica",
+        "COM_NAME": "Coquimbo",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 111.85,
+        "Promedio_dia_de_semana": 115.73,
+        "Promedio_fin_de_semana": 102.15,
+        "Razon": 1.1329417523250123,
+        "Orden": 48,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "O'Higgins entre Topacio y J. Brancoli",
+        "COM_NAME": "Talagante",
+        "REGION_NAME": "Metropolitana de Santiago",
+        "Media_diaria": 580.29,
+        "Promedio_dia_de_semana": 601.37,
+        "Promedio_fin_de_semana": 527.87,
+        "Razon": 1.1392388277416787,
+        "Orden": 49,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Monseñor Fagnano con Arauco",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 16.64,
+        "Promedio_dia_de_semana": 17.24,
+        "Promedio_fin_de_semana": 15.13,
+        "Razon": 1.1394580304031723,
+        "Orden": 50,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Creadores con Raúl Sáez",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 132.37,
+        "Promedio_dia_de_semana": 137.44,
+        "Promedio_fin_de_semana": 119.68,
+        "Razon": 1.1483957219251335,
+        "Orden": 51,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Neghme con Linderos",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 67.36,
+        "Promedio_dia_de_semana": 70.07,
+        "Promedio_fin_de_semana": 60.56,
+        "Razon": 1.1570343461030381,
+        "Orden": 52,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Robles con Los Notros",
+        "COM_NAME": "Coronel",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 206.63,
+        "Promedio_dia_de_semana": 215.03,
+        "Promedio_fin_de_semana": 185.61,
+        "Razon": 1.1585043909272128,
+        "Orden": 53,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Parque Kaukari Sur",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 110.32,
+        "Promedio_dia_de_semana": 115.18,
+        "Promedio_fin_de_semana": 98.14,
+        "Razon": 1.173629508864887,
+        "Orden": 54,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Aldunate con Juan Antonio Ríos",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 206.94,
+        "Promedio_dia_de_semana": 216.18,
+        "Promedio_fin_de_semana": 183.82,
+        "Razon": 1.176041780002176,
+        "Orden": 55,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Pablo Neruda con Javiera Carrera 2",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 541.47,
+        "Promedio_dia_de_semana": 567.42,
+        "Promedio_fin_de_semana": 476.47,
+        "Razon": 1.1908829517073476,
+        "Orden": 56,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "México con Tocopilla",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 144.6,
+        "Promedio_dia_de_semana": 151.53,
+        "Promedio_fin_de_semana": 127.24,
+        "Razon": 1.190899088337001,
+        "Orden": 57,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Conexión Alerce",
+        "COM_NAME": "Puerto Montt",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 1168.78,
+        "Promedio_dia_de_semana": 1228.95,
+        "Promedio_fin_de_semana": 1017.19,
+        "Razon": 1.208181362380676,
+        "Orden": 58,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Vasco de Gama con Argentina",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 177.78,
+        "Promedio_dia_de_semana": 187.2,
+        "Promedio_fin_de_semana": 154.21,
+        "Razon": 1.2139290577783541,
+        "Orden": 59,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "O'Higgins frente a Tottus (Norte)",
+        "COM_NAME": "Talagante",
+        "REGION_NAME": "Metropolitana de Santiago",
+        "Media_diaria": 109.85,
+        "Promedio_dia_de_semana": 115.78,
+        "Promedio_fin_de_semana": 95.1,
+        "Razon": 1.2174553101997898,
+        "Orden": 60,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Benigno Díaz - Poli Deportivo",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 40.33,
+        "Promedio_dia_de_semana": 42.49,
+        "Promedio_fin_de_semana": 34.86,
+        "Razon": 1.2188755020080322,
+        "Orden": 61,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Circunvalación 2",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 134.57,
+        "Promedio_dia_de_semana": 141.85,
+        "Promedio_fin_de_semana": 116.24,
+        "Razon": 1.2203200275292498,
+        "Orden": 62,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Pablo Neruda con Javiera Carrera 1",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 676.1,
+        "Promedio_dia_de_semana": 713.26,
+        "Promedio_fin_de_semana": 583.08,
+        "Razon": 1.2232626740755985,
+        "Orden": 63,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Alonso de Ercilla con Frei Bonn",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 383.04,
+        "Promedio_dia_de_semana": 404.48,
+        "Promedio_fin_de_semana": 329.39,
+        "Razon": 1.2279668478095875,
+        "Orden": 64,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Francisco de Aguirre Norte",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 301.94,
+        "Promedio_dia_de_semana": 319,
+        "Promedio_fin_de_semana": 259.22,
+        "Razon": 1.2306149216881412,
+        "Orden": 65,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Neghme con Santa María",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 124.57,
+        "Promedio_dia_de_semana": 131.66,
+        "Promedio_fin_de_semana": 106.78,
+        "Razon": 1.233002434912905,
+        "Orden": 66,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Francisco de Aguirre Sur",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 290.91,
+        "Promedio_dia_de_semana": 307.85,
+        "Promedio_fin_de_semana": 248.52,
+        "Razon": 1.2387333011427653,
+        "Orden": 67,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Braulio Arenas",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 59.04,
+        "Promedio_dia_de_semana": 62.59,
+        "Promedio_fin_de_semana": 50.19,
+        "Razon": 1.2470611675632597,
+        "Orden": 68,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Arata con Neghme",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 205.05,
+        "Promedio_dia_de_semana": 217.67,
+        "Promedio_fin_de_semana": 173.51,
+        "Razon": 1.254509826522967,
+        "Orden": 69,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Coñoepan",
+        "COM_NAME": "Padre Las Casas",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 89.89,
+        "Promedio_dia_de_semana": 95.4,
+        "Promedio_fin_de_semana": 76.01,
+        "Razon": 1.2550980134192868,
+        "Orden": 70,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Alonso de Ercilla con Calle Concepción",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 487.72,
+        "Promedio_dia_de_semana": 518.02,
+        "Promedio_fin_de_semana": 412.14,
+        "Razon": 1.2569029941282088,
+        "Orden": 71,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Pablo Neruda - Olimpia",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 744.93,
+        "Promedio_dia_de_semana": 791.26,
+        "Promedio_fin_de_semana": 628.92,
+        "Razon": 1.2581250397506838,
+        "Orden": 72,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Presidente Ibáñez 1",
+        "COM_NAME": "Puerto Montt",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 87.15,
+        "Promedio_dia_de_semana": 92.66,
+        "Promedio_fin_de_semana": 73.44,
+        "Razon": 1.2617102396514162,
+        "Orden": 73,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Ocalindo 1015",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 287.39,
+        "Promedio_dia_de_semana": 306.36,
+        "Promedio_fin_de_semana": 239.9,
+        "Razon": 1.2770320967069613,
+        "Orden": 74,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "René Soriano",
+        "COM_NAME": "Osorno",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 134.72,
+        "Promedio_dia_de_semana": 143.6,
+        "Promedio_fin_de_semana": 112.42,
+        "Razon": 1.2773527842020993,
+        "Orden": 75,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Chiflones",
+        "COM_NAME": "Coronel",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 275.21,
+        "Promedio_dia_de_semana": 293.78,
+        "Promedio_fin_de_semana": 228.67,
+        "Razon": 1.2847334586959374,
+        "Orden": 76,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Inés de Suarez",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 98.72,
+        "Promedio_dia_de_semana": 105.4,
+        "Promedio_fin_de_semana": 82.04,
+        "Razon": 1.2847391516333495,
+        "Orden": 77,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Presidente Eduardo Frei con Enrique Abello",
+        "COM_NAME": "Punta Arenas",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 124.93,
+        "Promedio_dia_de_semana": 133.39,
+        "Promedio_fin_de_semana": 103.77,
+        "Razon": 1.2854389515274163,
+        "Orden": 78,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "México con Arturo Prat",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 149.9,
+        "Promedio_dia_de_semana": 160.06,
+        "Promedio_fin_de_semana": 124.5,
+        "Razon": 1.2856224899598394,
+        "Orden": 79,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Vasco de Gama con Frei Bonn",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 469.28,
+        "Promedio_dia_de_semana": 502.21,
+        "Promedio_fin_de_semana": 386.89,
+        "Razon": 1.2980692186409575,
+        "Orden": 80,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Confines con Colima",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 385.94,
+        "Promedio_dia_de_semana": 413.36,
+        "Promedio_fin_de_semana": 317.52,
+        "Razon": 1.3018392542202066,
+        "Orden": 81,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Perú con Viña del Mar",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 103.9,
+        "Promedio_dia_de_semana": 111.27,
+        "Promedio_fin_de_semana": 85.43,
+        "Razon": 1.3024698583635723,
+        "Orden": 82,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Rancagua con Ocalindo",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 185.49,
+        "Promedio_dia_de_semana": 198.78,
+        "Promedio_fin_de_semana": 152.23,
+        "Razon": 1.3057872955396441,
+        "Orden": 83,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Alto Horno",
+        "COM_NAME": "Talcahuano",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 151.77,
+        "Promedio_dia_de_semana": 162.72,
+        "Promedio_fin_de_semana": 124.37,
+        "Razon": 1.3083541046876255,
+        "Orden": 84,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Teniente Merino - Chacabuco",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 42.57,
+        "Promedio_dia_de_semana": 45.66,
+        "Promedio_fin_de_semana": 34.88,
+        "Razon": 1.3090596330275228,
+        "Orden": 85,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Antofagasta con Ocalindo",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 144.46,
+        "Promedio_dia_de_semana": 154.95,
+        "Promedio_fin_de_semana": 118.2,
+        "Razon": 1.3109137055837563,
+        "Orden": 86,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "O'Higgins frente a Tottus (Sur)",
+        "COM_NAME": "Talagante",
+        "REGION_NAME": "Metropolitana de Santiago",
+        "Media_diaria": 111.98,
+        "Promedio_dia_de_semana": 120.19,
+        "Promedio_fin_de_semana": 91.58,
+        "Razon": 1.3124044551212055,
+        "Orden": 87,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Santiago Bueras con Rodoviario",
+        "COM_NAME": "Natales",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 74.16,
+        "Promedio_dia_de_semana": 79.61,
+        "Promedio_fin_de_semana": 60.53,
+        "Razon": 1.3152155955724434,
+        "Orden": 88,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Nueva Imperial",
+        "COM_NAME": "Hualpén",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 129.42,
+        "Promedio_dia_de_semana": 138.99,
+        "Promedio_fin_de_semana": 105.59,
+        "Razon": 1.316317833128137,
+        "Orden": 89,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Circunvalación 1",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 116.81,
+        "Promedio_dia_de_semana": 125.43,
+        "Promedio_fin_de_semana": 95.14,
+        "Razon": 1.3183729241118352,
+        "Orden": 90,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Última Esperanza con España",
+        "COM_NAME": "Natales",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 54.76,
+        "Promedio_dia_de_semana": 58.85,
+        "Promedio_fin_de_semana": 44.55,
+        "Razon": 1.3209876543209877,
+        "Orden": 91,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Simón Bolívar con Las Encinas",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 834.28,
+        "Promedio_dia_de_semana": 897.5,
+        "Promedio_fin_de_semana": 675.97,
+        "Razon": 1.3277216444516768,
+        "Orden": 92,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Teniente Merino - Puente Presidente Ibáñez",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 97.17,
+        "Promedio_dia_de_semana": 104.45,
+        "Promedio_fin_de_semana": 78.48,
+        "Razon": 1.3309123343527014,
+        "Orden": 93,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Los Laureles entre Los Pellines y Los Coihues",
+        "COM_NAME": "La Unión",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 77.51,
+        "Promedio_dia_de_semana": 83.59,
+        "Promedio_fin_de_semana": 62.33,
+        "Razon": 1.341087758703674,
+        "Orden": 94,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Carlos Ibáñez con P. Servidei",
+        "COM_NAME": "Natales",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 105.5,
+        "Promedio_dia_de_semana": 113.8,
+        "Promedio_fin_de_semana": 84.74,
+        "Razon": 1.3429313193297145,
+        "Orden": 95,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Rodríguez con Errázuriz",
+        "COM_NAME": "Buin",
+        "REGION_NAME": "Metropolitana de Santiago",
+        "Media_diaria": 528.7,
+        "Promedio_dia_de_semana": 570.46,
+        "Promedio_fin_de_semana": 424.5,
+        "Razon": 1.343839811542992,
+        "Orden": 96,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Alcázar",
+        "COM_NAME": "Los Ángeles",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 202.65,
+        "Promedio_dia_de_semana": 218.77,
+        "Promedio_fin_de_semana": 162.31,
+        "Razon": 1.3478528741297517,
+        "Orden": 97,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "San Juan con Escrivá de Balaguer",
+        "COM_NAME": "Machalí",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 1264.17,
+        "Promedio_dia_de_semana": 1365.79,
+        "Promedio_fin_de_semana": 1009.87,
+        "Razon": 1.3524414033489458,
+        "Orden": 98,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Valdivia",
+        "COM_NAME": "Antofagasta",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 181.76,
+        "Promedio_dia_de_semana": 196.46,
+        "Promedio_fin_de_semana": 145.02,
+        "Razon": 1.354709695214453,
+        "Orden": 99,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Luis Durand Norte",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 103.71,
+        "Promedio_dia_de_semana": 112.09,
+        "Promedio_fin_de_semana": 82.74,
+        "Razon": 1.3547256466038193,
+        "Orden": 100,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Chacabuco 1",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 301.98,
+        "Promedio_dia_de_semana": 326.49,
+        "Promedio_fin_de_semana": 240.89,
+        "Razon": 1.3553489144422766,
+        "Orden": 101,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "12 Norte con Pasaje 12 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 221.55,
+        "Promedio_dia_de_semana": 239.63,
+        "Promedio_fin_de_semana": 176.2,
+        "Razon": 1.3599886492622022,
+        "Orden": 102,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "República de Chile con San Joaquín",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 503.84,
+        "Promedio_dia_de_semana": 545.51,
+        "Promedio_fin_de_semana": 399.23,
+        "Razon": 1.366405330260752,
+        "Orden": 103,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Javiera Carrera con Simón Bolívar",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 296.77,
+        "Promedio_dia_de_semana": 321.5,
+        "Promedio_fin_de_semana": 234.87,
+        "Razon": 1.3688423383148125,
+        "Orden": 104,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Huichahue",
+        "COM_NAME": "Padre Las Casas",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 73.49,
+        "Promedio_dia_de_semana": 79.63,
+        "Promedio_fin_de_semana": 58.09,
+        "Razon": 1.3708039249440522,
+        "Orden": 105,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Gabriela Mistral - Andes",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 518.58,
+        "Promedio_dia_de_semana": 562.14,
+        "Promedio_fin_de_semana": 409.46,
+        "Razon": 1.3728813559322035,
+        "Orden": 106,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Antonio Matta 1",
+        "COM_NAME": "Antofagasta",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 322.55,
+        "Promedio_dia_de_semana": 350.01,
+        "Promedio_fin_de_semana": 253.96,
+        "Razon": 1.3782091667979208,
+        "Orden": 107,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "J. J. Pérez 233",
+        "COM_NAME": "La Calera",
+        "REGION_NAME": "Valparaíso",
+        "Media_diaria": 421.26,
+        "Promedio_dia_de_semana": 457.12,
+        "Promedio_fin_de_semana": 331.34,
+        "Razon": 1.3796100682078833,
+        "Orden": 108,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "El Palomar con Luis Flores",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 166.6,
+        "Promedio_dia_de_semana": 180.94,
+        "Promedio_fin_de_semana": 130.76,
+        "Razon": 1.383756500458856,
+        "Orden": 109,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "11 Oriente con 17 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 644.36,
+        "Promedio_dia_de_semana": 700.94,
+        "Promedio_fin_de_semana": 502.9,
+        "Razon": 1.3937959832968783,
+        "Orden": 110,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Antonio Matta 2",
+        "COM_NAME": "Antofagasta",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 347.33,
+        "Promedio_dia_de_semana": 378.02,
+        "Promedio_fin_de_semana": 270.51,
+        "Razon": 1.397434475620125,
+        "Orden": 111,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "A Tuniche 1128",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 227.97,
+        "Promedio_dia_de_semana": 248.51,
+        "Promedio_fin_de_semana": 176.72,
+        "Razon": 1.4062358533272974,
+        "Orden": 112,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Nahuelbuta",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 56.65,
+        "Promedio_dia_de_semana": 61.74,
+        "Promedio_fin_de_semana": 43.88,
+        "Razon": 1.4070191431175934,
+        "Orden": 113,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Simpson Hospital",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 146.79,
+        "Promedio_dia_de_semana": 160.03,
+        "Promedio_fin_de_semana": 113.67,
+        "Razon": 1.407847277205947,
+        "Orden": 114,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Hochstetter - O'Higgins",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 572.59,
+        "Promedio_dia_de_semana": 624.99,
+        "Promedio_fin_de_semana": 441.46,
+        "Razon": 1.4157341548498166,
+        "Orden": 115,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Gaspar Marín con Monjitas",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 106.63,
+        "Promedio_dia_de_semana": 116.53,
+        "Promedio_fin_de_semana": 81.91,
+        "Razon": 1.4226590159931634,
+        "Orden": 116,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Rodríguez",
+        "COM_NAME": "Concepción",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 757.78,
+        "Promedio_dia_de_semana": 828.51,
+        "Promedio_fin_de_semana": 580.94,
+        "Razon": 1.4261541639411985,
+        "Orden": 117,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Gabriela Mistral - Recreo",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 481.64,
+        "Promedio_dia_de_semana": 527.61,
+        "Promedio_fin_de_semana": 366.55,
+        "Razon": 1.4393943527486017,
+        "Orden": 118,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "6 Oriente - 7 norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 639.48,
+        "Promedio_dia_de_semana": 699.9,
+        "Promedio_fin_de_semana": 485.84,
+        "Razon": 1.440597727646962,
+        "Orden": 119,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Hochstetter - Pucón",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 280.82,
+        "Promedio_dia_de_semana": 307.96,
+        "Promedio_fin_de_semana": 212.83,
+        "Razon": 1.4469764600855142,
+        "Orden": 120,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Juan Antonio Ríos",
+        "COM_NAME": "Villarrica",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 61.88,
+        "Promedio_dia_de_semana": 67.87,
+        "Promedio_fin_de_semana": 46.89,
+        "Razon": 1.4474301556835147,
+        "Orden": 121,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "5 Oriente - 12 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 369.57,
+        "Promedio_dia_de_semana": 405.63,
+        "Promedio_fin_de_semana": 279.82,
+        "Razon": 1.4496104638696305,
+        "Orden": 122,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Argentina con Arturo Prat",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 321.38,
+        "Promedio_dia_de_semana": 352.67,
+        "Promedio_fin_de_semana": 243.1,
+        "Razon": 1.4507198683669273,
+        "Orden": 123,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Rocca con Santa María",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 238.74,
+        "Promedio_dia_de_semana": 262.1,
+        "Promedio_fin_de_semana": 180.42,
+        "Razon": 1.4527214277796257,
+        "Orden": 124,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "J. Cisternas con Cerro Alegre",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 234.87,
+        "Promedio_dia_de_semana": 257.95,
+        "Promedio_fin_de_semana": 177.1,
+        "Razon": 1.4565217391304348,
+        "Orden": 125,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Balmaceda esquina Prieto Norte",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 522.51,
+        "Promedio_dia_de_semana": 574.21,
+        "Promedio_fin_de_semana": 393.05,
+        "Razon": 1.4609082813891363,
+        "Orden": 126,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Arturo Prat 942",
+        "COM_NAME": "San Felipe",
+        "REGION_NAME": "Valparaíso",
+        "Media_diaria": 469.67,
+        "Promedio_dia_de_semana": 515.8,
+        "Promedio_fin_de_semana": 352.94,
+        "Razon": 1.4614382047940158,
+        "Orden": 127,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "General Oscar Bonilla con Pampa Graneros",
+        "COM_NAME": "Angol",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 133.27,
+        "Promedio_dia_de_semana": 146.62,
+        "Promedio_fin_de_semana": 99.83,
+        "Razon": 1.4686967845337073,
+        "Orden": 128,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Roosevelt con D. Urrejola",
+        "COM_NAME": "Concepción",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 1139.41,
+        "Promedio_dia_de_semana": 1253.62,
+        "Promedio_fin_de_semana": 853.38,
+        "Razon": 1.4690056012561812,
+        "Orden": 129,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Ramírez con Yungay",
+        "COM_NAME": "Natales",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 117.94,
+        "Promedio_dia_de_semana": 129.98,
+        "Promedio_fin_de_semana": 87.85,
+        "Razon": 1.4795674445076836,
+        "Orden": 130,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Parque Kaukari Norte",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 632.54,
+        "Promedio_dia_de_semana": 697.43,
+        "Promedio_fin_de_semana": 470.31,
+        "Razon": 1.4829155238034486,
+        "Orden": 131,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Simpson Errázuriz",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 71.91,
+        "Promedio_dia_de_semana": 79.31,
+        "Promedio_fin_de_semana": 53.32,
+        "Razon": 1.4874343585896475,
+        "Orden": 132,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Julio Zegers",
+        "COM_NAME": "Villarrica",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 97.09,
+        "Promedio_dia_de_semana": 107.13,
+        "Promedio_fin_de_semana": 71.97,
+        "Razon": 1.488536890370988,
+        "Orden": 133,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "10 Oriente con 14 Sur",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 354.04,
+        "Promedio_dia_de_semana": 391.86,
+        "Promedio_fin_de_semana": 259.41,
+        "Razon": 1.5105817046374463,
+        "Orden": 134,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Argentina con Vasco de Gama",
+        "COM_NAME": "Calama",
+        "REGION_NAME": "Antofagasta",
+        "Media_diaria": 215.6,
+        "Promedio_dia_de_semana": 238.73,
+        "Promedio_fin_de_semana": 157.74,
+        "Razon": 1.51343983770762,
+        "Orden": 135,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Simpson Francisco Godoy",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 181.05,
+        "Promedio_dia_de_semana": 200.51,
+        "Promedio_fin_de_semana": 131.86,
+        "Razon": 1.5206279387228876,
+        "Orden": 136,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Andes Temuco",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 584.65,
+        "Promedio_dia_de_semana": 649.47,
+        "Promedio_fin_de_semana": 422.44,
+        "Razon": 1.537425433197614,
+        "Orden": 137,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Colipí 3",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 144.66,
+        "Promedio_dia_de_semana": 161.06,
+        "Promedio_fin_de_semana": 103.39,
+        "Razon": 1.5577908888673953,
+        "Orden": 138,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Juan Mackenna",
+        "COM_NAME": "Osorno",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 345.16,
+        "Promedio_dia_de_semana": 384.71,
+        "Promedio_fin_de_semana": 246.44,
+        "Razon": 1.5610696315533192,
+        "Orden": 139,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "6 Oriente - Centro",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 659.35,
+        "Promedio_dia_de_semana": 733.81,
+        "Promedio_fin_de_semana": 469.13,
+        "Razon": 1.5641932939696885,
+        "Orden": 140,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "El Palomar Frente a Santa Isabel",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 240.64,
+        "Promedio_dia_de_semana": 268.37,
+        "Promedio_fin_de_semana": 171.3,
+        "Razon": 1.5666666666666667,
+        "Orden": 141,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "J. Cisternas con San Joaquín",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 157.04,
+        "Promedio_dia_de_semana": 175.11,
+        "Promedio_fin_de_semana": 111.63,
+        "Razon": 1.5686643375436713,
+        "Orden": 142,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Vicente Zorrilla con Avenida Islón",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 263.14,
+        "Promedio_dia_de_semana": 293.59,
+        "Promedio_fin_de_semana": 187.09,
+        "Razon": 1.5692447485167564,
+        "Orden": 143,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Victoria",
+        "COM_NAME": "Victoria",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 141.12,
+        "Promedio_dia_de_semana": 157.58,
+        "Promedio_fin_de_semana": 99.81,
+        "Razon": 1.5787997194669874,
+        "Orden": 144,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Rocca con Azolas",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 316.47,
+        "Promedio_dia_de_semana": 353.8,
+        "Promedio_fin_de_semana": 223.3,
+        "Razon": 1.5844155844155843,
+        "Orden": 145,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Francisco Salazar frente a Pablo VI",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 331.26,
+        "Promedio_dia_de_semana": 370.96,
+        "Promedio_fin_de_semana": 231.93,
+        "Razon": 1.5994481093433361,
+        "Orden": 146,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Gabriel González con Cuatro Esquinas",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 175.93,
+        "Promedio_dia_de_semana": 197.19,
+        "Promedio_fin_de_semana": 122.71,
+        "Razon": 1.6069594980034227,
+        "Orden": 147,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Concepción",
+        "COM_NAME": "Osorno",
+        "REGION_NAME": "Los Lagos",
+        "Media_diaria": 94.07,
+        "Promedio_dia_de_semana": 105.77,
+        "Promedio_fin_de_semana": 64.84,
+        "Razon": 1.631246144355336,
+        "Orden": 148,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Santa María con Diego Portales",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 447.24,
+        "Promedio_dia_de_semana": 503.07,
+        "Promedio_fin_de_semana": 308.07,
+        "Razon": 1.6329730256110624,
+        "Orden": 149,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Santa María con Rocca",
+        "COM_NAME": "Arica",
+        "REGION_NAME": "Arica y Parinacota",
+        "Media_diaria": 512.55,
+        "Promedio_dia_de_semana": 578.34,
+        "Promedio_fin_de_semana": 347.97,
+        "Razon": 1.6620398310199154,
+        "Orden": 150,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "5 Oriente - 11 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 314.65,
+        "Promedio_dia_de_semana": 354.21,
+        "Promedio_fin_de_semana": 212.69,
+        "Razon": 1.665381541210212,
+        "Orden": 151,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Baquedano 2",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 190.52,
+        "Promedio_dia_de_semana": 215.53,
+        "Promedio_fin_de_semana": 128.19,
+        "Razon": 1.6813323972228724,
+        "Orden": 152,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Alameda",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 786.05,
+        "Promedio_dia_de_semana": 891.23,
+        "Promedio_fin_de_semana": 522.96,
+        "Razon": 1.7042029983172708,
+        "Orden": 153,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Circunvalación",
+        "COM_NAME": "Victoria",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 198.3,
+        "Promedio_dia_de_semana": 224.9,
+        "Promedio_fin_de_semana": 131.73,
+        "Razon": 1.7072800425111974,
+        "Orden": 154,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Lynch",
+        "COM_NAME": "Los Ángeles",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 316.76,
+        "Promedio_dia_de_semana": 359.42,
+        "Promedio_fin_de_semana": 210,
+        "Razon": 1.7115238095238097,
+        "Orden": 155,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Chacabuco 2",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 218.61,
+        "Promedio_dia_de_semana": 248.35,
+        "Promedio_fin_de_semana": 144.33,
+        "Razon": 1.7207094852075104,
+        "Orden": 156,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Cabello",
+        "COM_NAME": "Santa Cruz",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 239.61,
+        "Promedio_dia_de_semana": 272.27,
+        "Promedio_fin_de_semana": 157.59,
+        "Razon": 1.7277111491845927,
+        "Orden": 157,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Ongolmo con Barros Arana",
+        "COM_NAME": "Concepción",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 568.46,
+        "Promedio_dia_de_semana": 646.3,
+        "Promedio_fin_de_semana": 373.49,
+        "Razon": 1.7304345497871427,
+        "Orden": 158,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Luis Durand Sur",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 487.8,
+        "Promedio_dia_de_semana": 554.62,
+        "Promedio_fin_de_semana": 320.29,
+        "Razon": 1.7316182209872302,
+        "Orden": 159,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Baquedano 1",
+        "COM_NAME": "Valdivia",
+        "REGION_NAME": "Los Ríos",
+        "Media_diaria": 143.38,
+        "Promedio_dia_de_semana": 160.33,
+        "Promedio_fin_de_semana": 92.5,
+        "Razon": 1.7332972972972975,
+        "Orden": 160,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Chorrillos",
+        "COM_NAME": "Victoria",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 190.79,
+        "Promedio_dia_de_semana": 217.43,
+        "Promedio_fin_de_semana": 123.77,
+        "Razon": 1.756726185666963,
+        "Orden": 161,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Colipí 2",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 257.69,
+        "Promedio_dia_de_semana": 294.19,
+        "Promedio_fin_de_semana": 167.3,
+        "Razon": 1.7584578601315002,
+        "Orden": 162,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Gabriel González con Huanhualí",
+        "COM_NAME": "La Serena",
+        "REGION_NAME": "Coquimbo",
+        "Media_diaria": 192.21,
+        "Promedio_dia_de_semana": 219.22,
+        "Promedio_fin_de_semana": 124.57,
+        "Razon": 1.7598137593321026,
+        "Orden": 163,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Ricardo Vicuña 536",
+        "COM_NAME": "Los Ángeles",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 498.68,
+        "Promedio_dia_de_semana": 570.23,
+        "Promedio_fin_de_semana": 319.63,
+        "Razon": 1.7840315364640367,
+        "Orden": 164,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Antonio Matta",
+        "COM_NAME": "Villarrica",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 95.04,
+        "Promedio_dia_de_semana": 108.73,
+        "Promedio_fin_de_semana": 60.85,
+        "Razon": 1.7868529170090386,
+        "Orden": 165,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Colipí 1",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 442.33,
+        "Promedio_dia_de_semana": 506.17,
+        "Promedio_fin_de_semana": 282.54,
+        "Razon": 1.7914985488780348,
+        "Orden": 166,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Estación - Millan",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 779.83,
+        "Promedio_dia_de_semana": 892.38,
+        "Promedio_fin_de_semana": 497.85,
+        "Razon": 1.7924676107261222,
+        "Orden": 167,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Riquelme",
+        "COM_NAME": "Victoria",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 79.38,
+        "Promedio_dia_de_semana": 90.84,
+        "Promedio_fin_de_semana": 50.67,
+        "Razon": 1.792776791000592,
+        "Orden": 168,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Brasil - Avenida Ecuador",
+        "COM_NAME": "Chillán",
+        "REGION_NAME": "Ñuble",
+        "Media_diaria": 520.87,
+        "Promedio_dia_de_semana": 596.64,
+        "Promedio_fin_de_semana": 330.96,
+        "Razon": 1.8027556200145034,
+        "Orden": 169,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Manuel Rodríguez - Colegio Gabriela Mistral",
+        "COM_NAME": "Aysén",
+        "REGION_NAME": "Aysén",
+        "Media_diaria": 6.9,
+        "Promedio_dia_de_semana": 7.85,
+        "Promedio_fin_de_semana": 4.34,
+        "Razon": 1.8087557603686635,
+        "Orden": 170,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Eleuterio Ramírez con Valdivia",
+        "COM_NAME": "Natales",
+        "REGION_NAME": "Magallanes",
+        "Media_diaria": 41.12,
+        "Promedio_dia_de_semana": 47.19,
+        "Promedio_fin_de_semana": 25.93,
+        "Razon": 1.8198997300424218,
+        "Orden": 171,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Estación - Carrera Pinto",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 302.91,
+        "Promedio_dia_de_semana": 348.38,
+        "Promedio_fin_de_semana": 188.98,
+        "Razon": 1.8434755000529157,
+        "Orden": 172,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "San Martín con Caupolicán",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 494.3,
+        "Promedio_dia_de_semana": 569.65,
+        "Promedio_fin_de_semana": 305.54,
+        "Razon": 1.8644040060221245,
+        "Orden": 173,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Arturo Prat esquina A. Bello",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 593.28,
+        "Promedio_dia_de_semana": 685.1,
+        "Promedio_fin_de_semana": 362.58,
+        "Razon": 1.889514038281207,
+        "Orden": 174,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Prat - Avenida Argentina",
+        "COM_NAME": "Chillán",
+        "REGION_NAME": "Ñuble",
+        "Media_diaria": 703.86,
+        "Promedio_dia_de_semana": 813.8,
+        "Promedio_fin_de_semana": 427.69,
+        "Razon": 1.902780050971498,
+        "Orden": 175,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "O'Higgins",
+        "COM_NAME": "Concepción",
+        "REGION_NAME": "Biobío",
+        "Media_diaria": 658.15,
+        "Promedio_dia_de_semana": 762.63,
+        "Promedio_fin_de_semana": 396.14,
+        "Razon": 1.9251527237845207,
+        "Orden": 176,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Chacabuco 3",
+        "COM_NAME": "Copiapó",
+        "REGION_NAME": "Atacama",
+        "Media_diaria": 72.42,
+        "Promedio_dia_de_semana": 84.01,
+        "Promedio_fin_de_semana": 43.44,
+        "Razon": 1.9339318600368327,
+        "Orden": 177,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "San Martín con Mackenna",
+        "COM_NAME": "Temuco",
+        "REGION_NAME": "La Araucanía",
+        "Media_diaria": 511.94,
+        "Promedio_dia_de_semana": 596.58,
+        "Promedio_fin_de_semana": 300.58,
+        "Razon": 1.9847627919355915,
+        "Orden": 178,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "18 Oriente con 6 Sur",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 300.14,
+        "Promedio_dia_de_semana": 350.84,
+        "Promedio_fin_de_semana": 173.83,
+        "Razon": 2.0182937352585855,
+        "Orden": 179,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "18 Oriente con 2 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 310.84,
+        "Promedio_dia_de_semana": 364.57,
+        "Promedio_fin_de_semana": 176.52,
+        "Razon": 2.0653183775209607,
+        "Orden": 180,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Avenida Brasil - Maipón",
+        "COM_NAME": "Chillán",
+        "REGION_NAME": "Ñuble",
+        "Media_diaria": 717.71,
+        "Promedio_dia_de_semana": 842.88,
+        "Promedio_fin_de_semana": 405.1,
+        "Razon": 2.080671439150827,
+        "Orden": 181,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Millan - Alcazar",
+        "COM_NAME": "Rancagua",
+        "REGION_NAME": "O'Higgins",
+        "Media_diaria": 885.72,
+        "Promedio_dia_de_semana": 1041.4,
+        "Promedio_fin_de_semana": 496.08,
+        "Razon": 2.099258184163845,
+        "Orden": 182,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "Libertad - Avenida O'Higgins",
+        "COM_NAME": "Chillán",
+        "REGION_NAME": "Ñuble",
+        "Media_diaria": 181.98,
+        "Promedio_dia_de_semana": 215.72,
+        "Promedio_fin_de_semana": 97.16,
+        "Razon": 2.220255249073693,
+        "Orden": 183,
+        "Uno": 1
+      },
+      {
+        "NOMBRE_CONTADOR": "11 Oriente con 5 Norte",
+        "COM_NAME": "Talca",
+        "REGION_NAME": "Maule",
+        "Media_diaria": 978.23,
+        "Promedio_dia_de_semana": 1201.81,
+        "Promedio_fin_de_semana": 418.6,
+        "Razon": 2.8710224558050643,
+        "Orden": 184,
+        "Uno": 1
+      }
+    ]
+  }
+}
