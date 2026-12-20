@@ -19,7 +19,7 @@
 
 
 <main class="layout-grid">
-  
+
 <body> 
     <!--Navigation bar for accessing to Main Project and portfolio tasks-->     
     <nav class="navbar">
@@ -62,21 +62,41 @@ Through different visualisations, this project aims to identify the real possibi
 
     
     <!-- We're organising the page into sections, with each section containing a chart, title and a description -->
-    <section>
+    <section class="block">
         <div class="chart-description">
-            <h2>Current bicycle lanes in Chile</h2>
-            <p> Length of bicycle Lanes opened in Chile per year.
-            </p>
+           
+ 
         </div>
 
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location1"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+             <figure class="block__media">
+        <figure id="Location1"></figure>  alt="Descripción del gráfico">
+      </figure>
+      <div class="block__text">
+                 <div class="chart-description">
+                     <h2>Current bicycle lanes in Chile</h2>
+                     <p>Length of bicycle Lanes opened in Chile per year.</p>
+                 </div>
+      </div>
+
+
+
+        
+    </section>
+        <section class="block">
+        <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
 
         <p>Let's see in a map. Metropolitan Region is interesting to see bigger</p>
         <figure id="Location7"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
 
     </section>
 
+
+
+
+
+
+
+    
         <section>
         <div class="chart-description">
             <h2>Regional approach</h2>
