@@ -234,7 +234,7 @@ img {
 .block__media iframe {
   aspect-ratio: 4 / 3;      /* los iframes no tienen altura natural */
 }
-.block__media > div {
+.block__media .vega-embed {
   width: 100%;
 }
 /* En móvil: apilar, siempre figura arriba */
