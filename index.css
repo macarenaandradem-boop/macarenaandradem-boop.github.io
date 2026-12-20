@@ -234,9 +234,9 @@ img {
 .block__media iframe {
   aspect-ratio: 4 / 3;      /* los iframes no tienen altura natural */
 }
-.block__media .vega-embed {
-  width: 100%;
-}
+.block__media .vega-embed,
+.chart-full .vega-embed { width: 100%; }
+
 /* En móvil: apilar, siempre figura arriba */
 @media (max-width: 700px) {
   .block,
@@ -245,6 +245,11 @@ img {
   }
 }
 
+
+.chart-full { margin-bottom: 3rem; }
+.chart-full figure { margin: 0; }
+
+.chart-panel[hidden] { display: none; }  /* por si tu CSS le pone display a .chart-panel */
 
 
 
