@@ -343,3 +343,99 @@ img {
 .btn:disabled {
   box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
 }
+
+/* +++++++++++++++++++++++++++++++++++++++
+  SECTION NAVIGATION (dots)
+  +++++++++++++++++++++++++++++++++++++++ */
+
+/* Smooth jump to a section, leaving room for the fixed navbar */
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 80px; }
+
+/* Room at the end of the page so the dots never cover the last chart */
+.layout-grid { padding-bottom: 5rem; }
+
+/* Two stacked charts in a full-width section */
+.chart-full figure + figure { margin-top: 2rem; }
+
+.section-nav {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  padding: 10px 18px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border-radius: 999px;
+  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
+}
+
+.section-nav ul {
+  display: flex;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* The dot */
+.section-nav a {
+  position: relative;
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #7a8a90;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Bigger invisible click area (the dot alone is too small to tap) */
+.section-nav a::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+
+.section-nav a:hover,
+.section-nav a[aria-current="true"] {
+  background: #229399;
+}
+
+.section-nav a[aria-current="true"] {
+  transform: scale(1.35);
+}
+
+.section-nav a:focus-visible {
+  outline: 3px solid #f4b400;
+  outline-offset: 3px;
+}
+
+/* Section name: appears above the dot on hover or keyboard focus */
+.section-nav__label {
+  position: absolute;
+  bottom: calc(100% + 16px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #080911;
+  color: #fff;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+.section-nav a:hover .section-nav__label,
+.section-nav a:focus-visible .section-nav__label {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .section-nav a,
+  .section-nav__label { transition: none; }
+}
