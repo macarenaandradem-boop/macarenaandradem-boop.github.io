@@ -1,23 +1,22 @@
-
 <!DOCTYPE html>
 <html lang="en">
- 
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bikes in Chile</title>
- 
-    <link rel="stylesheet" type="text/css" href="index.css">
+
+    <link rel="stylesheet" type="text/css" href="index.css?v=2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
- 
+
     <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
 </head>
- 
+
 <body>
     <main class="layout-grid">
- 
+
         <!-- Navigation bar for accessing the main project and portfolio tasks -->
         <nav class="navbar">
             <div class="logo">
@@ -30,7 +29,7 @@
                 <li><a href="https://macarenaandradem-boop.github.io/portfolio.html" class="btn">Portfolio</a></li>
             </ul>
         </nav>
- 
+
         <!-- Hero section -->
         <section class="hero" id="hero">
             <div class="hero-content">
@@ -45,7 +44,7 @@
                 </a>
             </span>
         </section>
- 
+
         <!-- Introduction -->
         <p>
             In March 2026, the first two sections (out of a total of three) of the “Nueva Ciclovía Alameda” (New Alameda Cycle Path) were inaugurated, a project that aimed to construct a total of 8 kilometres of cycle path, connecting with other cycle roads and providing more sustainable commuting for Santiago’s citizens.
@@ -54,13 +53,13 @@
             The decision sparked an intense public debate about the project’s utility and its impact on territorial equity within the city, since the missing section spanned districts with lower socioeconomic access.
             Through different visualisations, this project aims to identify the real possibilities for riding a bike in Chile based on socioeconomic factors, and its impacts on the environment and on reducing the vehicle fleet.
         </p>
- 
+
         <!--
             Each section is a flex row: chart (.block__media) + text (.block__text).
             Add "block--reversed" to swap sides. Every chart goes in a <div> with an id,
             and that id is matched to a spec in the script at the bottom of the page.
         -->
- 
+
         <section class="block" id="lanes">
             <figure class="block__media">
                 <div id="Location1"></div>
@@ -70,7 +69,7 @@
                 <p>Length of bicycle lanes opened in Chile per year.</p>
             </div>
         </section>
- 
+
         <section class="block block--reversed" id="map">
             <figure class="block__media">
                 <div id="Location7"></div>
@@ -79,7 +78,7 @@
                 <p>Let's see in a map. Metropolitan Region is interesting to see bigger</p>
             </div>
         </section>
- 
+
         <section class="block" id="regions">
             <figure class="block__media">
                 <div id="Location2"></div>
@@ -89,7 +88,7 @@
                 <p>Length of bicycle lanes in Chile opened in Chile per year, per region</p>
             </div>
         </section>
- 
+
         <section class="block block--reversed" id="usage">
             <figure class="block__media">
                 <div id="Location10"></div>
@@ -99,7 +98,7 @@
                 <p>Counters: Bike usage in weekdays vs weekends.</p>
             </div>
         </section>
- 
+
         <section class="block" id="accidents">
             <figure class="block__media">
                 <div id="Location3"></div>
@@ -111,43 +110,58 @@
                 </p>
             </div>
         </section>
- 
+
         <!-- Chart without text: full width -->
         <section class="chart-full" id="serious-injuries">
             <figure>
                 <div id="Location4"></div>
             </figure>
         </section>
- 
+
         <!-- Chart switcher: full width, with text above -->
         <section class="chart-full" id="injury-types">
             <h2>Type of injuries by region</h2>
             <p>The next graphs were created with python, using colab.</p>
- 
+
             <div class="chart-switcher">
                 <div class="chart-buttons" role="group" aria-label="Choose a chart">
                     <button type="button" class="chart-btn is-active" data-target="Location5" aria-pressed="true">Compare all outcomes</button>
                     <button type="button" class="chart-btn" data-target="Location6" aria-pressed="false">Show per outcome</button>
                 </div>
- 
+
                 <figure id="Location5" class="chart-panel"></figure>
                 <figure id="Location6" class="chart-panel" hidden></figure>
             </div>
         </section>
- 
-        <section class="block">
-            <figure class="block__media">
+
+        <!-- Two charts, one below the other (no text) -->
+     <section class="block" id="per-inhabitants">
+            <figure>
                 <div id="Location8"></div>
             </figure>
-        </section>
-
-        <section class="block--reversed">
-            <figure class="block__media">
+     </section>
+         <section class="block--reversed">
+            <figure>
                 <div id="Location9"></div>
             </figure>
         </section>
 
     </main>
+
+    <!-- Section navigation: one dot per section, fixed at the bottom.
+         The label inside each link is the text shown on hover/focus. -->
+    <nav class="section-nav" aria-label="Page sections">
+        <ul>
+            <li><a href="#lanes"><span class="section-nav__label">Bicycle lanes in Chile</span></a></li>
+            <li><a href="#map"><span class="section-nav__label">Map of bicycle lanes</span></a></li>
+            <li><a href="#regions"><span class="section-nav__label">Regional approach</span></a></li>
+            <li><a href="#usage"><span class="section-nav__label">Usage</span></a></li>
+            <li><a href="#accidents"><span class="section-nav__label">Accidents</span></a></li>
+            <li><a href="#serious-injuries"><span class="section-nav__label">Serious injuries by region</span></a></li>
+            <li><a href="#injury-types"><span class="section-nav__label">Type of injuries by region</span></a></li>
+            <li><a href="#per-inhabitants"><span class="section-nav__label">Lanes per 1,000 inhabitants</span></a></li>
+        </ul>
+    </nav>
 
     <script>
         // ---------- Chart switcher (buttons) ----------
@@ -185,23 +199,68 @@
             Location10: "Counters_weekday_weekendv1.json"        // counters: weekdays vs weekends
         };
 
-        // Charts made of several panels (concat, facet, repeat) don't support width: "container"
+        // Charts made of several panels (concat, facet, repeat, row/column) don't support width: "container"
         const MULTI_VIEW_KEYS = ["hconcat", "vconcat", "concat", "facet", "repeat"];
+
+        function isMultiView(spec) {
+            const encoding = spec.encoding || {};
+            return MULTI_VIEW_KEYS.some(key => key in spec)
+                || "row" in encoding || "column" in encoding || "facet" in encoding;
+        }
+
+        // Multiplies every fixed width in a spec by k (also inside nested panels, but never the data)
+        function scaleWidths(node, k) {
+            if (Array.isArray(node)) {
+                node.forEach(item => scaleWidths(item, k));
+            } else if (node && typeof node === "object") {
+                ["width", "continuousWidth", "discreteWidth"].forEach(key => {
+                    if (typeof node[key] === "number") {
+                        node[key] = Math.max(20, Math.floor(node[key] * k));
+                    } else if (key === "width" && node[key] && typeof node[key].step === "number") {
+                        node[key].step = Math.max(3, Math.floor(node[key].step * k));
+                    }
+                });
+                Object.entries(node).forEach(([key, value]) => {
+                    if (key !== "data" && key !== "datasets") scaleWidths(value, k);
+                });
+            }
+        }
+
+        // Embeds a multi-panel chart and shrinks its panels until it fits inside its column
+        async function embedToFit(id, spec) {
+            const target = document.getElementById(id);
+            let result = await vegaEmbed(target, spec);
+
+            for (let attempt = 0; attempt < 5; attempt++) {
+                const box = target.querySelector(".vega-embed");
+                const drawing = target.querySelector("canvas, svg.marks");
+                if (!box || !drawing) break;
+
+                const available = box.clientWidth - parseFloat(getComputedStyle(box).paddingRight);
+                const rendered = drawing.getBoundingClientRect().width;
+                if (available < 100 || rendered <= available) break;   // fits, or the chart is hidden
+
+                scaleWidths(spec, (available / rendered) * 0.97);
+                result.finalize();
+                result = await vegaEmbed(target, spec);
+            }
+            return result;
+        }
 
         async function renderChart(id, file) {
             try {
                 const response = await fetch(BASE_URL + file);
                 const spec = await response.json();
+                let result;
 
-                // Make the chart fill its container instead of using the fixed width saved in the JSON
-                if (!MULTI_VIEW_KEYS.some(key => key in spec)) {
+                if (isMultiView(spec)) {
+                    result = await embedToFit(id, spec);
+                } else {
+                    // Fill the container instead of using the fixed width saved in the JSON
                     spec.width = "container";
                     spec.autosize = { type: "fit", contains: "padding" };
-                } else {
-                    console.warn(`Chart ${id} has several panels: reduce their widths in the spec.`);
+                    result = await vegaEmbed(`#${id}`, spec);
                 }
-
-                const result = await vegaEmbed(`#${id}`, spec);
                 views[id] = result.view;
             } catch (error) {
                 console.error(`Chart ${id} failed to load:`, error);
