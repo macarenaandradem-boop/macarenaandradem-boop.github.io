@@ -1,22 +1,23 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
+ 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bikes in Chile</title>
-
+ 
     <link rel="stylesheet" type="text/css" href="index.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+ 
     <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
 </head>
-
+ 
 <body>
     <main class="layout-grid">
-
+ 
         <!-- Navigation bar for accessing the main project and portfolio tasks -->
         <nav class="navbar">
             <div class="logo">
@@ -29,7 +30,7 @@
                 <li><a href="https://macarenaandradem-boop.github.io/portfolio.html" class="btn">Portfolio</a></li>
             </ul>
         </nav>
-
+ 
         <!-- Hero section -->
         <section class="hero" id="hero">
             <div class="hero-content">
@@ -44,7 +45,7 @@
                 </a>
             </span>
         </section>
-
+ 
         <!-- Introduction -->
         <p>
             In March 2026, the first two sections (out of a total of three) of the “Nueva Ciclovía Alameda” (New Alameda Cycle Path) were inaugurated, a project that aimed to construct a total of 8 kilometres of cycle path, connecting with other cycle roads and providing more sustainable commuting for Santiago’s citizens.
@@ -53,14 +54,14 @@
             The decision sparked an intense public debate about the project’s utility and its impact on territorial equity within the city, since the missing section spanned districts with lower socioeconomic access.
             Through different visualisations, this project aims to identify the real possibilities for riding a bike in Chile based on socioeconomic factors, and its impacts on the environment and on reducing the vehicle fleet.
         </p>
-
+ 
         <!--
             Each section is a flex row: chart (.block__media) + text (.block__text).
             Add "block--reversed" to swap sides. Every chart goes in a <div> with an id,
             and that id is matched to a spec in the script at the bottom of the page.
         -->
-
-        <section class="block">
+ 
+        <section class="block" id="lanes">
             <figure class="block__media">
                 <div id="Location1"></div>
             </figure>
@@ -69,8 +70,8 @@
                 <p>Length of bicycle lanes opened in Chile per year.</p>
             </div>
         </section>
-
-        <section class="block block--reversed">
+ 
+        <section class="block block--reversed" id="map">
             <figure class="block__media">
                 <div id="Location7"></div>
             </figure>
@@ -78,8 +79,8 @@
                 <p>Let's see in a map. Metropolitan Region is interesting to see bigger</p>
             </div>
         </section>
-
-        <section class="block">
+ 
+        <section class="block" id="regions">
             <figure class="block__media">
                 <div id="Location2"></div>
             </figure>
@@ -88,8 +89,8 @@
                 <p>Length of bicycle lanes in Chile opened in Chile per year, per region</p>
             </div>
         </section>
-
-        <section class="block block--reversed">
+ 
+        <section class="block block--reversed" id="usage">
             <figure class="block__media">
                 <div id="Location10"></div>
             </figure>
@@ -98,8 +99,8 @@
                 <p>Counters: Bike usage in weekdays vs weekends.</p>
             </div>
         </section>
-
-        <section class="block">
+ 
+        <section class="block" id="accidents">
             <figure class="block__media">
                 <div id="Location3"></div>
             </figure>
@@ -110,31 +111,30 @@
                 </p>
             </div>
         </section>
-
+ 
         <!-- Chart without text: full width -->
-        <section class="chart-full">
+        <section class="chart-full" id="serious-injuries">
             <figure>
                 <div id="Location4"></div>
             </figure>
         </section>
-
+ 
         <!-- Chart switcher: full width, with text above -->
-        <section class="chart-full">
+        <section class="chart-full" id="injury-types">
             <h2>Type of injuries by region</h2>
             <p>The next graphs were created with python, using colab.</p>
-
+ 
             <div class="chart-switcher">
                 <div class="chart-buttons" role="group" aria-label="Choose a chart">
                     <button type="button" class="chart-btn is-active" data-target="Location5" aria-pressed="true">Compare all outcomes</button>
                     <button type="button" class="chart-btn" data-target="Location6" aria-pressed="false">Show per outcome</button>
                 </div>
-
+ 
                 <figure id="Location5" class="chart-panel"></figure>
                 <figure id="Location6" class="chart-panel" hidden></figure>
             </div>
         </section>
-
-        <!-- Two charts side by side (no text) -->
+ 
         <section class="block">
             <figure class="block__media">
                 <div id="Location8"></div>
@@ -213,6 +213,31 @@
         // Re-measure the charts when the window changes size
         window.addEventListener("resize", () => {
             Object.values(views).forEach(view => view.resize().runAsync());
+        });
+
+        // ---------- Section navigation (dots) ----------
+        const navLinks = document.querySelectorAll(".section-nav a");
+
+        function setActiveDot(sectionId) {
+            navLinks.forEach(link => {
+                if (link.getAttribute("href") === `#${sectionId}`) {
+                    link.setAttribute("aria-current", "true");
+                } else {
+                    link.removeAttribute("aria-current");
+                }
+            });
+        }
+
+        // A section counts as "current" while it crosses the middle band of the screen
+        const sectionObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) setActiveDot(entry.target.id);
+            });
+        }, { rootMargin: "-45% 0px -45% 0px" });
+
+        navLinks.forEach(link => {
+            const section = document.querySelector(link.getAttribute("href"));
+            if (section) sectionObserver.observe(section);
         });
     </script>
 </body>
