@@ -439,3 +439,37 @@ section[id] { scroll-margin-top: 80px; }
   .section-nav a,
   .section-nav__label { transition: none; }
 }
+
+/* +++++++++++++++++++++++++++++++++++++++
+  FULL-SCREEN SECTIONS
+  +++++++++++++++++++++++++++++++++++++++ */
+
+/* Each navigation section is at least as tall as the screen.
+   min-height (not height): if the content is taller, the section grows instead of being cut.
+   100svh = visible height on mobile (without the browser bars); 100vh is the fallback. */
+.block[id],
+.chart-full[id] {
+  min-height: 100vh;
+  min-height: 100svh;
+  box-sizing: border-box;
+  padding: 5rem 0;            /* clears the fixed navbar (top) and the dots (bottom) */
+  margin-bottom: 0;           /* sections touch each other: no gap that mixes them */
+  scroll-margin-top: 0;       /* the section's top edge lands on the top of the screen */
+}
+
+/* .block is already a flex row with align-items: center.
+   .chart-full is not, so we make it a column and centre its content vertically */
+.chart-full[id] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* OPTIONAL: gentle snapping to the start of each section while scrolling.
+   "proximity" only snaps when you stop near a section, so sections taller than
+   the screen never trap the reader (do not use "mandatory" here).
+html { scroll-snap-type: y proximity; }
+.hero,
+.block[id],
+.chart-full[id] { scroll-snap-align: start; }
+*/
