@@ -182,10 +182,34 @@
             Location10: "Counters_weekday_weekendv1.json"        // counters: weekdays vs weekends
         };
 
-        Object.entries(charts).forEach(([id, file]) => {
-            vegaEmbed(`#${id}`, BASE_URL + file)
-                .then(result => { views[id] = result.view; })
-                .catch(error => console.error(`Chart ${id} failed to load:`, error));
+        // Charts made of several panels (concat, facet, repeat) don't support width: "container"
+        const MULTI_VIEW_KEYS = ["hconcat", "vconcat", "concat", "facet", "repeat"];
+
+        async function renderChart(id, file) {
+            try {
+                const response = await fetch(BASE_URL + file);
+                const spec = await response.json();
+
+                // Make the chart fill its container instead of using the fixed width saved in the JSON
+                if (!MULTI_VIEW_KEYS.some(key => key in spec)) {
+                    spec.width = "container";
+                    spec.autosize = { type: "fit", contains: "padding" };
+                } else {
+                    console.warn(`Chart ${id} has several panels: reduce their widths in the spec.`);
+                }
+
+                const result = await vegaEmbed(`#${id}`, spec);
+                views[id] = result.view;
+            } catch (error) {
+                console.error(`Chart ${id} failed to load:`, error);
+            }
+        }
+
+        Object.entries(charts).forEach(([id, file]) => renderChart(id, file));
+
+        // Re-measure the charts when the window changes size
+        window.addEventListener("resize", () => {
+            Object.values(views).forEach(view => view.resize().runAsync());
         });
     </script>
 </body>
