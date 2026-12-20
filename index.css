@@ -146,6 +146,10 @@ NAV BAR
     color: #ffffff;
 }
 
+
+/* +++++++++++++++++++++++++++++++++++++++
+  BASICS
+   +++++++++++++++++++++++++++++++++++++++ */
 /* Headings */
 h1, h2, h3, h4, h5, h6 {
   color: #229399;
@@ -193,7 +197,59 @@ img {
   max-width: 100%;
   height: auto;
 }
-/*Chart buttons*/
+
+/* +++++++++++++++++++++++++++++++++++++++
+  BLOCK - PHOTO/GRAPH + TEXT
+   +++++++++++++++++++++++++++++++++++++++ */
+.block {
+  display: flex;
+  align-items: center;      
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.block--inverted {
+  flex-direction: row-reverse;   /* interch */
+}
+
+.block__media,
+.block__text {
+  flex: 1 1 0;              /* reparto 50/50 */
+  min-width: 0;             /* evita que gráficos/iframes desborden */
+  margin: 0;
+}
+
+/* Si quieres más peso para el gráfico (60/40): */
+.block__media { flex: 3 1 0; }
+.block__text { flex: 2 1 0; }
+
+.block__media img,
+.block__media iframe {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 0;
+}
+
+.block__media iframe {
+  aspect-ratio: 4 / 3;      /* los iframes no tienen altura natural */
+}
+
+/* En móvil: apilar, siempre figura arriba */
+@media (max-width: 700px) {
+  .block,
+  .block--inverted {
+    flex-direction: column;
+  }
+}
+
+
+
+
+
+/* +++++++++++++++++++++++++++++++++++++++
+  BUTTONS
+   +++++++++++++++++++++++++++++++++++++++ */
 
 .chart-buttons { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
 
