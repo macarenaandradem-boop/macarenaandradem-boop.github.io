@@ -1,8 +1,6 @@
-
-
-body { /* We can style any HTML element by using its name - here we're styling the body */
-  /* We want text that uses a clean sans-serif font, is usually 16px big and close to black */
-  /*get rid of any white space*/
+/* We can style any HTML element by using its name - here we're styling the body */
+body {
+  /* Clean sans-serif font, 16px, close to black, no extra white space */
   margin: 0;
   padding: 0;
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -10,29 +8,30 @@ body { /* We can style any HTML element by using its name - here we're styling t
   color: #080911;
   line-height: 1.6;
   background-color: #fff;
-  margin:0 auto;
-  padding-top: 0px;
 }
 
-/*+++++++++++++++++++++++++++++++++++++++ 
-GRID CONFIGURATION
-++++++++++++++++++++++++++++++++++++++ */ 
-/*3 column*/
+/* +++++++++++++++++++++++++++++++++++++++
+  GRID CONFIGURATION
+  +++++++++++++++++++++++++++++++++++++++ */
+
+/* 3 columns: two flexible side margins and a central column (max 1200px) */
 .layout-grid {
   display: grid;
   grid-template-columns: minmax(20px, 1fr) minmax(0, 1200px) minmax(20px, 1fr);
 }
-/*Everything falls in the middle grid by defect*/
+
+/* Everything goes in the middle column by default.
+   min-width: 0 lets wide content (charts) shrink instead of overflowing the column */
 .layout-grid > * {
   grid-column: 2;
+  min-width: 0;
 }
 
-
 /* +++++++++++++++++++++++++++++++++++++++
-NAV BAR
+  NAV BAR
   +++++++++++++++++++++++++++++++++++++++ */
 .navbar {
-  position: fixed;          
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
@@ -43,7 +42,7 @@ NAV BAR
   box-sizing: border-box;
   z-index: 1000;
 
-  background-color: rgba(255, 255, 255, 0);   /* transparente */
+  background-color: rgba(255, 255, 255, 0);   /* transparent */
   transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -51,16 +50,10 @@ NAV BAR
   list-style: none;
   display: flex;
   gap: 1.5rem;
-  color: white;
-  margin:0;
+  margin: 0;
 }
 
-.nav-links a:hover {
-  color: #00bcd4;
-}
-
-}
-/*Navbar uses the 3 grid */
+/* Navbar uses the 3 columns */
 .layout-grid .navbar {
   grid-column: 1 / -1;
   padding: 5px 20px;
@@ -68,88 +61,90 @@ NAV BAR
 
 /* +++++++++++++++++++++++++++++++++++++++
   HERO PHOTOGRAPHY
-   +++++++++++++++++++++++++++++++++++++++ */
-
-  .hero {
-    height: 100vh;
-    background-image: url('bike.jpg');
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    align-items: center;
+  +++++++++++++++++++++++++++++++++++++++ */
+.hero {
+  position: relative;        /* so .hero-credit is positioned inside the hero */
+  box-sizing: border-box;    /* so padding doesn't add to the 100vh */
+  height: 100vh;
+  background-image: url('bike.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
 }
-/*Hero uses the 3 grid */
+
+/* Hero uses the 3 columns */
 .layout-grid .hero {
   grid-column: 1 / -1;
   padding: 5px 20px;
 }
 
 .hero-content {
-    padding-left: 10%;
+  padding-left: 10%;
 }
 
-/*Header*/
+/* Header */
 .hero-header {
-    font-size: 0.8rem;
-    color: #fff;
-    padding: 1px 1px;
-    line-height: 1.6;
-    font-weight: 300;
-    margin-top: 2px;
-    text-align: left;
-}
-/*Upper subtitle */
-.hero-tag {
-    display: inline-block;
-    backdrop-filter: blur(5px)
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    padding: 10px 20px;
-    text-align: left;
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: #fff;
-    margin-bottom: 15px;
-    backdrop-filter: blur(5px);
-    border-radius: 15px;
+  font-size: 0.8rem;
+  color: #fff;
+  padding: 1px 1px;
+  line-height: 1.6;
+  font-weight: 300;
+  margin-top: 2px;
+  text-align: left;
 }
 
-/*Main title*/
+/* Upper subtitle */
+.hero-tag {
+  display: inline-block;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 20px;
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 15px;
+  border-radius: 15px;
+}
+
+/* Main title (scales down on small screens) */
 .hero h1 {
-    font-size: 5.5rem;
-    font-weight: 700;
-    backdrop-filter: blur(5px);  
-    color: #fff;
-    line-height: 1.1;
-    margin-top: 10px;
-    margin-bottom: 0px;
-    text-align: left;
+  font-size: clamp(2.5rem, 8vw, 5.5rem);
+  font-weight: 700;
+  backdrop-filter: blur(5px);
+  color: #fff;
+  line-height: 1.1;
+  margin-top: 10px;
+  margin-bottom: 0px;
+  text-align: left;
 }
 
 .hero-subtitle {
-    font-size: 1.5rem;
-    color: #fff;
-    backdrop-filter: blur(5px);
-    line-height: 1.6;
-    font-weight: 600;
-    margin-top: 10px;
-    text-align: left;
+  font-size: 1.5rem;
+  color: #fff;
+  backdrop-filter: blur(5px);
+  line-height: 1.6;
+  font-weight: 600;
+  margin-top: 10px;
+  text-align: left;
 }
 
 .hero-credit {
-    position: absolute;
-    bottom: 20px;
-    right: 7.5%;
-    font-size: 0.8rem;
-    font-style: italic;
-    color: #ffffff;
+  position: absolute;
+  bottom: 20px;
+  right: 7.5%;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #ffffff;
 }
-
 
 /* +++++++++++++++++++++++++++++++++++++++
   BASICS
-   +++++++++++++++++++++++++++++++++++++++ */
+  +++++++++++++++++++++++++++++++++++++++ */
+
 /* Headings */
 h1, h2, h3, h4, h5, h6 {
   color: #229399;
@@ -158,8 +153,8 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600;
 }
 
-/* We want the headings to be a little bigger than the paragraph text */
-.big { /* This is the class we created in the HTML file, you can use it to style any element */
+/* Classes we create in the HTML can be used to style any element */
+.big {
   font-size: 2.5em;
 }
 
@@ -178,11 +173,10 @@ p {
 }
 
 section {
-  margin-bottom: 2.5em;  /* We want a little more space between sections */
+  margin-bottom: 2.5em;  /* a little more space between sections */
 }
 
-/* Links */
-/* We want the links to be a little more visible  and a different color */
+/* Links: a different colour so they are easy to spot */
 a {
   color: #065f46;
   text-decoration: none;
@@ -191,7 +185,7 @@ a {
 a:hover {
   text-decoration: underline;
 }
-  
+
 /* Images */
 img {
   max-width: 100%;
@@ -200,28 +194,28 @@ img {
 
 /* +++++++++++++++++++++++++++++++++++++++
   BLOCK - PHOTO/GRAPH + TEXT
-   +++++++++++++++++++++++++++++++++++++++ */
+  +++++++++++++++++++++++++++++++++++++++ */
 .block {
   display: flex;
-  align-items: center;      
+  align-items: center;
   gap: 2rem;
   margin-bottom: 3rem;
 }
 
-.block--inverted {
-  flex-direction: row-reverse;   /* interch */
+/* Swaps the sides: text on the left, chart on the right */
+.block--reversed {
+  flex-direction: row-reverse;
 }
 
 .block__media,
 .block__text {
-  flex: 1 1 0;              /* reparto 50/50 */
-  min-width: 0;             /* evita que gráficos/iframes desborden */
+  min-width: 0;             /* prevents charts/iframes from overflowing */
   margin: 0;
 }
 
-/* Si quieres más peso para el gráfico (60/40): */
+/* Chart gets more weight than the text (60/40) */
 .block__media { flex: 3 1 0; }
-.block__text { flex: 2 1 0; }
+.block__text  { flex: 2 1 0; }
 
 .block__media img,
 .block__media iframe {
@@ -232,32 +226,38 @@ img {
 }
 
 .block__media iframe {
-  aspect-ratio: 4 / 3;      /* los iframes no tienen altura natural */
+  aspect-ratio: 4 / 3;      /* iframes have no natural height */
 }
+
+/* Vega-Lite charts fill their container */
 .block__media .vega-embed,
-.chart-full .vega-embed { width: 100%; }
-
-/* En móvil: apilar, siempre figura arriba */
-@media (max-width: 700px) {
-  .block,
-  .block--inverted {
-    flex-direction: column;
-  }
+.chart-full .vega-embed {
+  width: 100%;
 }
 
-
+/* Full-width sections (no text beside the chart) */
 .chart-full { margin-bottom: 3rem; }
 .chart-full figure { margin: 0; }
 
-.chart-panel[hidden] { display: none; }  /* por si tu CSS le pone display a .chart-panel */
+/* Mobile: stack, chart always on top */
+@media (max-width: 700px) {
+  .block,
+  .block--reversed {
+    flex-direction: column;
+    align-items: stretch;   /* otherwise charts shrink to their content width */
+  }
 
-
-
+  .block__media,
+  .block__text {
+    flex: 1 1 auto;         /* flex-basis 0 is unreliable in a column */
+  }
+}
 
 /* +++++++++++++++++++++++++++++++++++++++
   BUTTONS
-   +++++++++++++++++++++++++++++++++++++++ */
+  +++++++++++++++++++++++++++++++++++++++ */
 
+/* Chart switcher */
 .chart-buttons { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
 
 .chart-btn {
@@ -273,23 +273,23 @@ img {
 .chart-btn.is-active { background: #2f7f9e; color: #fff; }
 .chart-btn:focus-visible { outline: 3px solid #f4b400; outline-offset: 2px; }
 
-.chart-panel[hidden] { display: none; }  
-
+/* Keeps the "hidden" attribute working even if .chart-panel gets a display value */
 .chart-panel[hidden] { display: none; }
 
+/* Navigation buttons */
 .btn {
   align-items: center;
   appearance: none;
   background-color: #fff;
   border-radius: 24px;
   border-style: none;
-  box-shadow: rgba(0, 0, 0, .2) 0 3px 5px -1px,rgba(0, 0, 0, .14) 0 6px 10px 0,rgba(0, 0, 0, .12) 0 1px 18px 0;
+  box-shadow: rgba(0, 0, 0, .2) 0 3px 5px -1px, rgba(0, 0, 0, .14) 0 6px 10px 0, rgba(0, 0, 0, .12) 0 1px 18px 0;
   box-sizing: border-box;
   color: #024473;
   cursor: pointer;
   display: inline-flex;
   fill: currentcolor;
-  font-family: "Google Sans",Roboto,Arial,sans-serif;
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
   font-size: 14px;
   font-weight: 500;
   height: 48px;
@@ -302,18 +302,19 @@ img {
   position: relative;
   text-align: center;
   text-transform: none;
-  transition: box-shadow 280ms cubic-bezier(.4, 0, .2, 1),opacity 15ms linear 30ms,transform 270ms cubic-bezier(0, 0, .2, 1) 0ms;
+  transition: box-shadow 280ms cubic-bezier(.4, 0, .2, 1), opacity 15ms linear 30ms, transform 270ms cubic-bezier(0, 0, .2, 1) 0ms;
   user-select: none;
   -webkit-user-select: none;
   touch-action: manipulation;
   width: auto;
-  will-change: transform,opacity;
+  will-change: transform, opacity;
   z-index: 0;
 }
 
 .btn:hover {
   background: #F6F9FE;
   color: #174ea6;
+  text-decoration: none;
 }
 
 .btn:active {
@@ -321,9 +322,10 @@ img {
   outline: none;
 }
 
-.btn:focus {
-  outline: none;
-  border: 2px solid #4285f4;
+/* Visible focus ring for keyboard users */
+.btn:focus-visible {
+  outline: 3px solid #4285f4;
+  outline-offset: 2px;
 }
 
 .btn:not(:disabled) {
@@ -334,22 +336,10 @@ img {
   box-shadow: rgba(60, 64, 67, .3) 0 2px 3px 0, rgba(60, 64, 67, .15) 0 6px 10px 4px;
 }
 
-.btn:not(:disabled):focus {
-  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
-}
-
 .btn:not(:disabled):active {
   box-shadow: rgba(60, 64, 67, .3) 0 4px 4px 0, rgba(60, 64, 67, .15) 0 8px 12px 6px;
 }
 
 .btn:disabled {
   box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
-}
-
-.btn:container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 16px; /* Espacio de separación entre los dos botones */
-  margin: 20px 0;
 }
