@@ -1,4 +1,4 @@
-body { 
+body {
   margin: 0;
   padding: 0;
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -6,8 +6,6 @@ body {
   color: #080911;
   line-height: 1.6;
   background-color: #fff;
-  margin:0 auto;
-  padding-top: 0px;
 }
 
 /*+++++++++++++++++++++++++++++++++++++++ 
@@ -38,7 +36,7 @@ NAV BAR
   box-sizing: border-box;
   z-index: 1000;
 
-  background-color: rgba(255, 255, 255, 0);   /* transparente */
+  background-color: rgba(255, 255, 255, 0);   /* transparent */
   transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -46,19 +44,14 @@ NAV BAR
   list-style: none;
   display: flex;
   gap: 1.5rem;
-  color: white;
-  margin:0;
+  margin: 0;
 }
 
-.nav-links a:hover {
-  color: #8be8ce;
-}
 /*Navbar uses the 3 grid */
 .layout-grid .navbar {
   grid-column: 1 / -1;
   padding: 5px 20px;
 }
-
 
 .navbar ul {
   display: flex;
@@ -69,7 +62,7 @@ NAV BAR
 }
 
 .navbar a {
-  color: #024473;              /* white over transparent background */
+  color: #024473;
   text-decoration: none;
   transition: color 0.3s ease;
 }
@@ -81,7 +74,9 @@ NAV BAR
 
   .hero {
     position: relative;
-    height: 100vh;
+    box-sizing: border-box;    /* so padding doesn't add to the 100vh */
+    min-height: 100vh;
+    min-height: 100svh;     /* visible height on phones */
     background-image: url('238A9884.jpg');
     background-size: cover;
     background-position: center;
@@ -96,6 +91,7 @@ NAV BAR
 
   .hero-content {
     padding-left: 10%;
+    padding-right: 5%;
     }
 
 /*Header*/
@@ -111,7 +107,7 @@ NAV BAR
 /*Upper subtitle */
   .hero-tag {
     display: inline-block;
-    backdrop-filter: blur(5px)
+    backdrop-filter: blur(5px);
     border: 1px solid rgba(255, 255, 255, 0.3);
     padding: 10px 20px;
     text-align: left;
@@ -121,13 +117,12 @@ NAV BAR
     text-transform: uppercase;
     color: #fff;
     margin-bottom: 15px;
-    backdrop-filter: blur(5px);
     border-radius: 15px;
     }
 
-/*Main title*/
+/*Main title (scales down on small screens)*/
   .hero h1 {
-    font-size: 5.5rem;
+    font-size: clamp(2.5rem, 8vw, 5.5rem);
     font-weight: 700;
     backdrop-filter: blur(5px);  
     color: #024473;
@@ -204,7 +199,7 @@ img {
   height: auto;
 }
 
-/*Chart buttons*/
+/*Chart buttons (used by CC8: not modified)*/
 
 .chart-buttons { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
 
@@ -224,6 +219,16 @@ img {
 .chart-panel[hidden] { display: none; }  
 
 .chart-panel[hidden] { display: none; }
+
+/* Charts CC1 to CC6: the Vega-Lite chart fills its figure (width: "container").
+   Scoped to .chart-fit so the CC8 charts are not affected. */
+.chart-fit {
+  margin: 1rem 0;
+}
+
+.chart-fit .vega-embed {
+  width: 100%;
+}
 
 /*+++++++++++++++++++++++++++++++++++++++ 
 BUTTOM
@@ -267,6 +272,7 @@ BUTTOM
 .btn:hover {
   background: #F6F9FE;
   color: #174ea6;
+  text-decoration: none;
 }
 
 .btn:active {
@@ -274,9 +280,10 @@ BUTTOM
   outline: none;
 }
 
-.btn:focus {
-  outline: none;
-  border: 2px solid #4285f4;
+/* Visible focus ring for keyboard users */
+.btn:focus-visible {
+  outline: 3px solid #4285f4;
+  outline-offset: 2px;
 }
 
 .btn:not(:disabled) {
@@ -287,10 +294,6 @@ BUTTOM
   box-shadow: rgba(60, 64, 67, .3) 0 2px 3px 0, rgba(60, 64, 67, .15) 0 6px 10px 4px;
 }
 
-.btn:not(:disabled):focus {
-  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
-}
-
 .btn:not(:disabled):active {
   box-shadow: rgba(60, 64, 67, .3) 0 4px 4px 0, rgba(60, 64, 67, .15) 0 8px 12px 6px;
 }
@@ -299,10 +302,200 @@ BUTTOM
   box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
 }
 
-.btn:container {
+/* +++++++++++++++++++++++++++++++++++++++
+  SECTION NAVIGATION (dots)
+  +++++++++++++++++++++++++++++++++++++++ */
+
+/* Smooth jump to a section, leaving room for the fixed navbar */
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 80px; }
+
+/* Room at the end of the page so the dots never cover the last section */
+.layout-grid { padding-bottom: 5rem; }
+
+.section-nav {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  padding: 10px 18px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border-radius: 999px;
+  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+/* Hidden while the hero photo is on screen (the script toggles this class) */
+.section-nav.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.section-nav ul {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 16px; /* Espacio de separación entre los dos botones */
-  margin: 20px 0;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* The dot */
+.section-nav a {
+  position: relative;
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #7a8a90;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Bigger invisible click area (the dot alone is too small to tap) */
+.section-nav a::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+
+.section-nav a:hover,
+.section-nav a[aria-current="true"] {
+  background: #229399;
+}
+
+.section-nav a[aria-current="true"] {
+  transform: scale(1.35);
+}
+
+.section-nav a:focus-visible {
+  outline: 3px solid #f4b400;
+  outline-offset: 3px;
+}
+
+/* Section name: appears above the dot on hover or keyboard focus */
+.section-nav__label {
+  position: absolute;
+  bottom: calc(100% + 16px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #080911;
+  color: #fff;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+.section-nav a:focus-visible .section-nav__label {
+  opacity: 1;
+}
+
+/* Only on devices with a real mouse: on touch screens "hover" sticks after a tap */
+@media (hover: hover) {
+  .section-nav a:hover .section-nav__label {
+    opacity: 1;
+  }
+}
+
+/* Touch screens: more space between dots so each one is easy to tap */
+@media (pointer: coarse) {
+  .section-nav ul { gap: 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .section-nav a,
+  .section-nav__label { transition: none; }
+}
+
+/* +++++++++++++++++++++++++++++++++++++++
+  FULL-SCREEN SECTIONS
+  +++++++++++++++++++++++++++++++++++++++ */
+
+/* The page itself can never scroll sideways */
+html {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+/* Every section with an id is at least as tall as the screen, except the hero (already full-screen)
+   and CC8 (not modified). A new section only needs an id to follow this layout.
+   min-height (not height): a longer section simply grows.
+   100svh = visible height on phones (without the browser bars); 100vh is the fallback. */
+section[id]:not(#hero, #cc8) {
+  min-height: 100vh;
+  min-height: 100svh;
+  box-sizing: border-box;
+  padding: 5rem 0;             /* clears the fixed navbar (top) and the dots (bottom) */
+  margin-bottom: 0;            /* sections touch each other: no gap that mixes them */
+  scroll-margin-top: 0;        /* the section's top edge lands on the top of the screen */
+
+  /* One column that can shrink: wide content (charts) can't make the section wider.
+     Content is centred vertically when it is shorter than the screen. */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+}
+
+/* +++++++++++++++++++++++++++++++++++++++
+  PHONES
+  +++++++++++++++++++++++++++++++++++++++ */
+@media (max-width: 700px) {
+  /* Navbar: logo and buttons stack instead of overflowing the screen */
+  .layout-grid .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem 1rem;
+    padding: 8px 12px;
+  }
+
+  .logo {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .navbar ul {
+    gap: 0.6rem;
+  }
+
+  .btn {
+    height: 36px;
+    padding: 2px 16px;
+    font-size: 13px;
+  }
+
+  /* More room at the top for the taller navbar */
+  section[id]:not(#hero, #cc8) {
+    padding: 6.5rem 0 4.5rem;
+  }
+
+  /* Hero */
+  .hero-content {
+    padding: 0 6%;
+  }
+
+  .hero-tag {
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    padding: 8px 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 1.15rem;
+  }
+
+  .hero-credit {
+    left: 20px;
+    right: 20px;
+    bottom: 4%;
+    text-align: right;
+  }
+
+  h2 { font-size: 1.5em; }
 }
