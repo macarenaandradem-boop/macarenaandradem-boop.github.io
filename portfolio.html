@@ -110,7 +110,7 @@
             <div class="chart-description">
                 <h2> CC4. Replication. Re-create, then improve, someone else’s chart </h2>
                 <h3> Public servants evalutions </h3>
-                <p> I've replicated a graph originally created by La Tercera Chilean newspaper, which is found in <a href="https://www.latercera.com/pulso/noticia/el-9745-de-los-funcionarios-publicos-obtuvo-la-mas-alta-calificacion-en-los-ultimos-cuatro-anos/">this link</a></p>
+                <p> I've replicated a graph originally created by La Tercera Chilean newspaper, which is found in <a href="https://www.latercera.com/pulso/noticia/el-9745-de-los-funcionarios-publicos-obtuvo-la-mas-alta-calificacion-en-los-ultimos-cuatro-anos/"> this link </a></p>
             </div>
 
             <!-- The original (image) next to the replication (chart) -->
@@ -132,10 +132,10 @@
                     <h3> API</h3>
                     <p> The API belongs to The World Bank, and it shows the  "Proportion of seats held by women in national parliaments".
                         The base URL includes data from “ALL” the countries, for different years. The code of the indicator is “SG.GEN.PARL.ZS”.
-                        <a href="https://api.worldbank.org/v2/country/all/indicator/SG.GEN.PARL.ZS">https://api.worldbank.org/v2/country/all/indicator/SG.GEN.PARL.ZS</a>
+                        <a href="https://api.worldbank.org/v2/country/all/indicator/SG.GEN.PARL.ZS"> https://api.worldbank.org/v2/country/all/indicator/SG.GEN.PARL.ZS </a>
                         The data is displayed as JSON, in a tidy format. In my code, I worked with four specific columns: 'countryiso3code', 'date', 'value', 'country.value'. 
                         For creating my chart, I picked specific countries that are called using the 'countryiso3code'. I saved it as a CSV, so I can update it yearly.  
-                        The final URL used is: <a href="https://api.worldbank.org/v2/country/all/indicator/SG.GEN.PARL.ZS?source=14&format=json&per_page=20000">https://api.worldbank.org/v2/country/all/indicator/SG.GEN.PARL.ZS?source=14&format=json&per_page=20000</a>  
+                        The final URL used is: <a href="https://api.worldbank.org/v2/country/all/indicator/SG.GEN.PARL.ZS?source=14&format=json&per_page=20000"> https://api.worldbank.org/v2/country/all/indicator/SG.GEN.PARL.ZS?source=14&format=json&per_page=20000 </a>  
                         <br>I also used the identification of countries that have/haven’t quota’s reforms. I initially created it with Claude, but I fixed it manually with information from https://www.idea.int/data-tools/data/gender-quotas-database
                         The chart shows an overall improvement in women’s representation in legislatures.  
                         <br> Chile is below Latin America & Caribbean and OECD members for the entire period, except for 2021, its best year. 
