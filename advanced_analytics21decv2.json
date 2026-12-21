@@ -1,0 +1,884 @@
+{
+  "config": {
+    "view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}
+  },
+  "hconcat": [
+    {
+      "layer": [
+        {
+          "data": {"name": "data-8c2ef9ad352a4bb96afb1ce22a6ab6bc"},
+          "mark": {"type": "rect", "fill": "#d9d9d9", "stroke": "white"},
+          "encoding": {
+            "x": {
+              "axis": {"format": "%d %b", "labelAngle": -45},
+              "field": "date",
+              "timeUnit": "yearmonthdate",
+              "title": "Date",
+              "type": "ordinal"
+            },
+            "y": {
+              "axis": {"labels": true, "ticks": true},
+              "field": "newspaper",
+              "sort": [
+                "Bio Bio Chile",
+                "El Desconcierto",
+                "El Mercurio",
+                "El Mostrador",
+                "La Nación",
+                "La Segunda",
+                "La Tercera",
+                "The Clinic"
+              ],
+              "title": null,
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "data": {"name": "data-ad048c055f6cf1193f66d45bef8ddf0a"},
+          "mark": {"type": "rect", "stroke": "#bdbdbd", "strokeWidth": 0.5},
+          "encoding": {
+            "color": {
+              "field": "diff_pct",
+              "scale": {
+                "domain": [-46.15384615384615, 0, 46.15384615384615],
+                "interpolate": "rgb",
+                "range": ["#1b9e77", "#ffffff", "#d95f02"]
+              },
+              "title": "First topic % - second topic %",
+              "type": "quantitative"
+            },
+            "tooltip": [
+              {"field": "newspaper", "title": "Newspaper", "type": "nominal"},
+              {
+                "field": "date",
+                "format": "%d %b %Y",
+                "title": "Date",
+                "type": "temporal"
+              },
+              {
+                "field": "a_pct",
+                "format": ".1f",
+                "title": "Economy (%)",
+                "type": "quantitative"
+              },
+              {
+                "field": "b_pct",
+                "format": ".1f",
+                "title": "Environment (%)",
+                "type": "quantitative"
+              },
+              {
+                "field": "diff_pct",
+                "format": ".1f",
+                "title": "Difference (points)",
+                "type": "quantitative"
+              },
+              {
+                "field": "a",
+                "title": "Economy (headlines)",
+                "type": "quantitative"
+              },
+              {
+                "field": "b",
+                "title": "Environment (headlines)",
+                "type": "quantitative"
+              },
+              {
+                "field": "total",
+                "title": "Total headlines",
+                "type": "quantitative"
+              }
+            ],
+            "x": {
+              "axis": {"format": "%d %b", "labelAngle": -45},
+              "field": "date",
+              "timeUnit": "yearmonthdate",
+              "title": "Date",
+              "type": "ordinal"
+            },
+            "y": {
+              "axis": {"labels": true, "ticks": true},
+              "field": "newspaper",
+              "sort": [
+                "Bio Bio Chile",
+                "El Desconcierto",
+                "El Mercurio",
+                "El Mostrador",
+                "La Nación",
+                "La Segunda",
+                "La Tercera",
+                "The Clinic"
+              ],
+              "title": null,
+              "type": "nominal"
+            }
+          }
+        }
+      ],
+      "height": {"step": 30},
+      "title": "Economy vs. environment",
+      "width": 360
+    },
+    {
+      "layer": [
+        {
+          "data": {"name": "data-8c2ef9ad352a4bb96afb1ce22a6ab6bc"},
+          "mark": {"type": "rect", "fill": "#d9d9d9", "stroke": "white"},
+          "encoding": {
+            "x": {
+              "axis": {"format": "%d %b", "labelAngle": -45},
+              "field": "date",
+              "timeUnit": "yearmonthdate",
+              "title": "Date",
+              "type": "ordinal"
+            },
+            "y": {
+              "axis": null,
+              "field": "newspaper",
+              "sort": [
+                "Bio Bio Chile",
+                "El Desconcierto",
+                "El Mercurio",
+                "El Mostrador",
+                "La Nación",
+                "La Segunda",
+                "La Tercera",
+                "The Clinic"
+              ],
+              "title": null,
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "data": {"name": "data-f48d33faefda37de4743bd8ee5d99555"},
+          "mark": {"type": "rect", "stroke": "#bdbdbd", "strokeWidth": 0.5},
+          "encoding": {
+            "color": {
+              "field": "diff_pct",
+              "scale": {
+                "domain": [-46.15384615384615, 0, 46.15384615384615],
+                "interpolate": "rgb",
+                "range": ["#1b9e77", "#ffffff", "#d95f02"]
+              },
+              "title": "First topic % - second topic %",
+              "type": "quantitative"
+            },
+            "tooltip": [
+              {"field": "newspaper", "title": "Newspaper", "type": "nominal"},
+              {
+                "field": "date",
+                "format": "%d %b %Y",
+                "title": "Date",
+                "type": "temporal"
+              },
+              {
+                "field": "a_pct",
+                "format": ".1f",
+                "title": "Government (%)",
+                "type": "quantitative"
+              },
+              {
+                "field": "b_pct",
+                "format": ".1f",
+                "title": "Opposition / other (%)",
+                "type": "quantitative"
+              },
+              {
+                "field": "diff_pct",
+                "format": ".1f",
+                "title": "Difference (points)",
+                "type": "quantitative"
+              },
+              {
+                "field": "a",
+                "title": "Government (headlines)",
+                "type": "quantitative"
+              },
+              {
+                "field": "b",
+                "title": "Opposition / other (headlines)",
+                "type": "quantitative"
+              },
+              {
+                "field": "total",
+                "title": "Total headlines",
+                "type": "quantitative"
+              }
+            ],
+            "x": {
+              "axis": {"format": "%d %b", "labelAngle": -45},
+              "field": "date",
+              "timeUnit": "yearmonthdate",
+              "title": "Date",
+              "type": "ordinal"
+            },
+            "y": {
+              "axis": null,
+              "field": "newspaper",
+              "sort": [
+                "Bio Bio Chile",
+                "El Desconcierto",
+                "El Mercurio",
+                "El Mostrador",
+                "La Nación",
+                "La Segunda",
+                "La Tercera",
+                "The Clinic"
+              ],
+              "title": null,
+              "type": "nominal"
+            }
+          }
+        }
+      ],
+      "height": {"step": 30},
+      "title": "Government vs. opposition / other actors",
+      "width": 360
+    }
+  ],
+  "background": "white",
+  "resolve": {"scale": {"color": "shared"}},
+  "title": {
+    "text": "Difference in share of headlines, by newspaper and day",
+    "subtitle": "2026-11-21 to 2026-12-21 | orange = economy / government dominates, green = environment / opposition dominates, white = equal, gray = no data"
+  },
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-8c2ef9ad352a4bb96afb1ce22a6ab6bc": [
+      {"date": "2026-11-21T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-21T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-21T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-21T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-21T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-21T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-21T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-21T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-11-22T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-22T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-22T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-22T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-22T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-22T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-22T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-22T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-11-23T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-23T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-23T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-23T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-23T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-23T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-23T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-23T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-11-24T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-24T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-24T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-24T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-24T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-24T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-24T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-24T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-11-25T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-25T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-25T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-25T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-25T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-25T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-25T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-25T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-11-26T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-26T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-26T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-26T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-26T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-26T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-26T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-26T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-11-27T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-27T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-27T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-27T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-27T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-27T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-27T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-27T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-11-28T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-28T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-28T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-28T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-28T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-28T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-28T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-28T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-11-29T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-29T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-29T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-29T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-29T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-29T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-29T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-29T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-11-30T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-11-30T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-11-30T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-11-30T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-11-30T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-11-30T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-11-30T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-11-30T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-01T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-01T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-01T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-01T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-01T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-01T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-01T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-01T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-02T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-02T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-02T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-02T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-02T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-02T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-02T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-02T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-03T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-03T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-03T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-03T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-03T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-03T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-03T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-03T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-04T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-04T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-04T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-04T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-04T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-04T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-04T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-04T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-05T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-05T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-05T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-05T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-05T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-05T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-05T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-05T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-06T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-06T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-06T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-06T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-06T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-06T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-06T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-06T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-07T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-07T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-07T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-07T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-07T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-07T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-07T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-07T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-08T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-08T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-08T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-08T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-08T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-08T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-08T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-08T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-09T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-09T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-09T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-09T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-09T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-09T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-09T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-09T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-10T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-10T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-10T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-10T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-10T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-10T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-10T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-10T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-11T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-11T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-11T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-11T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-11T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-11T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-11T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-11T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-12T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-12T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-12T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-12T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-12T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-12T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-12T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-12T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-13T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-13T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-13T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-13T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-13T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-13T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-13T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-13T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-14T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-14T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-14T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-14T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-14T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-14T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-14T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-14T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-15T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-15T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-15T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-15T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-15T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-15T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-15T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-15T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-16T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-16T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-16T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-16T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-16T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-16T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-16T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-16T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-17T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-17T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-17T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-17T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-17T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-17T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-17T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-17T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-18T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-18T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-18T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-18T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-18T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-18T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-18T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-18T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-19T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-19T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-19T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-19T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-19T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-19T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-19T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-19T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-20T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-20T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-20T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-20T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-20T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-20T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-20T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-20T00:00:00", "newspaper": "The Clinic"},
+      {"date": "2026-12-21T00:00:00", "newspaper": "Bio Bio Chile"},
+      {"date": "2026-12-21T00:00:00", "newspaper": "El Desconcierto"},
+      {"date": "2026-12-21T00:00:00", "newspaper": "El Mercurio"},
+      {"date": "2026-12-21T00:00:00", "newspaper": "El Mostrador"},
+      {"date": "2026-12-21T00:00:00", "newspaper": "La Nación"},
+      {"date": "2026-12-21T00:00:00", "newspaper": "La Segunda"},
+      {"date": "2026-12-21T00:00:00", "newspaper": "La Tercera"},
+      {"date": "2026-12-21T00:00:00", "newspaper": "The Clinic"}
+    ],
+    "data-ad048c055f6cf1193f66d45bef8ddf0a": [
+      {
+        "date": "2026-11-21T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 14,
+        "b": 4,
+        "total": 123,
+        "a_pct": 11.38211382113821,
+        "b_pct": 3.2520325203252036,
+        "diff_pct": 8.130081300813007
+      },
+      {
+        "date": "2026-11-22T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 11,
+        "b": 3,
+        "total": 126,
+        "a_pct": 8.73015873015873,
+        "b_pct": 2.380952380952381,
+        "diff_pct": 6.349206349206348
+      },
+      {
+        "date": "2026-11-24T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 15,
+        "b": 3,
+        "total": 111,
+        "a_pct": 13.513513513513514,
+        "b_pct": 2.7027027027027026,
+        "diff_pct": 10.81081081081081
+      },
+      {
+        "date": "2026-12-03T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 16,
+        "b": 6,
+        "total": 119,
+        "a_pct": 13.445378151260504,
+        "b_pct": 5.042016806722689,
+        "diff_pct": 8.403361344537815
+      },
+      {
+        "date": "2026-12-07T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 12,
+        "b": 4,
+        "total": 116,
+        "a_pct": 10.344827586206897,
+        "b_pct": 3.4482758620689653,
+        "diff_pct": 6.8965517241379315
+      },
+      {
+        "date": "2026-12-18T00:00:00",
+        "newspaper": "El Mercurio",
+        "a": 3,
+        "b": 1,
+        "total": 20,
+        "a_pct": 15,
+        "b_pct": 5,
+        "diff_pct": 10
+      },
+      {
+        "date": "2026-12-18T00:00:00",
+        "newspaper": "La Segunda",
+        "a": 5,
+        "b": 0,
+        "total": 20,
+        "a_pct": 25,
+        "b_pct": 0,
+        "diff_pct": 25
+      },
+      {
+        "date": "2026-12-18T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 14,
+        "b": 3,
+        "total": 114,
+        "a_pct": 12.280701754385964,
+        "b_pct": 2.631578947368421,
+        "diff_pct": 9.649122807017543
+      },
+      {
+        "date": "2026-12-19T00:00:00",
+        "newspaper": "Bio Bio Chile",
+        "a": 0,
+        "b": 0,
+        "total": 20,
+        "a_pct": 0,
+        "b_pct": 0,
+        "diff_pct": 0
+      },
+      {
+        "date": "2026-12-19T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 18,
+        "b": 4,
+        "total": 124,
+        "a_pct": 14.516129032258066,
+        "b_pct": 3.225806451612903,
+        "diff_pct": 11.290322580645164
+      },
+      {
+        "date": "2026-12-20T00:00:00",
+        "newspaper": "El Desconcierto",
+        "a": 2,
+        "b": 3,
+        "total": 19,
+        "a_pct": 10.526315789473683,
+        "b_pct": 15.789473684210526,
+        "diff_pct": -5.2631578947368425
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "Bio Bio Chile",
+        "a": 0,
+        "b": 0,
+        "total": 20,
+        "a_pct": 0,
+        "b_pct": 0,
+        "diff_pct": 0
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Desconcierto",
+        "a": 2,
+        "b": 3,
+        "total": 19,
+        "a_pct": 10.526315789473683,
+        "b_pct": 15.789473684210526,
+        "diff_pct": -5.2631578947368425
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Mercurio",
+        "a": 3,
+        "b": 1,
+        "total": 24,
+        "a_pct": 12.5,
+        "b_pct": 4.166666666666666,
+        "diff_pct": 8.333333333333334
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Mostrador",
+        "a": 1,
+        "b": 4,
+        "total": 48,
+        "a_pct": 2.083333333333333,
+        "b_pct": 8.333333333333332,
+        "diff_pct": -6.249999999999999
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Nación",
+        "a": 3,
+        "b": 6,
+        "total": 87,
+        "a_pct": 3.4482758620689653,
+        "b_pct": 6.896551724137931,
+        "diff_pct": -3.4482758620689653
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Segunda",
+        "a": 2,
+        "b": 1,
+        "total": 19,
+        "a_pct": 10.526315789473683,
+        "b_pct": 5.263157894736842,
+        "diff_pct": 5.263157894736842
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 18,
+        "b": 10,
+        "total": 136,
+        "a_pct": 13.23529411764706,
+        "b_pct": 7.352941176470589,
+        "diff_pct": 5.882352941176471
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "The Clinic",
+        "a": 2,
+        "b": 4,
+        "total": 13,
+        "a_pct": 15.384615384615385,
+        "b_pct": 30.76923076923077,
+        "diff_pct": -15.384615384615385
+      }
+    ],
+    "data-f48d33faefda37de4743bd8ee5d99555": [
+      {
+        "date": "2026-11-21T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 8,
+        "b": 3,
+        "total": 123,
+        "a_pct": 6.504065040650407,
+        "b_pct": 2.4390243902439024,
+        "diff_pct": 4.065040650406505
+      },
+      {
+        "date": "2026-11-22T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 9,
+        "b": 4,
+        "total": 126,
+        "a_pct": 7.142857142857142,
+        "b_pct": 3.1746031746031744,
+        "diff_pct": 3.968253968253968
+      },
+      {
+        "date": "2026-11-24T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 8,
+        "b": 5,
+        "total": 111,
+        "a_pct": 7.207207207207207,
+        "b_pct": 4.504504504504505,
+        "diff_pct": 2.7027027027027026
+      },
+      {
+        "date": "2026-12-03T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 11,
+        "b": 4,
+        "total": 119,
+        "a_pct": 9.243697478991598,
+        "b_pct": 3.361344537815126,
+        "diff_pct": 5.882352941176471
+      },
+      {
+        "date": "2026-12-07T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 10,
+        "b": 3,
+        "total": 116,
+        "a_pct": 8.620689655172415,
+        "b_pct": 2.586206896551724,
+        "diff_pct": 6.03448275862069
+      },
+      {
+        "date": "2026-12-18T00:00:00",
+        "newspaper": "El Mercurio",
+        "a": 3,
+        "b": 3,
+        "total": 20,
+        "a_pct": 15,
+        "b_pct": 15,
+        "diff_pct": 0
+      },
+      {
+        "date": "2026-12-18T00:00:00",
+        "newspaper": "La Segunda",
+        "a": 1,
+        "b": 0,
+        "total": 20,
+        "a_pct": 5,
+        "b_pct": 0,
+        "diff_pct": 5
+      },
+      {
+        "date": "2026-12-18T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 17,
+        "b": 3,
+        "total": 114,
+        "a_pct": 14.912280701754385,
+        "b_pct": 2.631578947368421,
+        "diff_pct": 12.280701754385964
+      },
+      {
+        "date": "2026-12-19T00:00:00",
+        "newspaper": "Bio Bio Chile",
+        "a": 2,
+        "b": 2,
+        "total": 20,
+        "a_pct": 10,
+        "b_pct": 10,
+        "diff_pct": 0
+      },
+      {
+        "date": "2026-12-19T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 19,
+        "b": 3,
+        "total": 124,
+        "a_pct": 15.32258064516129,
+        "b_pct": 2.4193548387096775,
+        "diff_pct": 12.903225806451612
+      },
+      {
+        "date": "2026-12-20T00:00:00",
+        "newspaper": "El Desconcierto",
+        "a": 1,
+        "b": 0,
+        "total": 19,
+        "a_pct": 5.263157894736842,
+        "b_pct": 0,
+        "diff_pct": 5.263157894736842
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "Bio Bio Chile",
+        "a": 2,
+        "b": 2,
+        "total": 20,
+        "a_pct": 10,
+        "b_pct": 10,
+        "diff_pct": 0
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Desconcierto",
+        "a": 3,
+        "b": 1,
+        "total": 19,
+        "a_pct": 15.789473684210526,
+        "b_pct": 5.263157894736842,
+        "diff_pct": 10.526315789473685
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Mercurio",
+        "a": 7,
+        "b": 1,
+        "total": 24,
+        "a_pct": 29.166666666666668,
+        "b_pct": 4.166666666666666,
+        "diff_pct": 25
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Mostrador",
+        "a": 9,
+        "b": 5,
+        "total": 48,
+        "a_pct": 18.75,
+        "b_pct": 10.416666666666668,
+        "diff_pct": 8.333333333333332
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Nación",
+        "a": 15,
+        "b": 4,
+        "total": 87,
+        "a_pct": 17.24137931034483,
+        "b_pct": 4.597701149425287,
+        "diff_pct": 12.643678160919542
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Segunda",
+        "a": 6,
+        "b": 2,
+        "total": 19,
+        "a_pct": 31.57894736842105,
+        "b_pct": 10.526315789473683,
+        "diff_pct": 21.05263157894737
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 18,
+        "b": 2,
+        "total": 136,
+        "a_pct": 13.23529411764706,
+        "b_pct": 1.4705882352941175,
+        "diff_pct": 11.764705882352942
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "The Clinic",
+        "a": 8,
+        "b": 2,
+        "total": 13,
+        "a_pct": 61.53846153846154,
+        "b_pct": 15.384615384615385,
+        "diff_pct": 46.15384615384615
+      }
+    ]
+  }
+}
