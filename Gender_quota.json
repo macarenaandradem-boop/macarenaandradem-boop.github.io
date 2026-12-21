@@ -1,0 +1,3292 @@
+{
+  "config": {
+    "view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null},
+    "axis": {"grid": false}
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "gray",
+        "strokeDash": [6, 4],
+        "strokeWidth": 1.5
+      },
+      "encoding": {"x": {"field": "year", "type": "temporal"}}
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "top",
+        "color": "gray",
+        "dx": 5,
+        "dy": -5
+      },
+      "encoding": {
+        "text": {"field": "label", "type": "nominal"},
+        "x": {"field": "year", "type": "temporal"},
+        "y": {"value": 0}
+      }
+    },
+    {
+      "data": {"name": "data-09485d6cd15f3be44170f150272e0dab"},
+      "mark": {"type": "line", "strokeCap": "round", "strokeDash": [1, 5]},
+      "encoding": {
+        "color": {"field": "country", "title": "Country", "type": "nominal"},
+        "opacity": {
+          "condition": {"param": "param_62c55aa315c95efa", "value": 1},
+          "value": 0.2
+        },
+        "strokeWidth": {
+          "condition": {"test": "datum.iso3 == 'CHL'", "value": 3},
+          "value": 1.5
+        },
+        "x": {"field": "year", "title": null, "type": "temporal"},
+        "y": {
+          "field": "pct_women",
+          "title": "Seats held by women in parliament (%)",
+          "type": "quantitative"
+        }
+      },
+      "transform": [
+        {"filter": "datum.iso3 == 'CHL' || datum.group == group_select"}
+      ]
+    },
+    {
+      "data": {"name": "data-09485d6cd15f3be44170f150272e0dab"},
+      "mark": {"type": "point", "filled": true, "size": 35},
+      "encoding": {
+        "color": {"field": "country", "title": "Country", "type": "nominal"},
+        "opacity": {
+          "condition": {"param": "param_62c55aa315c95efa", "value": 1},
+          "value": 0.2
+        },
+        "shape": {
+          "field": "marker",
+          "legend": {"symbolFillColor": "black", "symbolStrokeColor": "black"},
+          "scale": {
+            "domain": [
+              "Year with data",
+              "Legislative reform on women's participation"
+            ],
+            "range": ["circle", "diamond"]
+          },
+          "title": "Symbols",
+          "type": "nominal"
+        },
+        "x": {"field": "year", "title": null, "type": "temporal"},
+        "y": {
+          "field": "pct_women",
+          "title": "Seats held by women in parliament (%)",
+          "type": "quantitative"
+        }
+      },
+      "transform": [
+        {"filter": "datum.iso3 == 'CHL' || datum.group == group_select"}
+      ]
+    },
+    {
+      "data": {"name": "data-09485d6cd15f3be44170f150272e0dab"},
+      "mark": {"type": "circle", "size": 150},
+      "encoding": {
+        "color": {"field": "country", "title": "Country", "type": "nominal"},
+        "opacity": {"value": 0},
+        "tooltip": [
+          {"field": "country", "title": "Country", "type": "nominal"},
+          {
+            "field": "year",
+            "format": "%Y",
+            "title": "Year",
+            "type": "temporal"
+          },
+          {
+            "field": "pct_women",
+            "format": ".1f",
+            "title": "Women in parliament (%)",
+            "type": "quantitative"
+          }
+        ],
+        "x": {"field": "year", "title": null, "type": "temporal"},
+        "y": {
+          "field": "pct_women",
+          "title": "Seats held by women in parliament (%)",
+          "type": "quantitative"
+        }
+      },
+      "name": "view_5f2cad976405a20f_4",
+      "transform": [
+        {"filter": "datum.iso3 == 'CHL' || datum.group == group_select"}
+      ]
+    },
+    {
+      "data": {"name": "data-df5a5100498fd9d9a2ea1ddcfa960829"},
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 220,
+        "stroke": "white",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "color": {"field": "country", "title": "Country", "type": "nominal"},
+        "opacity": {
+          "condition": {"param": "param_62c55aa315c95efa", "value": 1},
+          "value": 0.3
+        },
+        "shape": {
+          "field": "marker",
+          "legend": {"symbolFillColor": "black", "symbolStrokeColor": "black"},
+          "scale": {
+            "domain": [
+              "Year with data",
+              "Legislative reform on women's participation"
+            ],
+            "range": ["circle", "diamond"]
+          },
+          "title": "Symbols",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {"field": "country", "title": "Country", "type": "nominal"},
+          {
+            "field": "reform_year",
+            "format": "d",
+            "title": "Reform year",
+            "type": "quantitative"
+          },
+          {
+            "field": "pct_women",
+            "format": ".1f",
+            "title": "Women in parliament (%)",
+            "type": "quantitative"
+          }
+        ],
+        "x": {"field": "year", "title": null, "type": "temporal"},
+        "y": {
+          "field": "pct_women",
+          "title": "Seats held by women in parliament (%)",
+          "type": "quantitative"
+        }
+      },
+      "transform": [
+        {"filter": "datum.iso3 == 'CHL' || datum.group == group_select"}
+      ]
+    }
+  ],
+  "data": {"name": "data-e004c769a7394c9dda09016340aa8a5a"},
+  "height": 400,
+  "params": [
+    {
+      "name": "group_select",
+      "bind": {
+        "input": "select",
+        "options": ["Latin America", "Reference countries", "Aggregates"],
+        "name": "Compare Chile with: "
+      },
+      "value": "Latin America"
+    },
+    {
+      "name": "param_62c55aa315c95efa",
+      "select": {
+        "type": "point",
+        "clear": "mouseout",
+        "fields": ["country"],
+        "on": "mouseover"
+      },
+      "views": ["view_5f2cad976405a20f_4"]
+    }
+  ],
+  "title": {
+    "text": "Women in national parliaments: Chile vs. comparison groups",
+    "anchor": "middle",
+    "subtitle": "Source: World Bank API and International Idea",
+    "subtitleColor": "gray"
+  },
+  "width": 700,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-e004c769a7394c9dda09016340aa8a5a": [
+      {"year": "2015-01-01T00:00:00", "label": "Chile: quota law (2015)"}
+    ],
+    "data-09485d6cd15f3be44170f150272e0dab": [
+      {
+        "iso3": "LCN",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 36.5718418514947,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 36.4648033126294,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 35.6995884773662,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 35.7339334833708,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 34.4088610642909,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 32.757793764988,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 31.669776119403,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 31.196083003031,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 29.7405189620758,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 28.8011350200993,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 27.9011099899092,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 27.4607703281027,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 25.7512826777425,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 24.4858919177427,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 23.0346475507766,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 23.0060606060606,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 22.7012863268223,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 22.1611283767631,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 21.1068519405846,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 20.3406092588151,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 20.2086365841824,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 19.0094683175528,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 18.4690157958688,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 16.1181653278051,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 14.3748304854896,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 15.1574254667038,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 14.3351985078604,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 15.3548743441038,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "LCN",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 13.1321370309951,
+        "country": "Latin America & Caribbean",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 33.4075949367089,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 33.289947937525,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 32.8286373207661,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 32.5221238938053,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 32.4234092694423,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 31.4990138067061,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 30.8018124507486,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 29.8748645186718,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 28.8716814159292,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 27.9655931186237,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 27.8432940235859,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 26.7909027151588,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 26.1656502065709,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 25.0270749236979,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 23.9637688293788,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 23.1670111209527,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 23.0875258442454,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 22.38864800946,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 22.2375554460325,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 21.0998324627969,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 20.6988451288126,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 20.0886560548056,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 19.506881869492,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 19.2410190811214,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 17.728334857259,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 18.0485717342463,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 17.2898594077176,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 16.340129288911,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "OED",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 16.001174398121,
+        "country": "OECD members",
+        "group": "Aggregates",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 41.2451361867704,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 42.4124513618677,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 43.1906614785992,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 44.7470817120623,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 44.7470817120623,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 40.8560311284047,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 40.1574803149606,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 38.9105058365759,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 38.1322957198444,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 35.7976653696498,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 36.5758754863813,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 36.5758754863813,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 37.3540856031128,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 37.3540856031128,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 38.5214007782101,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 38.5214007782101,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 40,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 40,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 35.0194552529183,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 36.1867704280156,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 33.7254901960784,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 30.7392996108949,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 30.7392996108949,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 26.4591439688716,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 27.6264591439689,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ARG",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 27.6264591439689,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 18.1286549707602,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 17.5438596491228,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 17.5438596491228,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 17.7387914230019,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 15.2046783625731,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 14.6198830409357,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 15.009746588694,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 15.009746588694,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 10.7212475633528,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 9.94152046783626,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 9.94152046783626,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 9.94152046783626,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 8.57699805068226,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 8.57699805068226,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 8.57699805068226,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 8.57699805068226,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 8.7719298245614,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 8.96686159844054,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 8.96686159844054,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 8.7719298245614,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 8.57699805068226,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 8.57699805068226,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 8.57699805068226,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 6.23781676413255,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 6.82261208576998,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 5.65302144249513,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 5.65302144249513,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 6.62768031189084,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "BRA",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 6.62768031189084,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 33.5483870967742,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 35.4838709677419,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 35.4838709677419,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 35.4838709677419,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 35.4838709677419,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 22.5806451612903,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 22.5806451612903,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 22.5806451612903,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 15.8333333333333,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 15.8333333333333,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 15.8333333333333,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 15.8333333333333,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 14.1666666666667,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 14.1666666666667,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 14.1666666666667,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 14.1666666666667,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 15,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 15,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 15,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 15,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 12.5,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 12.5,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 12.5,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 10.8333333333333,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 10.8333333333333,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 10.8333333333333,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 10.8333333333333,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "CHL",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 7.5,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 29.4117647058824,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 29.4117647058824,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 28.8770053475936,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 28.8770053475936,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 18.8235294117647,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 18.3431952662722,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 18.7134502923977,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 18.1286549707602,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 18.6746987951807,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 19.8795180722892,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 19.8795180722892,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 19.8795180722892,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 12.6506024096386,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 8.43373493975904,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 8.43373493975904,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 8.43373493975904,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 8.43373493975904,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 12.0481927710843,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 12.0481927710843,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 12.0481927710843,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 11.8012422360248,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 11.8012422360248,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 11.8012422360248,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "COL",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 11.6564417177914,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 50.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 50.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 50,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 50,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 50,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 48.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 48.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 48.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 42.6,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 42.4,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 42.3694779116466,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 37.4,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 36.8,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 36.8,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 26.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 26.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 27.6,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 23.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 23.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 22.6,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 24.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 22.6,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 22.6,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 16,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 16,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 16,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 18.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 17.4,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "MEX",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 14.2,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 45.5284552845528,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 45.5284552845528,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 44.2622950819672,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 50.4201680672269,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 49.1666666666667,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 48.3333333333333,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 40.8333333333333,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 38.3333333333333,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 38.3333333333333,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 31.404958677686,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 31.404958677686,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 29.7520661157025,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 32.2314049586777,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 32.2314049586777,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 32.2314049586777,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 33.6065573770492,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 33.6065573770492,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 33.6065573770492,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 33.0578512396694,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 32.2314049586777,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 32.2314049586777,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 28.3333333333333,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 28.3333333333333,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 29.1666666666667,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 30.8333333333333,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 30.8333333333333,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 29.1666666666667,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 29.1666666666667,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "NZL",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 29.1666666666667,
+        "country": "New Zealand",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 41.5384615384615,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 38.4615384615385,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 38.7596899224806,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 40,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 40,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 26.1538461538462,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 30,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 27.6923076923077,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 27.6923076923077,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 27.6923076923077,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 22.3076923076923,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 22.3076923076923,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 21.5384615384615,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 21.5384615384615,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 21.5384615384615,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 27.5,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 27.5,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 29.1666666666667,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 29.1666666666667,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 29.1666666666667,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 18.3333333333333,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 18.3333333333333,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 18.3333333333333,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 18.3333333333333,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 18.3333333333333,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 10.8333333333333,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 10.8333333333333,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "PER",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 10.8333333333333,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 63.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 63.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 61.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 61.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 61.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 61.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 61.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 61.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 61.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 63.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 63.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 63.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 63.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 56.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 56.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 56.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 56.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 56.25,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 48.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 48.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 48.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 48.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 48.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 25.6756756756757,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 25.6756756756757,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 25.7142857142857,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 17.1428571428571,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 17.1428571428571,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "RWA",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 17.1428571428571,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 44.2857142857143,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 44.2857142857143,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 44.2857142857143,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 42.9799426934097,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 43.4285714285714,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 44,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 44,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 39.1428571428571,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 39.1428571428571,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 39.1428571428571,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 41.1428571428571,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 39.7142857142857,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 36,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 36,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 36,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 36.5714285714286,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 36.5714285714286,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 36.2857142857143,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 36.5714285714286,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 36,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 36,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 36,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 28.2857142857143,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 28.2857142857143,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 28.2857142857143,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 28.2857142857143,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 21.551724137931,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 24.7126436781609,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "ESP",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 24.7126436781609,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 40.4615384615385,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 40.4615384615385,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 34.6153846153846,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 34.5679012345679,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 34.2592592592593,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 33.8461538461538,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 32,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 32.1538461538462,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 32,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 29.5839753466872,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 29.3846153846154,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 22.6153846153846,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 22.4615384615385,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 22.4615384615385,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 22.3076923076923,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 22,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 19.5046439628483,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 19.5046439628483,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 19.5046439628483,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 19.6594427244582,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 19.6594427244582,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 18.0576631259484,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 17.9059180576631,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 17.9059180576631,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 17.9059180576631,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 18.361153262519,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 18.361153262519,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 18.2094081942337,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "GBR",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 18.2094081942337,
+        "country": "United Kingdom",
+        "group": "Reference countries",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2025-01-01T00:00:00",
+        "pct_women": 31.3131313131313,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2024-01-01T00:00:00",
+        "pct_women": 28.2828282828283,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2023-01-01T00:00:00",
+        "pct_women": 26.2626262626263,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2022-01-01T00:00:00",
+        "pct_women": 25.2525252525253,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2021-01-01T00:00:00",
+        "pct_women": 24.2424242424242,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2020-01-01T00:00:00",
+        "pct_women": 21.2121212121212,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 19.1919191919192,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2018-01-01T00:00:00",
+        "pct_women": 20.2020202020202,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 20.2020202020202,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2016-01-01T00:00:00",
+        "pct_women": 16.1616161616162,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 16.1616161616162,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 13.1313131313131,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2013-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2012-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2010-01-01T00:00:00",
+        "pct_women": 15.1515151515152,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 14.1414141414141,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2008-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2006-01-01T00:00:00",
+        "pct_women": 11.1111111111111,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2005-01-01T00:00:00",
+        "pct_women": 11.1111111111111,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2004-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2002-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2001-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "2000-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "1999-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "1998-01-01T00:00:00",
+        "pct_women": 7.07070707070707,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      },
+      {
+        "iso3": "URY",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 7.07070707070707,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Year with data"
+      }
+    ],
+    "data-df5a5100498fd9d9a2ea1ddcfa960829": [
+      {
+        "iso3": "ARG",
+        "year": "2017-01-01T00:00:00",
+        "pct_women": 38.1322957198444,
+        "country": "Argentina",
+        "group": "Latin America",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2017
+      },
+      {
+        "iso3": "BRA",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 8.7719298245614,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2009
+      },
+      {
+        "iso3": "BRA",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 6.62768031189084,
+        "country": "Brazil",
+        "group": "Latin America",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 1997
+      },
+      {
+        "iso3": "CHL",
+        "year": "2015-01-01T00:00:00",
+        "pct_women": 15.8333333333333,
+        "country": "Chile",
+        "group": "Chile",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2015
+      },
+      {
+        "iso3": "COL",
+        "year": "2011-01-01T00:00:00",
+        "pct_women": 12.1212121212121,
+        "country": "Colombia",
+        "group": "Latin America",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2011
+      },
+      {
+        "iso3": "MEX",
+        "year": "2014-01-01T00:00:00",
+        "pct_women": 37.4,
+        "country": "Mexico",
+        "group": "Latin America",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2014
+      },
+      {
+        "iso3": "PER",
+        "year": "2019-01-01T00:00:00",
+        "pct_women": 30,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2019
+      },
+      {
+        "iso3": "PER",
+        "year": "1997-01-01T00:00:00",
+        "pct_women": 10.8333333333333,
+        "country": "Peru",
+        "group": "Latin America",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 1997
+      },
+      {
+        "iso3": "RWA",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 48.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2007
+      },
+      {
+        "iso3": "RWA",
+        "year": "2003-01-01T00:00:00",
+        "pct_women": 48.75,
+        "country": "Rwanda",
+        "group": "Reference countries",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2003
+      },
+      {
+        "iso3": "ESP",
+        "year": "2007-01-01T00:00:00",
+        "pct_women": 36.5714285714286,
+        "country": "Spain",
+        "group": "Reference countries",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2007
+      },
+      {
+        "iso3": "URY",
+        "year": "2009-01-01T00:00:00",
+        "pct_women": 14.1414141414141,
+        "country": "Uruguay",
+        "group": "Latin America",
+        "marker": "Legislative reform on women's participation",
+        "reform_year": 2009
+      }
+    ]
+  }
+}
