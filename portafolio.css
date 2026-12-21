@@ -230,6 +230,47 @@ img {
   width: 100%;
 }
 
+/* +++++++++++++++++++++++++++++++++++++++
+  BLOCK - PHOTO/GRAPH + TEXT
+  +++++++++++++++++++++++++++++++++++++++ */
+.block {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.block:last-child {
+  margin-bottom: 0;          /* the section's padding already gives the space */
+}
+
+/* Swaps the sides: text on the left, chart on the right */
+.block--reversed {
+  flex-direction: row-reverse;
+}
+
+.block__media,
+.block__text {
+  min-width: 0;              /* prevents charts/images from overflowing */
+  margin: 0;
+}
+
+/* Chart gets more weight than the text (60/40) */
+.block__media { flex: 3 1 0; }
+.block__text  { flex: 2 1 0; }
+
+.block__media img,
+.block__media iframe {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 0;
+}
+
+.block__media iframe {
+  aspect-ratio: 4 / 3;       /* iframes have no natural height */
+}
+
 /*+++++++++++++++++++++++++++++++++++++++ 
 BUTTOM
 ++++++++++++++++++++++++++++++++++++++ */ 
@@ -498,4 +539,17 @@ section[id]:not(#hero, #cc8) {
   }
 
   h2 { font-size: 1.5em; }
+
+  /* Blocks: stack, chart always on top; align-items: stretch so charts use the full width */
+  .block,
+  .block--reversed {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .block__media,
+  .block__text {
+    flex: 1 1 auto;          /* flex-basis 0 is unreliable in a column */
+  }
 }
