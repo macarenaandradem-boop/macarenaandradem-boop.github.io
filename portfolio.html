@@ -1,114 +1,121 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <!-- Macarena Andrade Muñoz - Landing for portfolio and project for PP434 Automated Data Visualisation for Policymaking -->
+
 <head>
-    <title>Macarena Andrade M. Porfolio</title>
-    <link rel="stylesheet" type="text/css" href="portafolio.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Macarena Andrade M. Portfolio</title>
+
+    <link rel="stylesheet" type="text/css" href="portafolio.css?v=2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
-    <style>
-        #chartGrid {
-            display: flex;
-        }
-    </style>
 </head>
-<main class="layout-grid">
+
 <body>
+    <main class="layout-grid">
+
+        <!-- Navigation bar (transparent, links as buttons) -->
         <nav class="navbar">
-            <div class="logo">Macarena Andrade Muñoz | <a href="https://www.linkedin.com/in/macarena-andrade-muñoz">LinkedIn</a> | <a
-            href="https://https://www.github.com/macarenaandradem-boop">GitHub</a></p>
+            <div class="logo">
+                Macarena Andrade Muñoz |
+                <a href="https://www.linkedin.com/in/macarena-andrade-muñoz">LinkedIn</a> |
+                <a href="https://www.github.com/macarenaandradem-boop">GitHub</a>
             </div>
             <ul class="nav-links">
                 <li><a href="https://macarenaandradem-boop.github.io/landing.html" class="btn">Landing</a></li>
                 <li><a href="https://macarenaandradem-boop.github.io/index.html" class="btn">Project</a></li>
             </ul>
         </nav>
-    <section class="hero" id="hero">
-        <div class="hero-content">
-            <p class="hero-tag">PP434 - Automated Data Visualisation for Policymaking Project - London School of Economics and Political Science</p>
-            <h1>Portfolio</h1>
-            <p class="hero-subtitle">Weekly work</p>
-        </div>
-        <span class="hero-credit">
-            Torres del Paine Conservation Reserve, Chile. Image: Macarena Andrade Muñoz (2026)
-            <a href="https://www.instagram.com/mandramu.photography/" target="_blank">
-            <i class="fa-brands fa-instagram" style="font-size: 24px;"></i>
-            </a>
-        </span>
-    </section>
 
-    <section>
-        <div class="chart-description">
-            <h2>CC1. Hosting </h2>
-            <h3>Display charts in your own site.</h3>
-            <p> I created my site at macarenaandradem-boop.github.io, which includes three pages: index.html for my main project, a portfolio page for the task, and a landing page to access both sites. </p>
-            <p> Afterwards, I added two charts using the vegaEmbed functions. The first is inspired by a chart from Richard Davies's library, showing GDP per Capita in Chile from 2016 to 2025, using data from the World Bank.</p>
-        </div>
-        <figure id="Location1"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
-        <p> The second one is also inspired by Richard Davies's library, showing the Labor Force Participation Rate Female in Chile (15 years or older) from 1986 to 2025, using data from Organization for Economic Co-operation and Development via FRED®.</p>
-        <figure id="Location2"></figure>
-    
-    </section>
+        <!-- Hero section -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <p class="hero-tag">PP434 - Automated Data Visualisation for Policymaking Project - London School of Economics and Political Science</p>
+                <h1>Portfolio</h1>
+                <p class="hero-subtitle">Weekly work</p>
+            </div>
+            <span class="hero-credit">
+                Torres del Paine Conservation Reserve, Chile. Image: Macarena Andrade Muñoz (2026)
+                <a href="https://www.instagram.com/mandramu.photography/" target="_blank" rel="noopener" aria-label="Instagram: mandramu.photography">
+                    <i class="fa-brands fa-instagram" style="font-size: 24px;"></i>
+                </a>
+            </span>
+        </section>
 
-    <section>
-        <div class="chart-description">
-            <h2>CC2. Building. Create your own visualisations</h2>
-            <h3>Displaying charts </h3>
-            <p> I set up an account on the Economics Observatory Data Hub for building two separate charts using the "create" tool. As there is no data from Chile, I selected Mexico instead.</p>
-            <figure id="Location3"></figure>
-            <p> I also included Labour Participation rate.</p>
-            <figure id="Location4"></figure>
-        </div>
-    </section>
-    
-    <section>
-        <div class="chart-description">
-            <h2> CC3. Policy debate. Use a visualisation in policy commentary</h2>
-            <h3> Public servants evalutions </h3>
-        </div>
+        <section id="cc1">
+            <div class="chart-description">
+                <h2>CC1. Hosting </h2>
+                <h3>Display charts in your own site.</h3>
+                <p> I created my site at macarenaandradem-boop.github.io, which includes three pages: index.html for my main project, a portfolio page for the task, and a landing page to access both sites. </p>
+                <p> Afterwards, I added two charts using the vegaEmbed functions. The first is inspired by a chart from Richard Davies's library, showing GDP per Capita in Chile from 2016 to 2025, using data from the World Bank.</p>
+            </div>
+            <figure id="Location1" class="chart-fit"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+            <p> The second one is also inspired by Richard Davies's library, showing the Labor Force Participation Rate Female in Chile (15 years or older) from 1986 to 2025, using data from Organization for Economic Co-operation and Development via FRED®.</p>
+            <figure id="Location2" class="chart-fit"></figure>
+        </section>
 
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location3"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+        <section id="cc2">
+            <div class="chart-description">
+                <h2>CC2. Building. Create your own visualisations</h2>
+                <h3>Displaying charts </h3>
+                <p> I set up an account on the Economics Observatory Data Hub for building two separate charts using the "create" tool. As there is no data from Chile, I selected Mexico instead.</p>
+                <figure id="Location3" class="chart-fit"></figure>
+                <p> I also included Labour Participation rate.</p>
+                <figure id="Location4" class="chart-fit"></figure>
+            </div>
+        </section>
 
-    </section>
-    
-    <section>
-        <div class="chart-description">
-            <h2> CC4. Replication. Re-create, then improve, someone else’s chart </h2>
-            <h3> Public servants evalutions </h3>
-            <p> I've replicated a graph originally created by La Tercera Chilean newspaper, which is found in <a href="https://www.latercera.com/pulso/noticia/el-9745-de-los-funcionarios-publicos-obtuvo-la-mas-alta-calificacion-en-los-ultimos-cuatro-anos/">this link</a></p>
-            <img src="latercera.jpg" alt="Source: La Tercera newspaper">
-            <figure id="Location5"></figure>
-        </div>
-    </section>
-    
-    <section>
-        <div class="chart-description">
-            <h2> CC5. Accessing data: (1) API, (2) Scraper</h2>
-            <p> Here I will embed two new charts, created with my account of Economics Observatory Data Hub. As there is no data from Chile, I change the table using World Bank Information.
-            </p>
-        </div>
-    </section> 
+        <section id="cc3">
+            <div class="chart-description">
+                <h2> CC3. Policy debate. Use a visualisation in policy commentary</h2>
+                <h3> Public servants evalutions </h3>
+            </div>
 
-    <section>
-        <div class="chart-description">
-            <h2> CC6.  Loops. Build a UK devolution dashboard </h2>
-            <p> ...
-            </p>
-        </div>
-    </section> 
+            <!-- This element will contain our vega-lite chart.
+                 Its id was "Location3" (already used in CC2); it is now "Location6", the id that has a spec in the script -->
+            <figure id="Location6" class="chart-fit"></figure>
+        </section>
 
-    <section>
-        <div class="chart-description">
-            <h2> CC7.  Maps. Base maps and choropleths </h2>
-            <p> ...
-            </p>
-        </div>
-    </section> 
+        <section id="cc4">
+            <div class="chart-description">
+                <h2> CC4. Replication. Re-create, then improve, someone else’s chart </h2>
+                <h3> Public servants evalutions </h3>
+                <p> I've replicated a graph originally created by La Tercera Chilean newspaper, which is found in <a href="https://www.latercera.com/pulso/noticia/el-9745-de-los-funcionarios-publicos-obtuvo-la-mas-alta-calificacion-en-los-ultimos-cuatro-anos/">this link</a></p>
+                <img src="latercera.jpg" alt="Source: La Tercera newspaper">
+                <figure id="Location5" class="chart-fit"></figure>
+            </div>
+        </section>
 
-<section>
+        <section id="cc5">
+            <div class="chart-description">
+                <h2> CC5. Accessing data: (1) API, (2) Scraper</h2>
+                <p> Here I will embed two new charts, created with my account of Economics Observatory Data Hub. As there is no data from Chile, I change the table using World Bank Information.
+                </p>
+            </div>
+        </section>
+
+        <section id="cc6">
+            <div class="chart-description">
+                <h2> CC6.  Loops. Build a UK devolution dashboard </h2>
+                <p> ...
+                </p>
+            </div>
+        </section>
+
+        <section id="cc7">
+            <div class="chart-description">
+                <h2> CC7.  Maps. Base maps and choropleths </h2>
+                <p> ...
+                </p>
+            </div>
+        </section>
+
+<!-- ======== CC8: NOT MODIFIED (the only change is the id on the opening <section> tag, used by the dot navigation) ======== -->
+<section id="cc8">
         <div class="chart-description">
             <h2> CC8. Big Data. Extracting a story from millions of prices </h2>
             <h3>Challenge - Coffee, milk and trends </h3>
@@ -137,25 +144,86 @@
     
         </div>
     </section>
+<!-- ======== end of CC8 ======== -->
 
-    <section>
-        <div class="chart-description">
-            <h2> CC9.  Two interactive charts </h2>
-            <p> ..</p>
-        </div>
-    </section>
-    
-    <section>
-        <div class="chart-description">
-            <h2> CC10.  Advanced Analysis and Machine Learning (ML) </h2>
-            <p> ..</p>
-        </div>
-    </section>
+        <section id="cc9">
+            <div class="chart-description">
+                <h2> CC9.  Two interactive charts </h2>
+                <p> ..</p>
+            </div>
+        </section>
 
-    
+        <section id="cc10">
+            <div class="chart-description">
+                <h2> CC10.  Advanced Analysis and Machine Learning (ML) </h2>
+                <p> ..</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Section navigation: one dot per section, fixed at the bottom.
+         The text inside each link is the label shown on hover/focus. -->
+    <nav class="section-nav" aria-label="Page sections">
+        <ul>
+            <li><a href="#cc1"><span class="section-nav__label">CC1. Hosting</span></a></li>
+            <li><a href="#cc2"><span class="section-nav__label">CC2. Building</span></a></li>
+            <li><a href="#cc3"><span class="section-nav__label">CC3. Policy debate</span></a></li>
+            <li><a href="#cc4"><span class="section-nav__label">CC4. Replication</span></a></li>
+            <li><a href="#cc5"><span class="section-nav__label">CC5. Accessing data</span></a></li>
+            <li><a href="#cc6"><span class="section-nav__label">CC6. Loops</span></a></li>
+            <li><a href="#cc7"><span class="section-nav__label">CC7. Maps</span></a></li>
+            <li><a href="#cc8"><span class="section-nav__label">CC8. Big data</span></a></li>
+            <li><a href="#cc9"><span class="section-nav__label">CC9. Interactive charts</span></a></li>
+            <li><a href="#cc10"><span class="section-nav__label">CC10. Advanced analysis and ML</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- Section navigation (dots). Separate script so it works even if the chart libraries fail to load -->
     <script>
-        // This is a comment in JavaScript - it's a different language to HTML and CSS
-        //Function for buttons
+        const sectionNav = document.querySelector(".section-nav");
+        const navLinks = document.querySelectorAll(".section-nav a");
+        const navSections = [...navLinks]
+            .map(link => document.querySelector(link.getAttribute("href")))
+            .filter(Boolean);
+        const heroSection = document.getElementById("hero");
+
+        function setActiveDot(sectionId) {
+            navLinks.forEach(link => {
+                if (link.getAttribute("href") === `#${sectionId}`) {
+                    link.setAttribute("aria-current", "true");
+                } else {
+                    link.removeAttribute("aria-current");
+                }
+            });
+        }
+
+        function updateNavigation() {
+            // The dots stay hidden while the hero photo fills the screen
+            const inHero = heroSection.getBoundingClientRect().bottom > window.innerHeight * 0.6;
+            sectionNav.classList.toggle("is-hidden", inHero);
+
+            // The current section is the last one whose top has passed 40% of the screen height.
+            // At the very bottom of the page the last section is selected, so a short final section still works.
+            const line = window.innerHeight * 0.4;
+            const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+            let current = atBottom ? navSections[navSections.length - 1] : null;
+
+            if (!atBottom) {
+                navSections.forEach(section => {
+                    if (section.getBoundingClientRect().top <= line) current = section;
+                });
+            }
+            setActiveDot(current ? current.id : null);
+        }
+
+        window.addEventListener("scroll", updateNavigation, { passive: true });
+        window.addEventListener("resize", updateNavigation);
+        updateNavigation();
+    </script>
+
+    <script>
+        // ======== CC8: NOT MODIFIED (chart buttons and the three charts) ========
         const buttons = document.querySelectorAll(".chart-btn");
                 const panels = document.querySelectorAll(".chart-panel");
                 function showChart(id) {
@@ -168,29 +236,6 @@
                   }
         
           buttons.forEach(b => b.addEventListener("click", () => showChart(b.dataset.target)));
-        let figure_1_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/portfolio_chart1.json"; // GDP per Capita - Chile
-
-        vegaEmbed('#Location1', figure_1_spec) // We're using the vegaEmbed function to put a graph in the element with id figure_1
-
-        let figure_2_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/portfolio_chart2.json"; // Female labor force
-
-        vegaEmbed('#Location2', figure_2_spec)
-        
-        let figure_3_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/portfolio_chart3.json"; //Population - Mexico
-        
-        vegaEmbed('#Location3', figure_3_spec) 
-
-        let figure_4_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/portfolio_chart4.json"; // Labour participation rate - Mexico
-
-        vegaEmbed('#Location4', figure_4_spec)
-
-        let figure_5_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/portfolio_chart5.json"; // La Tercera chart recreation
-
-        vegaEmbed ('#Location5', figure_5_spec)
-
-        let figure_6_spec = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/visualization.vl%20(3).json"
-
-        vegaEmbed ('#Location6', figure_6_spec)
 
         let figure_7_spec ="https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/CoffeeVs_milk_final2.json"
 
@@ -203,9 +248,105 @@
         let figure_9_spec="https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/beer_and_fries.json"
 
         vegaEmbed('#Location9', figure_9_spec)
+        // ======== end of CC8 ========
 
+
+        // ---------- Charts CC1 to CC4 (they fill their container) ----------
+        // Each element id maps to its Vega-Lite spec (stored in the GitHub repo)
+        const BASE_URL = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/";
+
+        const charts = {
+            Location1: "portfolio_chart1.json",       // GDP per Capita - Chile
+            Location2: "portfolio_chart2.json",       // Female labor force
+            Location3: "portfolio_chart3.json",       // Population - Mexico
+            Location4: "portfolio_chart4.json",       // Labour participation rate - Mexico
+            Location5: "portfolio_chart5.json",       // La Tercera chart recreation
+            Location6: "visualization.vl%20(3).json"  // CC3 chart
+        };
+
+        const views = {};
+
+        // Charts made of several panels (concat, facet, repeat, row/column) don't support width: "container"
+        const MULTI_VIEW_KEYS = ["hconcat", "vconcat", "concat", "facet", "repeat"];
+
+        function isMultiView(spec) {
+            const encoding = spec.encoding || {};
+            return MULTI_VIEW_KEYS.some(key => key in spec)
+                || "row" in encoding || "column" in encoding || "facet" in encoding;
+        }
+
+        // Multiplies every fixed width in a spec by k (also inside nested panels, but never the data)
+        function scaleWidths(node, k) {
+            if (Array.isArray(node)) {
+                node.forEach(item => scaleWidths(item, k));
+            } else if (node && typeof node === "object") {
+                ["width", "continuousWidth", "discreteWidth"].forEach(key => {
+                    if (typeof node[key] === "number") {
+                        node[key] = Math.max(20, Math.floor(node[key] * k));
+                    } else if (key === "width" && node[key] && typeof node[key].step === "number") {
+                        node[key].step = Math.max(3, Math.floor(node[key].step * k));
+                    }
+                });
+                Object.entries(node).forEach(([key, value]) => {
+                    if (key !== "data" && key !== "datasets") scaleWidths(value, k);
+                });
+            }
+        }
+
+        // Embeds a multi-panel chart and shrinks its panels until it fits inside its column
+        async function embedToFit(id, spec) {
+            const target = document.getElementById(id);
+            let result = await vegaEmbed(target, spec);
+
+            for (let attempt = 0; attempt < 5; attempt++) {
+                const box = target.querySelector(".vega-embed");
+                const drawing = target.querySelector("canvas, svg.marks");
+                if (!box || !drawing) break;
+
+                const available = box.clientWidth - parseFloat(getComputedStyle(box).paddingRight);
+                const rendered = drawing.getBoundingClientRect().width;
+                if (available < 100 || rendered <= available) break;
+
+                scaleWidths(spec, (available / rendered) * 0.97);
+                result.finalize();
+                result = await vegaEmbed(target, spec);
+            }
+            return result;
+        }
+
+        async function renderChart(id, file) {
+            try {
+                const response = await fetch(BASE_URL + file);
+                const spec = await response.json();
+                let result;
+
+                // On phones, put legends below the chart so the plot keeps its width
+                if (window.innerWidth < 700) {
+                    spec.config = spec.config || {};
+                    spec.config.legend = Object.assign({}, spec.config.legend, { orient: "bottom" });
+                }
+
+                if (isMultiView(spec)) {
+                    result = await embedToFit(id, spec);
+                } else {
+                    // Fill the container instead of using the fixed width saved in the JSON
+                    spec.width = "container";
+                    spec.autosize = { type: "fit", contains: "padding" };
+                    result = await vegaEmbed(`#${id}`, spec);
+                }
+                views[id] = result.view;
+            } catch (error) {
+                console.error(`Chart ${id} failed to load:`, error);
+            }
+        }
+
+        Object.entries(charts).forEach(([id, file]) => renderChart(id, file));
+
+        // Re-measure the charts when the window changes size
+        window.addEventListener("resize", () => {
+            Object.values(views).forEach(view => view.resize().runAsync());
+        });
     </script>
-
 </body>
-</main>
+
 </html>
