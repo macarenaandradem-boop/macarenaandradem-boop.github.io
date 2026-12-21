@@ -1,0 +1,320 @@
+{
+  "config": {
+    "view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}
+  },
+  "layer": [
+    {
+      "mark": {"type": "rect", "stroke": "white"},
+      "encoding": {
+        "color": {
+          "field": "diff_pct",
+          "scale": {
+            "domain": [-46.15384615384615, 0, 46.15384615384615],
+            "interpolate": "rgb",
+            "range": ["#1b9e77", "#ffffff", "#d95f02"]
+          },
+          "title": "Government % - Opposition / other %",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {"field": "newspaper", "title": "Newspaper", "type": "nominal"},
+          {
+            "field": "date",
+            "format": "%d %b %Y",
+            "title": "Date",
+            "type": "temporal"
+          },
+          {
+            "field": "a_pct",
+            "format": ".1f",
+            "title": "Government (%)",
+            "type": "quantitative"
+          },
+          {
+            "field": "b_pct",
+            "format": ".1f",
+            "title": "Opposition / other (%)",
+            "type": "quantitative"
+          },
+          {
+            "field": "diff_pct",
+            "format": ".1f",
+            "title": "Difference (points)",
+            "type": "quantitative"
+          },
+          {
+            "field": "a",
+            "title": "Government (headlines)",
+            "type": "quantitative"
+          },
+          {
+            "field": "b",
+            "title": "Opposition / other (headlines)",
+            "type": "quantitative"
+          },
+          {"field": "total", "title": "Total headlines", "type": "quantitative"}
+        ],
+        "x": {
+          "axis": {"format": "%d %b", "labelAngle": -45},
+          "field": "date",
+          "timeUnit": "yearmonthdate",
+          "title": "Date",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "newspaper",
+          "sort": [
+            "Bio Bio Chile",
+            "El Desconcierto",
+            "El Mercurio",
+            "El Mostrador",
+            "La Nación",
+            "La Segunda",
+            "La Tercera",
+            "The Clinic"
+          ],
+          "title": null,
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "mark": {"type": "text", "fontSize": 11},
+      "encoding": {
+        "color": {
+          "condition": {
+            "test": "abs(datum.diff_pct) > 27.69230769230769",
+            "value": "white"
+          },
+          "value": "black"
+        },
+        "text": {"field": "diff_pct", "format": ".0f", "type": "quantitative"},
+        "x": {
+          "axis": {"format": "%d %b", "labelAngle": -45},
+          "field": "date",
+          "timeUnit": "yearmonthdate",
+          "title": "Date",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "newspaper",
+          "sort": [
+            "Bio Bio Chile",
+            "El Desconcierto",
+            "El Mercurio",
+            "El Mostrador",
+            "La Nación",
+            "La Segunda",
+            "La Tercera",
+            "The Clinic"
+          ],
+          "title": null,
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "background": "white",
+  "data": {"name": "data-f48d33faefda37de4743bd8ee5d99555"},
+  "height": {"step": 32},
+  "title": {
+    "text": "Government vs. Opposition / other: difference in share of headlines, by newspaper and day",
+    "subtitle": "2026-11-21 to 2026-12-21 | government dominates = orange, opposition / other dominates = green, balanced = white"
+  },
+  "width": 600,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-f48d33faefda37de4743bd8ee5d99555": [
+      {
+        "date": "2026-11-21T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 8,
+        "b": 3,
+        "total": 123,
+        "a_pct": 6.504065040650407,
+        "b_pct": 2.4390243902439024,
+        "diff_pct": 4.065040650406505
+      },
+      {
+        "date": "2026-11-22T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 9,
+        "b": 4,
+        "total": 126,
+        "a_pct": 7.142857142857142,
+        "b_pct": 3.1746031746031744,
+        "diff_pct": 3.968253968253968
+      },
+      {
+        "date": "2026-11-24T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 8,
+        "b": 5,
+        "total": 111,
+        "a_pct": 7.207207207207207,
+        "b_pct": 4.504504504504505,
+        "diff_pct": 2.7027027027027026
+      },
+      {
+        "date": "2026-12-03T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 11,
+        "b": 4,
+        "total": 119,
+        "a_pct": 9.243697478991598,
+        "b_pct": 3.361344537815126,
+        "diff_pct": 5.882352941176471
+      },
+      {
+        "date": "2026-12-07T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 10,
+        "b": 3,
+        "total": 116,
+        "a_pct": 8.620689655172415,
+        "b_pct": 2.586206896551724,
+        "diff_pct": 6.03448275862069
+      },
+      {
+        "date": "2026-12-18T00:00:00",
+        "newspaper": "El Mercurio",
+        "a": 3,
+        "b": 3,
+        "total": 20,
+        "a_pct": 15,
+        "b_pct": 15,
+        "diff_pct": 0
+      },
+      {
+        "date": "2026-12-18T00:00:00",
+        "newspaper": "La Segunda",
+        "a": 1,
+        "b": 0,
+        "total": 20,
+        "a_pct": 5,
+        "b_pct": 0,
+        "diff_pct": 5
+      },
+      {
+        "date": "2026-12-18T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 17,
+        "b": 3,
+        "total": 114,
+        "a_pct": 14.912280701754385,
+        "b_pct": 2.631578947368421,
+        "diff_pct": 12.280701754385964
+      },
+      {
+        "date": "2026-12-19T00:00:00",
+        "newspaper": "Bio Bio Chile",
+        "a": 2,
+        "b": 2,
+        "total": 20,
+        "a_pct": 10,
+        "b_pct": 10,
+        "diff_pct": 0
+      },
+      {
+        "date": "2026-12-19T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 19,
+        "b": 3,
+        "total": 124,
+        "a_pct": 15.32258064516129,
+        "b_pct": 2.4193548387096775,
+        "diff_pct": 12.903225806451612
+      },
+      {
+        "date": "2026-12-20T00:00:00",
+        "newspaper": "El Desconcierto",
+        "a": 1,
+        "b": 0,
+        "total": 19,
+        "a_pct": 5.263157894736842,
+        "b_pct": 0,
+        "diff_pct": 5.263157894736842
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "Bio Bio Chile",
+        "a": 2,
+        "b": 2,
+        "total": 20,
+        "a_pct": 10,
+        "b_pct": 10,
+        "diff_pct": 0
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Desconcierto",
+        "a": 3,
+        "b": 1,
+        "total": 19,
+        "a_pct": 15.789473684210526,
+        "b_pct": 5.263157894736842,
+        "diff_pct": 10.526315789473685
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Mercurio",
+        "a": 7,
+        "b": 1,
+        "total": 24,
+        "a_pct": 29.166666666666668,
+        "b_pct": 4.166666666666666,
+        "diff_pct": 25
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Mostrador",
+        "a": 9,
+        "b": 5,
+        "total": 48,
+        "a_pct": 18.75,
+        "b_pct": 10.416666666666668,
+        "diff_pct": 8.333333333333332
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Nación",
+        "a": 15,
+        "b": 4,
+        "total": 87,
+        "a_pct": 17.24137931034483,
+        "b_pct": 4.597701149425287,
+        "diff_pct": 12.643678160919542
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Segunda",
+        "a": 6,
+        "b": 2,
+        "total": 19,
+        "a_pct": 31.57894736842105,
+        "b_pct": 10.526315789473683,
+        "diff_pct": 21.05263157894737
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Tercera",
+        "a": 18,
+        "b": 2,
+        "total": 136,
+        "a_pct": 13.23529411764706,
+        "b_pct": 1.4705882352941175,
+        "diff_pct": 11.764705882352942
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "The Clinic",
+        "a": 8,
+        "b": 2,
+        "total": 13,
+        "a_pct": 61.53846153846154,
+        "b_pct": 15.384615384615385,
+        "diff_pct": 46.15384615384615
+      }
+    ]
+  }
+}
