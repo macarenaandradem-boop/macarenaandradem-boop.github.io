@@ -93,8 +93,11 @@
         <section id="cc5">
             <div class="chart-description">
                 <h2> CC5. Accessing data: (1) API, (2) Scraper</h2>
-                <p> Here I will embed two new charts, created with my account of Economics Observatory Data Hub. As there is no data from Chile, I change the table using World Bank Information.
+                <h3> Scraper.</h3>
+                <p> 8 newspapers scraped for 10 days, saving headlines and dates. Keywords for 4 relevant topics. Challenges: 1. Clearly identifying “government” vs. “opposition”,  2. Inaccessible URLs.
+                    See in <a hrf="https://colab.research.google.com/drive/1c-DI9VX9i2JWTplC4MVLuGQTv0hltKoC#scrollTo=v2fG4CKX5zqS">Colab></a>
                 </p>
+                <figure id="Location10" class="chart-fit"></figure>
             </div>
         </section>
 
@@ -261,7 +264,8 @@
             Location3: "portfolio_chart3.json",       // Population - Mexico
             Location4: "portfolio_chart4.json",       // Labour participation rate - Mexico
             Location5: "portfolio_chart5.json",       // La Tercera chart recreation
-            Location6: "visualization.vl%20(3).json"  // CC3 chart
+            Location6: "visualization.vl%20(3).json",  // CC3 chart
+            Location10: "economy_vs_environment21dec.json" //CC5 chart - scraping - update in 21-DEC
         };
 
         const views = {};
