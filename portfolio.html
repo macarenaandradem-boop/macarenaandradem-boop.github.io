@@ -46,26 +46,52 @@
             </span>
         </section>
 
+        <!--
+            Each section = a header (title and intro text) + one or more "blocks".
+            A block is a flex row: chart (.block__media) + text (.block__text).
+            Add "block--reversed" to a block to swap the sides.
+        -->
+
         <section id="cc1">
             <div class="chart-description">
                 <h2>CC1. Hosting </h2>
                 <h3>Display charts in your own site.</h3>
                 <p> I created my site at macarenaandradem-boop.github.io, which includes three pages: index.html for my main project, a portfolio page for the task, and a landing page to access both sites. </p>
-                <p> Afterwards, I added two charts using the vegaEmbed functions. The first is inspired by a chart from Richard Davies's library, showing GDP per Capita in Chile from 2016 to 2025, using data from the World Bank.</p>
             </div>
-            <figure id="Location1" class="chart-fit"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
-            <p> The second one is also inspired by Richard Davies's library, showing the Labor Force Participation Rate Female in Chile (15 years or older) from 1986 to 2025, using data from Organization for Economic Co-operation and Development via FRED®.</p>
-            <figure id="Location2" class="chart-fit"></figure>
+
+            <div class="block">
+                <figure class="block__media chart-fit" id="Location1"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+                <div class="block__text">
+                    <p> Afterwards, I added two charts using the vegaEmbed functions. The first is inspired by a chart from Richard Davies's library, showing GDP per Capita in Chile from 2016 to 2025, using data from the World Bank.</p>
+                </div>
+            </div>
+
+            <div class="block block--reversed">
+                <figure class="block__media chart-fit" id="Location2"></figure>
+                <div class="block__text">
+                    <p> The second one is also inspired by Richard Davies's library, showing the Labor Force Participation Rate Female in Chile (15 years or older) from 1986 to 2025, using data from Organization for Economic Co-operation and Development via FRED®.</p>
+                </div>
+            </div>
         </section>
 
         <section id="cc2">
             <div class="chart-description">
                 <h2>CC2. Building. Create your own visualisations</h2>
                 <h3>Displaying charts </h3>
-                <p> I set up an account on the Economics Observatory Data Hub for building two separate charts using the "create" tool. As there is no data from Chile, I selected Mexico instead.</p>
-                <figure id="Location3" class="chart-fit"></figure>
-                <p> I also included Labour Participation rate.</p>
-                <figure id="Location4" class="chart-fit"></figure>
+            </div>
+
+            <div class="block">
+                <figure class="block__media chart-fit" id="Location3"></figure>
+                <div class="block__text">
+                    <p> I set up an account on the Economics Observatory Data Hub for building two separate charts using the "create" tool. As there is no data from Chile, I selected Mexico instead.</p>
+                </div>
+            </div>
+
+            <div class="block block--reversed">
+                <figure class="block__media chart-fit" id="Location4"></figure>
+                <div class="block__text">
+                    <p> I also included Labour Participation rate.</p>
+                </div>
             </div>
         </section>
 
@@ -75,7 +101,7 @@
                 <h3> Public servants evalutions </h3>
             </div>
 
-            <!-- This element will contain our vega-lite chart.
+            <!-- Chart without text: full width.
                  Its id was "Location3" (already used in CC2); it is now "Location6", the id that has a spec in the script -->
             <figure id="Location6" class="chart-fit"></figure>
         </section>
@@ -85,8 +111,14 @@
                 <h2> CC4. Replication. Re-create, then improve, someone else’s chart </h2>
                 <h3> Public servants evalutions </h3>
                 <p> I've replicated a graph originally created by La Tercera Chilean newspaper, which is found in <a href="https://www.latercera.com/pulso/noticia/el-9745-de-los-funcionarios-publicos-obtuvo-la-mas-alta-calificacion-en-los-ultimos-cuatro-anos/">this link</a></p>
-                <img src="latercera.jpg" alt="Source: La Tercera newspaper">
-                <figure id="Location5" class="chart-fit"></figure>
+            </div>
+
+            <!-- The original (image) next to the replication (chart) -->
+            <div class="block">
+                <figure class="block__media">
+                    <img src="latercera.jpg" alt="Source: La Tercera newspaper">
+                </figure>
+                <figure class="block__media chart-fit" id="Location5"></figure>
             </div>
         </section>
 
@@ -94,10 +126,15 @@
             <div class="chart-description">
                 <h2> CC5. Accessing data: (1) API, (2) Scraper</h2>
                 <h3> Scraper.</h3>
-                <p> 8 newspapers scraped for 10 days, saving headlines and dates. Keywords for 4 relevant topics. Challenges: 1. Clearly identifying “government” vs. “opposition”,  2. Inaccessible URLs.
-                    See in <a hrf="https://colab.research.google.com/drive/1c-DI9VX9i2JWTplC4MVLuGQTv0hltKoC#scrollTo=v2fG4CKX5zqS">Colab></a>
-                </p>
-                <figure id="Location10" class="chart-fit"></figure>
+            </div>
+
+            <div class="block">
+                <figure class="block__media chart-fit" id="Location10"></figure>
+                <div class="block__text">
+                    <p> 8 newspapers scraped for 10 days, saving headlines and dates. Keywords for 4 relevant topics. Challenges: 1. Clearly identifying “government” vs. “opposition”,  2. Inaccessible URLs.
+                        See in <a href="https://colab.research.google.com/drive/1c-DI9VX9i2JWTplC4MVLuGQTv0hltKoC#scrollTo=v2fG4CKX5zqS">Colab</a>
+                    </p>
+                </div>
             </div>
         </section>
 
@@ -254,7 +291,7 @@
         // ======== end of CC8 ========
 
 
-        // ---------- Charts CC1 to CC4 (they fill their container) ----------
+        // ---------- Charts CC1 to CC5 (they fill their container) ----------
         // Each element id maps to its Vega-Lite spec (stored in the GitHub repo)
         const BASE_URL = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/";
 
@@ -265,7 +302,7 @@
             Location4: "portfolio_chart4.json",       // Labour participation rate - Mexico
             Location5: "portfolio_chart5.json",       // La Tercera chart recreation
             Location6: "visualization.vl%20(3).json",  // CC3 chart
-            Location10: "economy_vs_environment21dec.json" //CC5 chart - scraping - update in 21-DEC
+            Location10: "economy_vs_environment21dec.json" // CC5 chart - scraping - update in 21-DEC
         };
 
         const views = {};
