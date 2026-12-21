@@ -1,0 +1,132 @@
+{
+  "config": {
+    "view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}
+  },
+  "layer": [
+    {
+      "data": {"name": "data-1f3f34df3a56412e4dfa39ea54212f58"},
+      "mark": {"type": "line", "color": "gray", "strokeDash": [5, 5]},
+      "encoding": {
+        "x": {"field": "x", "type": "quantitative"},
+        "y": {"field": "y", "type": "quantitative"}
+      }
+    },
+    {
+      "data": {"name": "data-68e933d390f9f37d6a138d48edfc6474"},
+      "mark": {"type": "circle", "opacity": 0.7, "size": 150},
+      "encoding": {
+        "color": {
+          "field": "newspaper",
+          "title": "Newspaper",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {"field": "newspaper", "title": "Newspaper", "type": "nominal"},
+          {
+            "field": "date",
+            "format": "%d %b %Y",
+            "title": "Date",
+            "type": "temporal"
+          },
+          {"field": "economy", "title": "Economy", "type": "quantitative"},
+          {
+            "field": "environment",
+            "title": "Environment",
+            "type": "quantitative"
+          },
+          {
+            "field": "total_headlines",
+            "title": "Total headlines",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "axis": {"grid": false, "tickMinStep": 1},
+          "field": "economy",
+          "scale": {"domain": [0, 19]},
+          "title": "Headlines mentioning the economy",
+          "type": "quantitative"
+        },
+        "y": {
+          "axis": {"grid": false, "tickMinStep": 1},
+          "field": "environment",
+          "scale": {"domain": [0, 19]},
+          "title": "Headlines mentioning the environment",
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "background": "white",
+  "height": 500,
+  "title": {
+    "text": "Economy vs. environment: headlines per newspaper per day",
+    "subtitle": "2026-12-21 to 2026-12-21"
+  },
+  "width": 500,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-1f3f34df3a56412e4dfa39ea54212f58": [
+      {"x": 0, "y": 0},
+      {"x": 19, "y": 19}
+    ],
+    "data-68e933d390f9f37d6a138d48edfc6474": [
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "Bio Bio Chile",
+        "economy": 0,
+        "environment": 0,
+        "total_headlines": 20
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Desconcierto",
+        "economy": 2,
+        "environment": 3,
+        "total_headlines": 19
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Mercurio",
+        "economy": 3,
+        "environment": 1,
+        "total_headlines": 24
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "El Mostrador",
+        "economy": 1,
+        "environment": 4,
+        "total_headlines": 48
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Nación",
+        "economy": 3,
+        "environment": 6,
+        "total_headlines": 87
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Segunda",
+        "economy": 2,
+        "environment": 1,
+        "total_headlines": 19
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "La Tercera",
+        "economy": 18,
+        "environment": 10,
+        "total_headlines": 136
+      },
+      {
+        "date": "2026-12-21T00:00:00",
+        "newspaper": "The Clinic",
+        "economy": 2,
+        "environment": 4,
+        "total_headlines": 13
+      }
+    ]
+  }
+}
