@@ -207,15 +207,31 @@
         <section id="cc9">
             <div class="chart-description">
                 <h2> CC9.  Two interactive charts </h2>
-                <p> ..</p>
             </div>
+            <div class="block">
+                <figure class="block__media chart-fit" id="Location13"></figure>
+                <div class="block__text">
+                    <h3> Interactivity: </h3>
+                    <p> In Chile, an average of more than 7,000 earthquakes are recorded each year. 
+                        Generally, earthquakes with a magnitude of less than 4 are not felt by people in Chile. 
+                        A strong earthquake that occurs at a shallow depth tends to be more destructive. 
+                        <br> 
+                        This interactive chart displays earthquakes with a magnitude greater than 4 that have occurred recently, allowing users to zoom in to examine specific time periods more closely. 
+                        It is also possible to filter by region (there are more earthquakes in the north of the country than in the far south).
+                        See in <a href="https://colab.research.google.com/drive/1NAlyKGRDSACb47jIrzF5cma4xYgdncVi?usp=sharing">Colab</a>
+                        Data collected by <a href="https://evtdb.csn.uchile.cl/"> University of Chile</a>
+                    </p>
+                </div>
+            </div>
+
+            
         </section>
 
         <section id="cc10">
             <div class="block">
                 <figure class="block__media chart-fit" id="Location11"></figure>
                 <div class="block__text">
-                    <p>Using the data I scraped in CC5, I created a heat map that helps compare the relationship between the topics “economy” and “environment”, and “government” and “opposition”, across the different Chilean newspapers.</p>
+                    <p>Using the data I scraped for CC9, I created a chart that compares magnitudes of earthquake using all events (raw data), media average and number of earthquakes, considering events with magnitud over 4 and a minimum of 5 events per year for the media average.</p>
                 </div>
             </div>
         </section>
@@ -323,8 +339,9 @@
             Location5: "portfolio_chart5.json",       // La Tercera chart recreation
             Location6: "visualization.vl%20(3).json",  // CC3 chart
             Location10: "economy_vs_environment21dec.json", // CC5 chart - scraping - update in 21-DEC
-            Location11: "advanced_analytics21decv2.json", // CC10 chart - advanced - update in 21-DEC
-            Location12: "Gender_quota.json" // CC5 chart - API (final)
+            Location11: "seismic_activity.json", // CC10 chart - advanced - update in 21-DEC
+            Location12: "Gender_quota.json", // CC5 chart - API (final)
+            Location13: "interactivity_earthquakes.json" // CC9 chart - interactivity_earthquakes
         };
 
         const views = {};
