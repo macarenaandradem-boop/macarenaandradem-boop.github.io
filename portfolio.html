@@ -167,14 +167,30 @@
         <section id="cc7">
             <div class="chart-description">
                 <h2> CC7.  Maps. Base maps and choropleths </h2>
-                <h3>Choropleth</h3>
+            </div>
+            <div class="block">
+                <figure class="block__media chart-fit" id="Location14"></figure>
+                <div class="block__text">
+                <h3>Coordinates</h3>
                 <p> Using the database from <a href="https://www.walkwheelcycletrust.org.uk/the-walking-and-cycling-index/">The Walk Wheel Cycle Trust</a>, 
-                    and the <a href="https://github.com/jhellingsdata/map-data">basemaps</a> presented in the course, I created a map that shows the density of cycleclanes in UK. 
-                    <br>
-                    London is presented aside, to see its districts in more detail.
+                    and the <a href="https://github.com/jhellingsdata/map-data">basemaps</a> presented in the course, I'm comparing the proportion of cyclolanes of each quality per district. 
+                    <br> 
+                    I excluded some categories that cannot be easily understood as a quality proxy. "Standard" and "Acceptable" are the major categories, which could be related with a difficulty to clearly identify the quality of 
+                    the cyclelane, or to regulatory standards that unify the building methods applied.
                     <br>
                 </p>
-                <figure id="Location14" class="chart-fit"></figure> 
+                </div>
+            </div>
+            <div class="block block--reversed">
+                <figure class="block__media chart-fit" id="Location15"></figure>
+                <div class="block__text">
+                <h3>Choropleth (and MSA)</h3>
+                <p> Using the same database and basemap, I created a map that shows the density of cycleclanes in UK. 
+                    <br>
+                    London MSA is presented aside, to see its districts in more detail.
+                    <br>
+                </p>
+                </div>
             </div>
 
         </section>
@@ -350,7 +366,9 @@
             Location11: "seismic_activity.json", // CC10 chart - advanced - update in 21-DEC
             Location12: "Gender_quota.json", // CC5 chart - API (final)
             Location13: "interactivity_earthquakes.json", // CC9 chart - interactivity_earthquakes
-            Location14: "UK_London_cyclo_surface.json"
+            Location14: "UK_cyclo_coord.json", //CC7chart - coordinates
+            Location15: "UK_London_cyclo_surface.json" //CC7 chart - surface
+            
         };
 
         const views = {};
