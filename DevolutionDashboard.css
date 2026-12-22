@@ -77,7 +77,7 @@ NAV BAR
     box-sizing: border-box;    /* so padding doesn't add to the 100vh */
     min-height: 100vh;
     min-height: 100svh;     /* visible height on phones */
-    background-image: url('238A9884.jpg');
+    background-image: url('238A9812.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
