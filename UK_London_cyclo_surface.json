@@ -1,0 +1,2797 @@
+{
+  "config": {
+    "view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}
+  },
+  "hconcat": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_UK_2026_12.json",
+        "format": {"feature": "geog", "type": "topojson"}
+      },
+      "mark": {"type": "geoshape", "stroke": "white", "strokeWidth": 0.3},
+      "encoding": {
+        "color": {
+          "field": "km_per_100km2",
+          "scale": {
+            "clamp": true,
+            "domain": [0, 56.962000000000025],
+            "scheme": "blues",
+            "type": "sqrt"
+          },
+          "title": "Route density (km per 100 km²)",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "properties.name",
+            "title": "Local authority",
+            "type": "nominal"
+          },
+          {
+            "field": "km",
+            "format": ",.1f",
+            "title": "Route length (km)",
+            "type": "quantitative"
+          },
+          {
+            "field": "area_km2",
+            "format": ",.0f",
+            "title": "Area (km²)",
+            "type": "quantitative"
+          },
+          {
+            "field": "km_per_100km2",
+            "format": ",.1f",
+            "title": "Density (km per 100 km²)",
+            "type": "quantitative"
+          }
+        ]
+      },
+      "height": 500,
+      "projection": {"rotate": [2, 0, 0], "type": "transverseMercator"},
+      "title": "United Kingdom",
+      "transform": [
+        {
+          "lookup": "properties.id",
+          "from": {
+            "data": {"name": "data-6909ab5bc72c90a5d123744df2ee0153"},
+            "key": "id",
+            "fields": ["km", "area_km2", "km_per_100km2"]
+          }
+        }
+      ],
+      "width": 380
+    },
+    {
+      "layer": [
+        {
+          "data": {
+            "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_UK_2026_12.json",
+            "format": {"feature": "geog", "type": "topojson"}
+          },
+          "mark": {"type": "geoshape", "stroke": "white", "strokeWidth": 0.3},
+          "encoding": {
+            "color": {
+              "field": "km_per_100km2",
+              "scale": {
+                "clamp": true,
+                "domain": [0, 56.962000000000025],
+                "scheme": "blues",
+                "type": "sqrt"
+              },
+              "title": "Route density (km per 100 km²)",
+              "type": "quantitative"
+            },
+            "tooltip": [
+              {
+                "field": "properties.name",
+                "title": "Local authority",
+                "type": "nominal"
+              },
+              {
+                "field": "km",
+                "format": ",.1f",
+                "title": "Route length (km)",
+                "type": "quantitative"
+              },
+              {
+                "field": "area_km2",
+                "format": ",.0f",
+                "title": "Area (km²)",
+                "type": "quantitative"
+              },
+              {
+                "field": "km_per_100km2",
+                "format": ",.1f",
+                "title": "Density (km per 100 km²)",
+                "type": "quantitative"
+              }
+            ]
+          },
+          "transform": [
+            {
+              "lookup": "properties.id",
+              "from": {
+                "data": {"name": "data-6909ab5bc72c90a5d123744df2ee0153"},
+                "key": "id",
+                "fields": ["km", "area_km2", "km_per_100km2"]
+              }
+            },
+            {"filter": "slice(datum.properties.id, 0, 3) == 'E09'"}
+          ]
+        },
+        {
+          "data": {"name": "data-d12f6e40356906b2e83e5f69ec388353"},
+          "mark": {"type": "text", "color": "black", "fontSize": 8},
+          "encoding": {
+            "latitude": {"field": "lat", "type": "quantitative"},
+            "longitude": {"field": "lon", "type": "quantitative"},
+            "text": {"field": "name", "type": "nominal"}
+          }
+        }
+      ],
+      "height": 500,
+      "projection": {"rotate": [0.1, 0, 0], "type": "transverseMercator"},
+      "title": "Greater London (zoom)",
+      "width": 500
+    }
+  ],
+  "resolve": {"scale": {"color": "shared"}},
+  "title": {
+    "text": "Cycle route density by local authority district",
+    "anchor": "middle",
+    "subtitle": "Source: Walk Wheel Cycle Trust (Sustrans), National Cycle Network (Public)",
+    "subtitleColor": "gray"
+  },
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-6909ab5bc72c90a5d123744df2ee0153": [
+      {
+        "id": "E06000001",
+        "lad_name": "Hartlepool",
+        "km": 19.7,
+        "area_km2": 93.88700095220948,
+        "km_per_100km2": 20.98
+      },
+      {
+        "id": "E06000002",
+        "lad_name": "Middlesbrough",
+        "km": 22.3,
+        "area_km2": 53.88156427142334,
+        "km_per_100km2": 41.39
+      },
+      {
+        "id": "E06000003",
+        "lad_name": "Redcar and Cleveland",
+        "km": 59.5,
+        "area_km2": 245.107098177124,
+        "km_per_100km2": 24.28
+      },
+      {
+        "id": "E06000004",
+        "lad_name": "Stockton-on-Tees",
+        "km": 41.6,
+        "area_km2": 204.9432801564331,
+        "km_per_100km2": 20.3
+      },
+      {
+        "id": "E06000005",
+        "lad_name": "Darlington",
+        "km": 17.4,
+        "area_km2": 197.4894648054657,
+        "km_per_100km2": 8.81
+      },
+      {
+        "id": "E06000006",
+        "lad_name": "Halton",
+        "km": 30.6,
+        "area_km2": 79.08198581468201,
+        "km_per_100km2": 38.69
+      },
+      {
+        "id": "E06000007",
+        "lad_name": "Warrington",
+        "km": 23.1,
+        "area_km2": 180.62850417743684,
+        "km_per_100km2": 12.79
+      },
+      {
+        "id": "E06000008",
+        "lad_name": "Blackburn with Darwen",
+        "km": 13.7,
+        "area_km2": 137.01728081285094,
+        "km_per_100km2": 10
+      },
+      {
+        "id": "E06000009",
+        "lad_name": "Blackpool",
+        "km": 23.4,
+        "area_km2": 34.89402443548584,
+        "km_per_100km2": 67.06
+      },
+      {
+        "id": "E06000010",
+        "lad_name": "Kingston upon Hull, City of",
+        "km": 34.1,
+        "area_km2": 71.57885224345398,
+        "km_per_100km2": 47.64
+      },
+      {
+        "id": "E06000011",
+        "lad_name": "East Riding of Yorkshire",
+        "km": 287.8,
+        "area_km2": 2404.688903607025,
+        "km_per_100km2": 11.97
+      },
+      {
+        "id": "E06000012",
+        "lad_name": "North East Lincolnshire",
+        "km": 11.6,
+        "area_km2": 192.6232198423004,
+        "km_per_100km2": 6.02
+      },
+      {
+        "id": "E06000013",
+        "lad_name": "North Lincolnshire",
+        "km": 31.2,
+        "area_km2": 846.541207654541,
+        "km_per_100km2": 3.69
+      },
+      {
+        "id": "E06000014",
+        "lad_name": "York",
+        "km": 50.5,
+        "area_km2": 271.94065237535096,
+        "km_per_100km2": 18.57
+      },
+      {
+        "id": "E06000015",
+        "lad_name": "Derby",
+        "km": 28.5,
+        "area_km2": 78.01780588964844,
+        "km_per_100km2": 36.53
+      },
+      {
+        "id": "E06000016",
+        "lad_name": "Leicester",
+        "km": 28.5,
+        "area_km2": 73.33675738603974,
+        "km_per_100km2": 38.86
+      },
+      {
+        "id": "E06000017",
+        "lad_name": "Rutland",
+        "km": 4.8,
+        "area_km2": 393.7348935184479,
+        "km_per_100km2": 1.22
+      },
+      {
+        "id": "E06000018",
+        "lad_name": "Nottingham",
+        "km": 12.4,
+        "area_km2": 74.64412278697205,
+        "km_per_100km2": 16.61
+      },
+      {
+        "id": "E06000019",
+        "lad_name": "Herefordshire, County of",
+        "km": 54.2,
+        "area_km2": 2179.6883396560747,
+        "km_per_100km2": 2.49
+      },
+      {
+        "id": "E06000020",
+        "lad_name": "Telford and Wrekin",
+        "km": 65.9,
+        "area_km2": 290.27309594577787,
+        "km_per_100km2": 22.7
+      },
+      {
+        "id": "E06000021",
+        "lad_name": "Stoke-on-Trent",
+        "km": 54.1,
+        "area_km2": 93.43791807147215,
+        "km_per_100km2": 57.9
+      },
+      {
+        "id": "E06000022",
+        "lad_name": "Bath and North East Somerset",
+        "km": 69.2,
+        "area_km2": 351.1540965653076,
+        "km_per_100km2": 19.71
+      },
+      {
+        "id": "E06000023",
+        "lad_name": "Bristol, City of",
+        "km": 56.3,
+        "area_km2": 109.65541345864868,
+        "km_per_100km2": 51.34
+      },
+      {
+        "id": "E06000024",
+        "lad_name": "North Somerset",
+        "km": 79.5,
+        "area_km2": 374.6773784442024,
+        "km_per_100km2": 21.22
+      },
+      {
+        "id": "E06000025",
+        "lad_name": "South Gloucestershire",
+        "km": 70.6,
+        "area_km2": 497.0221924619026,
+        "km_per_100km2": 14.2
+      },
+      {
+        "id": "E06000026",
+        "lad_name": "Plymouth",
+        "km": 41.1,
+        "area_km2": 79.84633698101234,
+        "km_per_100km2": 51.47
+      },
+      {
+        "id": "E06000027",
+        "lad_name": "Torbay",
+        "km": 0,
+        "area_km2": 62.88011968206024,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E06000030",
+        "lad_name": "Swindon",
+        "km": 33.5,
+        "area_km2": 230.06319503962703,
+        "km_per_100km2": 14.56
+      },
+      {
+        "id": "E06000031",
+        "lad_name": "Peterborough",
+        "km": 59.3,
+        "area_km2": 343.4016716205292,
+        "km_per_100km2": 17.27
+      },
+      {
+        "id": "E06000032",
+        "lad_name": "Luton",
+        "km": 19,
+        "area_km2": 43.35225455212402,
+        "km_per_100km2": 43.83
+      },
+      {
+        "id": "E06000033",
+        "lad_name": "Southend-on-Sea",
+        "km": 10.8,
+        "area_km2": 41.673523566062926,
+        "km_per_100km2": 25.92
+      },
+      {
+        "id": "E06000034",
+        "lad_name": "Thurrock",
+        "km": 30.8,
+        "area_km2": 163.83566683320618,
+        "km_per_100km2": 18.8
+      },
+      {
+        "id": "E06000035",
+        "lad_name": "Medway",
+        "km": 56.7,
+        "area_km2": 193.7226071827011,
+        "km_per_100km2": 29.27
+      },
+      {
+        "id": "E06000036",
+        "lad_name": "Bracknell Forest",
+        "km": 0,
+        "area_km2": 109.37399412104034,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E06000037",
+        "lad_name": "West Berkshire",
+        "km": 69.4,
+        "area_km2": 704.1764609942245,
+        "km_per_100km2": 9.86
+      },
+      {
+        "id": "E06000038",
+        "lad_name": "Reading",
+        "km": 22.3,
+        "area_km2": 40.39407846698761,
+        "km_per_100km2": 55.21
+      },
+      {
+        "id": "E06000039",
+        "lad_name": "Slough",
+        "km": 17.7,
+        "area_km2": 32.54219574855041,
+        "km_per_100km2": 54.39
+      },
+      {
+        "id": "E06000040",
+        "lad_name": "Windsor and Maidenhead",
+        "km": 42.2,
+        "area_km2": 198.4143313970871,
+        "km_per_100km2": 21.27
+      },
+      {
+        "id": "E06000041",
+        "lad_name": "Wokingham",
+        "km": 18.2,
+        "area_km2": 178.97387868392946,
+        "km_per_100km2": 10.17
+      },
+      {
+        "id": "E06000042",
+        "lad_name": "Milton Keynes",
+        "km": 62.6,
+        "area_km2": 308.6451390073471,
+        "km_per_100km2": 20.28
+      },
+      {
+        "id": "E06000043",
+        "lad_name": "Brighton and Hove",
+        "km": 41.5,
+        "area_km2": 82.8220532057724,
+        "km_per_100km2": 50.11
+      },
+      {
+        "id": "E06000044",
+        "lad_name": "Portsmouth",
+        "km": 37,
+        "area_km2": 40.38665709147645,
+        "km_per_100km2": 91.61
+      },
+      {
+        "id": "E06000045",
+        "lad_name": "Southampton",
+        "km": 24.9,
+        "area_km2": 49.878362712837216,
+        "km_per_100km2": 49.92
+      },
+      {
+        "id": "E06000046",
+        "lad_name": "Isle of Wight",
+        "km": 53.1,
+        "area_km2": 379.5973057758408,
+        "km_per_100km2": 13.99
+      },
+      {
+        "id": "E06000047",
+        "lad_name": "County Durham",
+        "km": 273.4,
+        "area_km2": 2230.839818151535,
+        "km_per_100km2": 12.26
+      },
+      {
+        "id": "E06000049",
+        "lad_name": "Cheshire East",
+        "km": 188,
+        "area_km2": 1166.317476693817,
+        "km_per_100km2": 16.12
+      },
+      {
+        "id": "E06000050",
+        "lad_name": "Cheshire West and Chester",
+        "km": 196.1,
+        "area_km2": 920.0139443435668,
+        "km_per_100km2": 21.31
+      },
+      {
+        "id": "E06000051",
+        "lad_name": "Shropshire",
+        "km": 245.4,
+        "area_km2": 3197.339956235756,
+        "km_per_100km2": 7.68
+      },
+      {
+        "id": "E06000052",
+        "lad_name": "Cornwall",
+        "km": 389,
+        "area_km2": 3549.2807287849787,
+        "km_per_100km2": 10.96
+      },
+      {
+        "id": "E06000053",
+        "lad_name": "Isles of Scilly",
+        "km": 0,
+        "area_km2": 16.319062944842397,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E06000054",
+        "lad_name": "Wiltshire",
+        "km": 312.6,
+        "area_km2": 3255.384117425411,
+        "km_per_100km2": 9.6
+      },
+      {
+        "id": "E06000055",
+        "lad_name": "Bedford",
+        "km": 32.9,
+        "area_km2": 476.4165979062042,
+        "km_per_100km2": 6.91
+      },
+      {
+        "id": "E06000056",
+        "lad_name": "Central Bedfordshire",
+        "km": 78.7,
+        "area_km2": 715.6659667427597,
+        "km_per_100km2": 11
+      },
+      {
+        "id": "E06000057",
+        "lad_name": "Northumberland",
+        "km": 483,
+        "area_km2": 5032.318379309265,
+        "km_per_100km2": 9.6
+      },
+      {
+        "id": "E06000058",
+        "lad_name": "Bournemouth, Christchurch and Poole",
+        "km": 60.3,
+        "area_km2": 162.0839157773323,
+        "km_per_100km2": 37.2
+      },
+      {
+        "id": "E06000059",
+        "lad_name": "Dorset",
+        "km": 253,
+        "area_km2": 2490.9041494323483,
+        "km_per_100km2": 10.16
+      },
+      {
+        "id": "E06000060",
+        "lad_name": "Buckinghamshire",
+        "km": 120.9,
+        "area_km2": 1564.9394575714034,
+        "km_per_100km2": 7.73
+      },
+      {
+        "id": "E06000061",
+        "lad_name": "North Northamptonshire",
+        "km": 9.1,
+        "area_km2": 986.6073564952012,
+        "km_per_100km2": 0.92
+      },
+      {
+        "id": "E06000062",
+        "lad_name": "West Northamptonshire",
+        "km": 137.1,
+        "area_km2": 1380.3658257958832,
+        "km_per_100km2": 9.93
+      },
+      {
+        "id": "E06000063",
+        "lad_name": "Cumberland",
+        "km": 397.5,
+        "area_km2": 3036.1218437108305,
+        "km_per_100km2": 13.09
+      },
+      {
+        "id": "E06000064",
+        "lad_name": "Westmorland and Furness",
+        "km": 469.4,
+        "area_km2": 3789.662437482437,
+        "km_per_100km2": 12.39
+      },
+      {
+        "id": "E06000065",
+        "lad_name": "North Yorkshire",
+        "km": 712.6,
+        "area_km2": 8040.034319705109,
+        "km_per_100km2": 8.86
+      },
+      {
+        "id": "E06000066",
+        "lad_name": "Somerset",
+        "km": 295.1,
+        "area_km2": 3451.8100183058737,
+        "km_per_100km2": 8.55
+      },
+      {
+        "id": "E07000008",
+        "lad_name": "Cambridge",
+        "km": 22,
+        "area_km2": 40.70050082260132,
+        "km_per_100km2": 54.05
+      },
+      {
+        "id": "E07000009",
+        "lad_name": "East Cambridgeshire",
+        "km": 73.1,
+        "area_km2": 651.2253177827606,
+        "km_per_100km2": 11.22
+      },
+      {
+        "id": "E07000010",
+        "lad_name": "Fenland",
+        "km": 65.9,
+        "area_km2": 546.447843315857,
+        "km_per_100km2": 12.06
+      },
+      {
+        "id": "E07000011",
+        "lad_name": "Huntingdonshire",
+        "km": 83.6,
+        "area_km2": 912.4599546584092,
+        "km_per_100km2": 9.16
+      },
+      {
+        "id": "E07000012",
+        "lad_name": "South Cambridgeshire",
+        "km": 57.3,
+        "area_km2": 901.6431914913484,
+        "km_per_100km2": 6.36
+      },
+      {
+        "id": "E07000032",
+        "lad_name": "Amber Valley",
+        "km": 4.8,
+        "area_km2": 265.4410085883484,
+        "km_per_100km2": 1.81
+      },
+      {
+        "id": "E07000033",
+        "lad_name": "Bolsover",
+        "km": 5.2,
+        "area_km2": 160.3319104675293,
+        "km_per_100km2": 3.24
+      },
+      {
+        "id": "E07000034",
+        "lad_name": "Chesterfield",
+        "km": 20.2,
+        "area_km2": 66.04120351618957,
+        "km_per_100km2": 30.59
+      },
+      {
+        "id": "E07000035",
+        "lad_name": "Derbyshire Dales",
+        "km": 135,
+        "area_km2": 795.3483686690597,
+        "km_per_100km2": 16.97
+      },
+      {
+        "id": "E07000036",
+        "lad_name": "Erewash",
+        "km": 33,
+        "area_km2": 109.64008312826536,
+        "km_per_100km2": 30.1
+      },
+      {
+        "id": "E07000037",
+        "lad_name": "High Peak",
+        "km": 29.2,
+        "area_km2": 540.2485804235534,
+        "km_per_100km2": 5.4
+      },
+      {
+        "id": "E07000038",
+        "lad_name": "North East Derbyshire",
+        "km": 13,
+        "area_km2": 275.6121481339569,
+        "km_per_100km2": 4.72
+      },
+      {
+        "id": "E07000039",
+        "lad_name": "South Derbyshire",
+        "km": 30.1,
+        "area_km2": 338.1312156526489,
+        "km_per_100km2": 8.9
+      },
+      {
+        "id": "E07000040",
+        "lad_name": "East Devon",
+        "km": 80.8,
+        "area_km2": 814.2417537500953,
+        "km_per_100km2": 9.92
+      },
+      {
+        "id": "E07000041",
+        "lad_name": "Exeter",
+        "km": 14.9,
+        "area_km2": 47.03563274060821,
+        "km_per_100km2": 31.68
+      },
+      {
+        "id": "E07000042",
+        "lad_name": "Mid Devon",
+        "km": 46.6,
+        "area_km2": 912.916451145998,
+        "km_per_100km2": 5.1
+      },
+      {
+        "id": "E07000043",
+        "lad_name": "North Devon",
+        "km": 155,
+        "area_km2": 1085.88906972435,
+        "km_per_100km2": 14.27
+      },
+      {
+        "id": "E07000044",
+        "lad_name": "South Hams",
+        "km": 139,
+        "area_km2": 886.5564812844534,
+        "km_per_100km2": 15.68
+      },
+      {
+        "id": "E07000045",
+        "lad_name": "Teignbridge",
+        "km": 58.9,
+        "area_km2": 673.7288340120831,
+        "km_per_100km2": 8.74
+      },
+      {
+        "id": "E07000046",
+        "lad_name": "Torridge",
+        "km": 61.7,
+        "area_km2": 985.2314090919324,
+        "km_per_100km2": 6.26
+      },
+      {
+        "id": "E07000047",
+        "lad_name": "West Devon",
+        "km": 128.7,
+        "area_km2": 1161.128872772258,
+        "km_per_100km2": 11.08
+      },
+      {
+        "id": "E07000061",
+        "lad_name": "Eastbourne",
+        "km": 11.3,
+        "area_km2": 44.15903206185913,
+        "km_per_100km2": 25.59
+      },
+      {
+        "id": "E07000062",
+        "lad_name": "Hastings",
+        "km": 13.1,
+        "area_km2": 29.8034089265213,
+        "km_per_100km2": 43.95
+      },
+      {
+        "id": "E07000063",
+        "lad_name": "Lewes",
+        "km": 32.8,
+        "area_km2": 292.11374624670793,
+        "km_per_100km2": 11.23
+      },
+      {
+        "id": "E07000064",
+        "lad_name": "Rother",
+        "km": 44.5,
+        "area_km2": 511.7427067216606,
+        "km_per_100km2": 8.7
+      },
+      {
+        "id": "E07000065",
+        "lad_name": "Wealden",
+        "km": 92.4,
+        "area_km2": 834.9861332211647,
+        "km_per_100km2": 11.07
+      },
+      {
+        "id": "E07000066",
+        "lad_name": "Basildon",
+        "km": 15,
+        "area_km2": 110.01669461557007,
+        "km_per_100km2": 13.63
+      },
+      {
+        "id": "E07000067",
+        "lad_name": "Braintree",
+        "km": 62.4,
+        "area_km2": 611.7100140759964,
+        "km_per_100km2": 10.2
+      },
+      {
+        "id": "E07000068",
+        "lad_name": "Brentwood",
+        "km": 0,
+        "area_km2": 153.11769876741027,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000069",
+        "lad_name": "Castle Point",
+        "km": 0,
+        "area_km2": 44.66806191648865,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000070",
+        "lad_name": "Chelmsford",
+        "km": 50.9,
+        "area_km2": 342.2372104218216,
+        "km_per_100km2": 14.87
+      },
+      {
+        "id": "E07000071",
+        "lad_name": "Colchester",
+        "km": 60,
+        "area_km2": 332.32523558218384,
+        "km_per_100km2": 18.05
+      },
+      {
+        "id": "E07000072",
+        "lad_name": "Epping Forest",
+        "km": 43.1,
+        "area_km2": 338.9757088349152,
+        "km_per_100km2": 12.71
+      },
+      {
+        "id": "E07000073",
+        "lad_name": "Harlow",
+        "km": 12,
+        "area_km2": 30.543700896789552,
+        "km_per_100km2": 39.29
+      },
+      {
+        "id": "E07000074",
+        "lad_name": "Maldon",
+        "km": 42.4,
+        "area_km2": 357.4124908159485,
+        "km_per_100km2": 11.86
+      },
+      {
+        "id": "E07000075",
+        "lad_name": "Rochford",
+        "km": 0,
+        "area_km2": 167.09188824686433,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000076",
+        "lad_name": "Tendring",
+        "km": 22.2,
+        "area_km2": 336.30820607727816,
+        "km_per_100km2": 6.6
+      },
+      {
+        "id": "E07000077",
+        "lad_name": "Uttlesford",
+        "km": 59.3,
+        "area_km2": 641.1527284676743,
+        "km_per_100km2": 9.25
+      },
+      {
+        "id": "E07000078",
+        "lad_name": "Cheltenham",
+        "km": 6.2,
+        "area_km2": 46.59549350401306,
+        "km_per_100km2": 13.31
+      },
+      {
+        "id": "E07000079",
+        "lad_name": "Cotswold",
+        "km": 108.9,
+        "area_km2": 1164.4890044494705,
+        "km_per_100km2": 9.35
+      },
+      {
+        "id": "E07000080",
+        "lad_name": "Forest of Dean",
+        "km": 15.2,
+        "area_km2": 525.8853890480614,
+        "km_per_100km2": 2.89
+      },
+      {
+        "id": "E07000081",
+        "lad_name": "Gloucester",
+        "km": 13.1,
+        "area_km2": 40.55308927268982,
+        "km_per_100km2": 32.3
+      },
+      {
+        "id": "E07000082",
+        "lad_name": "Stroud",
+        "km": 58.1,
+        "area_km2": 460.562027079689,
+        "km_per_100km2": 12.62
+      },
+      {
+        "id": "E07000083",
+        "lad_name": "Tewkesbury",
+        "km": 37.6,
+        "area_km2": 414.3853016037369,
+        "km_per_100km2": 9.07
+      },
+      {
+        "id": "E07000084",
+        "lad_name": "Basingstoke and Deane",
+        "km": 53.5,
+        "area_km2": 633.8111744952736,
+        "km_per_100km2": 8.44
+      },
+      {
+        "id": "E07000085",
+        "lad_name": "East Hampshire",
+        "km": 73.6,
+        "area_km2": 514.4131050521316,
+        "km_per_100km2": 14.31
+      },
+      {
+        "id": "E07000086",
+        "lad_name": "Eastleigh",
+        "km": 16.8,
+        "area_km2": 79.69153748055267,
+        "km_per_100km2": 21.08
+      },
+      {
+        "id": "E07000087",
+        "lad_name": "Fareham",
+        "km": 42.6,
+        "area_km2": 74.21975519111251,
+        "km_per_100km2": 57.4
+      },
+      {
+        "id": "E07000088",
+        "lad_name": "Gosport",
+        "km": 25.1,
+        "area_km2": 25.373850409698488,
+        "km_per_100km2": 98.92
+      },
+      {
+        "id": "E07000089",
+        "lad_name": "Hart",
+        "km": 0,
+        "area_km2": 215.25377510582732,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000090",
+        "lad_name": "Havant",
+        "km": 29.8,
+        "area_km2": 55.75137182993698,
+        "km_per_100km2": 53.45
+      },
+      {
+        "id": "E07000091",
+        "lad_name": "New Forest",
+        "km": 52,
+        "area_km2": 752.1118524969024,
+        "km_per_100km2": 6.91
+      },
+      {
+        "id": "E07000092",
+        "lad_name": "Rushmoor",
+        "km": 0,
+        "area_km2": 39.04959027600098,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000093",
+        "lad_name": "Test Valley",
+        "km": 50.3,
+        "area_km2": 627.6566616488457,
+        "km_per_100km2": 8.01
+      },
+      {
+        "id": "E07000094",
+        "lad_name": "Winchester",
+        "km": 34.1,
+        "area_km2": 660.9725443823166,
+        "km_per_100km2": 5.16
+      },
+      {
+        "id": "E07000095",
+        "lad_name": "Broxbourne",
+        "km": 7.2,
+        "area_km2": 51.45685354663086,
+        "km_per_100km2": 13.99
+      },
+      {
+        "id": "E07000096",
+        "lad_name": "Dacorum",
+        "km": 3.7,
+        "area_km2": 212.47962191333008,
+        "km_per_100km2": 1.74
+      },
+      {
+        "id": "E07000098",
+        "lad_name": "Hertsmere",
+        "km": 8.1,
+        "area_km2": 101.12708372338103,
+        "km_per_100km2": 8.01
+      },
+      {
+        "id": "E07000099",
+        "lad_name": "North Hertfordshire",
+        "km": 32.1,
+        "area_km2": 375.3799506705017,
+        "km_per_100km2": 8.55
+      },
+      {
+        "id": "E07000102",
+        "lad_name": "Three Rivers",
+        "km": 7.8,
+        "area_km2": 88.82269982045746,
+        "km_per_100km2": 8.78
+      },
+      {
+        "id": "E07000103",
+        "lad_name": "Watford",
+        "km": 7.9,
+        "area_km2": 21.4303514039917,
+        "km_per_100km2": 36.86
+      },
+      {
+        "id": "E07000105",
+        "lad_name": "Ashford",
+        "km": 71.8,
+        "area_km2": 580.640264523735,
+        "km_per_100km2": 12.37
+      },
+      {
+        "id": "E07000106",
+        "lad_name": "Canterbury",
+        "km": 88.1,
+        "area_km2": 308.73723108951566,
+        "km_per_100km2": 28.54
+      },
+      {
+        "id": "E07000107",
+        "lad_name": "Dartford",
+        "km": 21,
+        "area_km2": 72.7326375374527,
+        "km_per_100km2": 28.87
+      },
+      {
+        "id": "E07000108",
+        "lad_name": "Dover",
+        "km": 77.5,
+        "area_km2": 315.34065327407075,
+        "km_per_100km2": 24.58
+      },
+      {
+        "id": "E07000109",
+        "lad_name": "Gravesham",
+        "km": 29.3,
+        "area_km2": 98.988298143898,
+        "km_per_100km2": 29.6
+      },
+      {
+        "id": "E07000110",
+        "lad_name": "Maidstone",
+        "km": 27.5,
+        "area_km2": 393.343860883812,
+        "km_per_100km2": 6.99
+      },
+      {
+        "id": "E07000111",
+        "lad_name": "Sevenoaks",
+        "km": 3.9,
+        "area_km2": 370.3413787497101,
+        "km_per_100km2": 1.05
+      },
+      {
+        "id": "E07000112",
+        "lad_name": "Folkestone and Hythe",
+        "km": 75.2,
+        "area_km2": 356.9121899251938,
+        "km_per_100km2": 21.07
+      },
+      {
+        "id": "E07000113",
+        "lad_name": "Swale",
+        "km": 59.9,
+        "area_km2": 373.44196003261567,
+        "km_per_100km2": 16.04
+      },
+      {
+        "id": "E07000114",
+        "lad_name": "Thanet",
+        "km": 33.7,
+        "area_km2": 103.60916585245512,
+        "km_per_100km2": 32.53
+      },
+      {
+        "id": "E07000115",
+        "lad_name": "Tonbridge and Malling",
+        "km": 13.2,
+        "area_km2": 240.11976833483124,
+        "km_per_100km2": 5.5
+      },
+      {
+        "id": "E07000116",
+        "lad_name": "Tunbridge Wells",
+        "km": 42.1,
+        "area_km2": 331.28543783735654,
+        "km_per_100km2": 12.71
+      },
+      {
+        "id": "E07000117",
+        "lad_name": "Burnley",
+        "km": 13.4,
+        "area_km2": 110.68154819979858,
+        "km_per_100km2": 12.11
+      },
+      {
+        "id": "E07000118",
+        "lad_name": "Chorley",
+        "km": 23.1,
+        "area_km2": 202.75663859628293,
+        "km_per_100km2": 11.39
+      },
+      {
+        "id": "E07000119",
+        "lad_name": "Fylde",
+        "km": 25.6,
+        "area_km2": 165.6920111431732,
+        "km_per_100km2": 15.45
+      },
+      {
+        "id": "E07000120",
+        "lad_name": "Hyndburn",
+        "km": 10.3,
+        "area_km2": 72.98005941348266,
+        "km_per_100km2": 14.11
+      },
+      {
+        "id": "E07000121",
+        "lad_name": "Lancaster",
+        "km": 85.5,
+        "area_km2": 566.7188277328033,
+        "km_per_100km2": 15.09
+      },
+      {
+        "id": "E07000122",
+        "lad_name": "Pendle",
+        "km": 30.7,
+        "area_km2": 169.40256019708252,
+        "km_per_100km2": 18.12
+      },
+      {
+        "id": "E07000123",
+        "lad_name": "Preston",
+        "km": 69.6,
+        "area_km2": 142.2884934664459,
+        "km_per_100km2": 48.91
+      },
+      {
+        "id": "E07000124",
+        "lad_name": "Ribble Valley",
+        "km": 0,
+        "area_km2": 584.4632443606263,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000125",
+        "lad_name": "Rossendale",
+        "km": 15.8,
+        "area_km2": 138.04093880848694,
+        "km_per_100km2": 11.45
+      },
+      {
+        "id": "E07000126",
+        "lad_name": "South Ribble",
+        "km": 20.2,
+        "area_km2": 113.18504175975036,
+        "km_per_100km2": 17.85
+      },
+      {
+        "id": "E07000127",
+        "lad_name": "West Lancashire",
+        "km": 42.5,
+        "area_km2": 346.6319703709183,
+        "km_per_100km2": 12.26
+      },
+      {
+        "id": "E07000128",
+        "lad_name": "Wyre",
+        "km": 26.4,
+        "area_km2": 282.38104053710936,
+        "km_per_100km2": 9.35
+      },
+      {
+        "id": "E07000129",
+        "lad_name": "Blaby",
+        "km": 14.6,
+        "area_km2": 130.49664478089142,
+        "km_per_100km2": 11.19
+      },
+      {
+        "id": "E07000130",
+        "lad_name": "Charnwood",
+        "km": 37.5,
+        "area_km2": 279.02675106892394,
+        "km_per_100km2": 13.44
+      },
+      {
+        "id": "E07000131",
+        "lad_name": "Harborough",
+        "km": 90.8,
+        "area_km2": 592.660334886856,
+        "km_per_100km2": 15.32
+      },
+      {
+        "id": "E07000132",
+        "lad_name": "Hinckley and Bosworth",
+        "km": 41.2,
+        "area_km2": 297.342008410141,
+        "km_per_100km2": 13.86
+      },
+      {
+        "id": "E07000133",
+        "lad_name": "Melton",
+        "km": 46.2,
+        "area_km2": 481.3876770099945,
+        "km_per_100km2": 9.6
+      },
+      {
+        "id": "E07000134",
+        "lad_name": "North West Leicestershire",
+        "km": 77.6,
+        "area_km2": 279.33826638957214,
+        "km_per_100km2": 27.78
+      },
+      {
+        "id": "E07000135",
+        "lad_name": "Oadby and Wigston",
+        "km": 0,
+        "area_km2": 23.52581534960937,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000136",
+        "lad_name": "Boston",
+        "km": 31.3,
+        "area_km2": 363.9926956641999,
+        "km_per_100km2": 8.6
+      },
+      {
+        "id": "E07000137",
+        "lad_name": "East Lindsey",
+        "km": 10,
+        "area_km2": 1766.7684986042025,
+        "km_per_100km2": 0.57
+      },
+      {
+        "id": "E07000138",
+        "lad_name": "Lincoln",
+        "km": 13,
+        "area_km2": 35.69027257817078,
+        "km_per_100km2": 36.42
+      },
+      {
+        "id": "E07000139",
+        "lad_name": "North Kesteven",
+        "km": 40.6,
+        "area_km2": 922.4733511482392,
+        "km_per_100km2": 4.4
+      },
+      {
+        "id": "E07000140",
+        "lad_name": "South Holland",
+        "km": 53.2,
+        "area_km2": 750.0709433026581,
+        "km_per_100km2": 7.09
+      },
+      {
+        "id": "E07000141",
+        "lad_name": "South Kesteven",
+        "km": 23.5,
+        "area_km2": 942.5754897443388,
+        "km_per_100km2": 2.49
+      },
+      {
+        "id": "E07000142",
+        "lad_name": "West Lindsey",
+        "km": 67.8,
+        "area_km2": 1155.7328560329745,
+        "km_per_100km2": 5.87
+      },
+      {
+        "id": "E07000143",
+        "lad_name": "Breckland",
+        "km": 128.6,
+        "area_km2": 1305.102744793335,
+        "km_per_100km2": 9.85
+      },
+      {
+        "id": "E07000144",
+        "lad_name": "Broadland",
+        "km": 29.9,
+        "area_km2": 552.0947396095581,
+        "km_per_100km2": 5.42
+      },
+      {
+        "id": "E07000145",
+        "lad_name": "Great Yarmouth",
+        "km": 16.5,
+        "area_km2": 174.276569763031,
+        "km_per_100km2": 9.47
+      },
+      {
+        "id": "E07000146",
+        "lad_name": "King's Lynn and West Norfolk",
+        "km": 123.2,
+        "area_km2": 1439.509279278,
+        "km_per_100km2": 8.56
+      },
+      {
+        "id": "E07000147",
+        "lad_name": "North Norfolk",
+        "km": 38.4,
+        "area_km2": 967.491991189926,
+        "km_per_100km2": 3.97
+      },
+      {
+        "id": "E07000148",
+        "lad_name": "Norwich",
+        "km": 13.7,
+        "area_km2": 38.99772499342346,
+        "km_per_100km2": 35.13
+      },
+      {
+        "id": "E07000149",
+        "lad_name": "South Norfolk",
+        "km": 97.8,
+        "area_km2": 907.6455563204346,
+        "km_per_100km2": 10.78
+      },
+      {
+        "id": "E07000170",
+        "lad_name": "Ashfield",
+        "km": 4.3,
+        "area_km2": 109.54600506895449,
+        "km_per_100km2": 3.93
+      },
+      {
+        "id": "E07000171",
+        "lad_name": "Bassetlaw",
+        "km": 28,
+        "area_km2": 637.7950545764313,
+        "km_per_100km2": 4.39
+      },
+      {
+        "id": "E07000172",
+        "lad_name": "Broxtowe",
+        "km": 6.6,
+        "area_km2": 80.10087425785828,
+        "km_per_100km2": 8.24
+      },
+      {
+        "id": "E07000173",
+        "lad_name": "Gedling",
+        "km": 8.9,
+        "area_km2": 119.97846699086,
+        "km_per_100km2": 7.42
+      },
+      {
+        "id": "E07000174",
+        "lad_name": "Mansfield",
+        "km": 9.4,
+        "area_km2": 76.70539517938232,
+        "km_per_100km2": 12.25
+      },
+      {
+        "id": "E07000175",
+        "lad_name": "Newark and Sherwood",
+        "km": 83.6,
+        "area_km2": 651.3404721364593,
+        "km_per_100km2": 12.84
+      },
+      {
+        "id": "E07000176",
+        "lad_name": "Rushcliffe",
+        "km": 45.1,
+        "area_km2": 409.22376453219607,
+        "km_per_100km2": 11.02
+      },
+      {
+        "id": "E07000177",
+        "lad_name": "Cherwell",
+        "km": 65.3,
+        "area_km2": 588.7289244064026,
+        "km_per_100km2": 11.09
+      },
+      {
+        "id": "E07000178",
+        "lad_name": "Oxford",
+        "km": 22.4,
+        "area_km2": 45.60291268260956,
+        "km_per_100km2": 49.12
+      },
+      {
+        "id": "E07000179",
+        "lad_name": "South Oxfordshire",
+        "km": 63.1,
+        "area_km2": 678.5024374164658,
+        "km_per_100km2": 9.3
+      },
+      {
+        "id": "E07000180",
+        "lad_name": "Vale of White Horse",
+        "km": 31.2,
+        "area_km2": 578.6779012175598,
+        "km_per_100km2": 5.39
+      },
+      {
+        "id": "E07000181",
+        "lad_name": "West Oxfordshire",
+        "km": 79,
+        "area_km2": 714.42228545961,
+        "km_per_100km2": 11.06
+      },
+      {
+        "id": "E07000192",
+        "lad_name": "Cannock Chase",
+        "km": 0,
+        "area_km2": 78.87473471379852,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000193",
+        "lad_name": "East Staffordshire",
+        "km": 30.5,
+        "area_km2": 389.9360834599457,
+        "km_per_100km2": 7.82
+      },
+      {
+        "id": "E07000194",
+        "lad_name": "Lichfield",
+        "km": 27.5,
+        "area_km2": 331.2677486788177,
+        "km_per_100km2": 8.3
+      },
+      {
+        "id": "E07000195",
+        "lad_name": "Newcastle-under-Lyme",
+        "km": 18.8,
+        "area_km2": 210.95087042284396,
+        "km_per_100km2": 8.91
+      },
+      {
+        "id": "E07000196",
+        "lad_name": "South Staffordshire",
+        "km": 1.6,
+        "area_km2": 407.2801760082856,
+        "km_per_100km2": 0.39
+      },
+      {
+        "id": "E07000197",
+        "lad_name": "Stafford",
+        "km": 49,
+        "area_km2": 598.1840986922226,
+        "km_per_100km2": 8.19
+      },
+      {
+        "id": "E07000198",
+        "lad_name": "Staffordshire Moorlands",
+        "km": 58.1,
+        "area_km2": 575.8929353548126,
+        "km_per_100km2": 10.09
+      },
+      {
+        "id": "E07000199",
+        "lad_name": "Tamworth",
+        "km": 0,
+        "area_km2": 30.84123719551849,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000200",
+        "lad_name": "Babergh",
+        "km": 48.1,
+        "area_km2": 595.1160069590454,
+        "km_per_100km2": 8.08
+      },
+      {
+        "id": "E07000202",
+        "lad_name": "Ipswich",
+        "km": 27.2,
+        "area_km2": 39.500711382263184,
+        "km_per_100km2": 68.86
+      },
+      {
+        "id": "E07000203",
+        "lad_name": "Mid Suffolk",
+        "km": 109,
+        "area_km2": 871.0632631099701,
+        "km_per_100km2": 12.51
+      },
+      {
+        "id": "E07000207",
+        "lad_name": "Elmbridge",
+        "km": 9.3,
+        "area_km2": 96.34387076424407,
+        "km_per_100km2": 9.65
+      },
+      {
+        "id": "E07000208",
+        "lad_name": "Epsom and Ewell",
+        "km": 3.9,
+        "area_km2": 34.08804188759613,
+        "km_per_100km2": 11.44
+      },
+      {
+        "id": "E07000209",
+        "lad_name": "Guildford",
+        "km": 33.6,
+        "area_km2": 270.94460594935606,
+        "km_per_100km2": 12.4
+      },
+      {
+        "id": "E07000210",
+        "lad_name": "Mole Valley",
+        "km": 18.5,
+        "area_km2": 258.31222839963533,
+        "km_per_100km2": 7.16
+      },
+      {
+        "id": "E07000211",
+        "lad_name": "Reigate and Banstead",
+        "km": 23.9,
+        "area_km2": 129.1618323686676,
+        "km_per_100km2": 18.5
+      },
+      {
+        "id": "E07000212",
+        "lad_name": "Runnymede",
+        "km": 23.7,
+        "area_km2": 78.02589145610047,
+        "km_per_100km2": 30.37
+      },
+      {
+        "id": "E07000213",
+        "lad_name": "Spelthorne",
+        "km": 9.4,
+        "area_km2": 51.1713074148407,
+        "km_per_100km2": 18.37
+      },
+      {
+        "id": "E07000214",
+        "lad_name": "Surrey Heath",
+        "km": 0,
+        "area_km2": 95.0917907123108,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000215",
+        "lad_name": "Tandridge",
+        "km": 24.8,
+        "area_km2": 248.2274776372986,
+        "km_per_100km2": 9.99
+      },
+      {
+        "id": "E07000216",
+        "lad_name": "Waverley",
+        "km": 26.2,
+        "area_km2": 345.19814499213027,
+        "km_per_100km2": 7.59
+      },
+      {
+        "id": "E07000217",
+        "lad_name": "Woking",
+        "km": 24.3,
+        "area_km2": 63.60929637659454,
+        "km_per_100km2": 38.2
+      },
+      {
+        "id": "E07000218",
+        "lad_name": "North Warwickshire",
+        "km": 0,
+        "area_km2": 284.30679362072,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E07000219",
+        "lad_name": "Nuneaton and Bedworth",
+        "km": 22.2,
+        "area_km2": 78.90576982951355,
+        "km_per_100km2": 28.13
+      },
+      {
+        "id": "E07000220",
+        "lad_name": "Rugby",
+        "km": 31.1,
+        "area_km2": 353.58422930057526,
+        "km_per_100km2": 8.8
+      },
+      {
+        "id": "E07000221",
+        "lad_name": "Stratford-on-Avon",
+        "km": 146.6,
+        "area_km2": 977.8954208178176,
+        "km_per_100km2": 14.99
+      },
+      {
+        "id": "E07000222",
+        "lad_name": "Warwick",
+        "km": 31.7,
+        "area_km2": 282.8715333089447,
+        "km_per_100km2": 11.21
+      },
+      {
+        "id": "E07000223",
+        "lad_name": "Adur",
+        "km": 15.5,
+        "area_km2": 42.068486465324405,
+        "km_per_100km2": 36.84
+      },
+      {
+        "id": "E07000224",
+        "lad_name": "Arun",
+        "km": 14.7,
+        "area_km2": 220.995179163105,
+        "km_per_100km2": 6.65
+      },
+      {
+        "id": "E07000225",
+        "lad_name": "Chichester",
+        "km": 39.3,
+        "area_km2": 786.1866294089165,
+        "km_per_100km2": 5
+      },
+      {
+        "id": "E07000226",
+        "lad_name": "Crawley",
+        "km": 20.2,
+        "area_km2": 44.94527925774384,
+        "km_per_100km2": 44.94
+      },
+      {
+        "id": "E07000227",
+        "lad_name": "Horsham",
+        "km": 37.9,
+        "area_km2": 530.2427930559883,
+        "km_per_100km2": 7.15
+      },
+      {
+        "id": "E07000228",
+        "lad_name": "Mid Sussex",
+        "km": 17.9,
+        "area_km2": 334.0236481136665,
+        "km_per_100km2": 5.36
+      },
+      {
+        "id": "E07000229",
+        "lad_name": "Worthing",
+        "km": 5.1,
+        "area_km2": 32.52015461832809,
+        "km_per_100km2": 15.68
+      },
+      {
+        "id": "E07000234",
+        "lad_name": "Bromsgrove",
+        "km": 35,
+        "area_km2": 216.97464759431455,
+        "km_per_100km2": 16.13
+      },
+      {
+        "id": "E07000235",
+        "lad_name": "Malvern Hills",
+        "km": 23.9,
+        "area_km2": 577.0856030980912,
+        "km_per_100km2": 4.14
+      },
+      {
+        "id": "E07000236",
+        "lad_name": "Redditch",
+        "km": 15.5,
+        "area_km2": 54.25630645803833,
+        "km_per_100km2": 28.57
+      },
+      {
+        "id": "E07000237",
+        "lad_name": "Worcester",
+        "km": 34.9,
+        "area_km2": 33.34652961306,
+        "km_per_100km2": 104.66
+      },
+      {
+        "id": "E07000238",
+        "lad_name": "Wychavon",
+        "km": 110.6,
+        "area_km2": 663.4919134676895,
+        "km_per_100km2": 16.67
+      },
+      {
+        "id": "E07000239",
+        "lad_name": "Wyre Forest",
+        "km": 40.2,
+        "area_km2": 195.43748473212432,
+        "km_per_100km2": 20.57
+      },
+      {
+        "id": "E07000240",
+        "lad_name": "St Albans",
+        "km": 41.7,
+        "area_km2": 161.20662103723907,
+        "km_per_100km2": 25.87
+      },
+      {
+        "id": "E07000241",
+        "lad_name": "Welwyn Hatfield",
+        "km": 30.8,
+        "area_km2": 129.543431313179,
+        "km_per_100km2": 23.78
+      },
+      {
+        "id": "E07000242",
+        "lad_name": "East Hertfordshire",
+        "km": 18.6,
+        "area_km2": 475.6677990787659,
+        "km_per_100km2": 3.91
+      },
+      {
+        "id": "E07000243",
+        "lad_name": "Stevenage",
+        "km": 7.8,
+        "area_km2": 25.96924128279877,
+        "km_per_100km2": 30.04
+      },
+      {
+        "id": "E07000244",
+        "lad_name": "East Suffolk",
+        "km": 219.2,
+        "area_km2": 1260.9641885171204,
+        "km_per_100km2": 17.38
+      },
+      {
+        "id": "E07000245",
+        "lad_name": "West Suffolk",
+        "km": 89.9,
+        "area_km2": 1034.7344490892488,
+        "km_per_100km2": 8.69
+      },
+      {
+        "id": "E08000001",
+        "lad_name": "Bolton",
+        "km": 11.2,
+        "area_km2": 139.78301238964843,
+        "km_per_100km2": 8.01
+      },
+      {
+        "id": "E08000002",
+        "lad_name": "Bury",
+        "km": 25.5,
+        "area_km2": 99.45851420329284,
+        "km_per_100km2": 25.64
+      },
+      {
+        "id": "E08000003",
+        "lad_name": "Manchester",
+        "km": 58.4,
+        "area_km2": 115.6534017666626,
+        "km_per_100km2": 50.5
+      },
+      {
+        "id": "E08000004",
+        "lad_name": "Oldham",
+        "km": 4.8,
+        "area_km2": 142.34498198223878,
+        "km_per_100km2": 3.37
+      },
+      {
+        "id": "E08000005",
+        "lad_name": "Rochdale",
+        "km": 27.5,
+        "area_km2": 158.123788155838,
+        "km_per_100km2": 17.39
+      },
+      {
+        "id": "E08000006",
+        "lad_name": "Salford",
+        "km": 28.4,
+        "area_km2": 97.19727884521484,
+        "km_per_100km2": 29.22
+      },
+      {
+        "id": "E08000007",
+        "lad_name": "Stockport",
+        "km": 45.4,
+        "area_km2": 126.04691020046997,
+        "km_per_100km2": 36.02
+      },
+      {
+        "id": "E08000008",
+        "lad_name": "Tameside",
+        "km": 18.6,
+        "area_km2": 103.1526490049591,
+        "km_per_100km2": 18.03
+      },
+      {
+        "id": "E08000009",
+        "lad_name": "Trafford",
+        "km": 36.2,
+        "area_km2": 106.04208837971495,
+        "km_per_100km2": 34.14
+      },
+      {
+        "id": "E08000010",
+        "lad_name": "Wigan",
+        "km": 10.3,
+        "area_km2": 188.15955864736935,
+        "km_per_100km2": 5.47
+      },
+      {
+        "id": "E08000011",
+        "lad_name": "Knowsley",
+        "km": 18.5,
+        "area_km2": 86.50006075608063,
+        "km_per_100km2": 21.39
+      },
+      {
+        "id": "E08000012",
+        "lad_name": "Liverpool",
+        "km": 48.1,
+        "area_km2": 111.84185516525268,
+        "km_per_100km2": 43.01
+      },
+      {
+        "id": "E08000013",
+        "lad_name": "St. Helens",
+        "km": 0,
+        "area_km2": 136.35699408412933,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E08000014",
+        "lad_name": "Sefton",
+        "km": 60.4,
+        "area_km2": 156.59123305768586,
+        "km_per_100km2": 38.57
+      },
+      {
+        "id": "E08000015",
+        "lad_name": "Wirral",
+        "km": 53.4,
+        "area_km2": 160.92350565410615,
+        "km_per_100km2": 33.18
+      },
+      {
+        "id": "E08000017",
+        "lad_name": "Doncaster",
+        "km": 39,
+        "area_km2": 567.9933661815796,
+        "km_per_100km2": 6.87
+      },
+      {
+        "id": "E08000018",
+        "lad_name": "Rotherham",
+        "km": 60.8,
+        "area_km2": 286.53436767259217,
+        "km_per_100km2": 21.22
+      },
+      {
+        "id": "E08000021",
+        "lad_name": "Newcastle upon Tyne",
+        "km": 30.7,
+        "area_km2": 113.45064197419738,
+        "km_per_100km2": 27.06
+      },
+      {
+        "id": "E08000022",
+        "lad_name": "North Tyneside",
+        "km": 37.9,
+        "area_km2": 82.45679114204407,
+        "km_per_100km2": 45.96
+      },
+      {
+        "id": "E08000023",
+        "lad_name": "South Tyneside",
+        "km": 23.3,
+        "area_km2": 64.43256439006042,
+        "km_per_100km2": 36.16
+      },
+      {
+        "id": "E08000024",
+        "lad_name": "Sunderland",
+        "km": 48.4,
+        "area_km2": 137.37331613526916,
+        "km_per_100km2": 35.23
+      },
+      {
+        "id": "E08000025",
+        "lad_name": "Birmingham",
+        "km": 68.7,
+        "area_km2": 267.76911091684724,
+        "km_per_100km2": 25.66
+      },
+      {
+        "id": "E08000026",
+        "lad_name": "Coventry",
+        "km": 15.9,
+        "area_km2": 98.64950048487091,
+        "km_per_100km2": 16.12
+      },
+      {
+        "id": "E08000027",
+        "lad_name": "Dudley",
+        "km": 10.1,
+        "area_km2": 97.98008858327483,
+        "km_per_100km2": 10.31
+      },
+      {
+        "id": "E08000028",
+        "lad_name": "Sandwell",
+        "km": 24.9,
+        "area_km2": 85.56738576662445,
+        "km_per_100km2": 29.1
+      },
+      {
+        "id": "E08000029",
+        "lad_name": "Solihull",
+        "km": 0.3,
+        "area_km2": 178.29817448802947,
+        "km_per_100km2": 0.17
+      },
+      {
+        "id": "E08000030",
+        "lad_name": "Walsall",
+        "km": 19.3,
+        "area_km2": 104.00376337924196,
+        "km_per_100km2": 18.56
+      },
+      {
+        "id": "E08000031",
+        "lad_name": "Wolverhampton",
+        "km": 16.6,
+        "area_km2": 69.44261815094757,
+        "km_per_100km2": 23.9
+      },
+      {
+        "id": "E08000032",
+        "lad_name": "Bradford",
+        "km": 54.1,
+        "area_km2": 366.388606456192,
+        "km_per_100km2": 14.77
+      },
+      {
+        "id": "E08000033",
+        "lad_name": "Calderdale",
+        "km": 61.6,
+        "area_km2": 363.9619998927765,
+        "km_per_100km2": 16.92
+      },
+      {
+        "id": "E08000034",
+        "lad_name": "Kirklees",
+        "km": 61.1,
+        "area_km2": 408.5515449373474,
+        "km_per_100km2": 14.96
+      },
+      {
+        "id": "E08000035",
+        "lad_name": "Leeds",
+        "km": 102.6,
+        "area_km2": 551.6996274028778,
+        "km_per_100km2": 18.6
+      },
+      {
+        "id": "E08000036",
+        "lad_name": "Wakefield",
+        "km": 31.3,
+        "area_km2": 338.6086954483032,
+        "km_per_100km2": 9.24
+      },
+      {
+        "id": "E08000037",
+        "lad_name": "Gateshead",
+        "km": 47.7,
+        "area_km2": 142.34498492059325,
+        "km_per_100km2": 33.51
+      },
+      {
+        "id": "E08000038",
+        "lad_name": "Barnsley",
+        "km": 83.9,
+        "area_km2": 329.0040865181427,
+        "km_per_100km2": 25.5
+      },
+      {
+        "id": "E08000039",
+        "lad_name": "Sheffield",
+        "km": 73.6,
+        "area_km2": 368.0045136157379,
+        "km_per_100km2": 20
+      },
+      {
+        "id": "E09000001",
+        "lad_name": "City of London",
+        "km": 0,
+        "area_km2": 2.889679528152466,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E09000002",
+        "lad_name": "Barking and Dagenham",
+        "km": 6.2,
+        "area_km2": 36.10138521935272,
+        "km_per_100km2": 17.17
+      },
+      {
+        "id": "E09000003",
+        "lad_name": "Barnet",
+        "km": 0,
+        "area_km2": 86.76703529478455,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E09000004",
+        "lad_name": "Bexley",
+        "km": 17.1,
+        "area_km2": 60.57221511315918,
+        "km_per_100km2": 28.23
+      },
+      {
+        "id": "E09000005",
+        "lad_name": "Brent",
+        "km": 0,
+        "area_km2": 43.2363656387024,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E09000006",
+        "lad_name": "Bromley",
+        "km": 5.5,
+        "area_km2": 150.1269412073822,
+        "km_per_100km2": 3.66
+      },
+      {
+        "id": "E09000007",
+        "lad_name": "Camden",
+        "km": 0,
+        "area_km2": 21.778578404045103,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E09000008",
+        "lad_name": "Croydon",
+        "km": 17,
+        "area_km2": 86.4661125144577,
+        "km_per_100km2": 19.66
+      },
+      {
+        "id": "E09000009",
+        "lad_name": "Ealing",
+        "km": 0,
+        "area_km2": 55.542068065795895,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E09000010",
+        "lad_name": "Enfield",
+        "km": 24.8,
+        "area_km2": 82.1697417557602,
+        "km_per_100km2": 30.18
+      },
+      {
+        "id": "E09000011",
+        "lad_name": "Greenwich",
+        "km": 23.1,
+        "area_km2": 47.31123461999512,
+        "km_per_100km2": 48.83
+      },
+      {
+        "id": "E09000012",
+        "lad_name": "Hackney",
+        "km": 3,
+        "area_km2": 19.04387811959076,
+        "km_per_100km2": 15.75
+      },
+      {
+        "id": "E09000013",
+        "lad_name": "Hammersmith and Fulham",
+        "km": 3.7,
+        "area_km2": 16.4013790278244,
+        "km_per_100km2": 22.56
+      },
+      {
+        "id": "E09000014",
+        "lad_name": "Haringey",
+        "km": 2.2,
+        "area_km2": 29.60618876516724,
+        "km_per_100km2": 7.43
+      },
+      {
+        "id": "E09000015",
+        "lad_name": "Harrow",
+        "km": 0,
+        "area_km2": 50.46427039531708,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E09000016",
+        "lad_name": "Havering",
+        "km": 28.4,
+        "area_km2": 112.33589193946077,
+        "km_per_100km2": 25.28
+      },
+      {
+        "id": "E09000017",
+        "lad_name": "Hillingdon",
+        "km": 12.4,
+        "area_km2": 115.71000833670809,
+        "km_per_100km2": 10.72
+      },
+      {
+        "id": "E09000018",
+        "lad_name": "Hounslow",
+        "km": 0,
+        "area_km2": 55.96211727223969,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E09000019",
+        "lad_name": "Islington",
+        "km": 0,
+        "area_km2": 14.858041711608887,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E09000020",
+        "lad_name": "Kensington and Chelsea",
+        "km": 2.9,
+        "area_km2": 12.125681765296935,
+        "km_per_100km2": 23.92
+      },
+      {
+        "id": "E09000021",
+        "lad_name": "Kingston upon Thames",
+        "km": 2.6,
+        "area_km2": 37.25444192430878,
+        "km_per_100km2": 6.98
+      },
+      {
+        "id": "E09000022",
+        "lad_name": "Lambeth",
+        "km": 2.1,
+        "area_km2": 26.807014502227783,
+        "km_per_100km2": 7.83
+      },
+      {
+        "id": "E09000023",
+        "lad_name": "Lewisham",
+        "km": 10.6,
+        "area_km2": 35.14612088087463,
+        "km_per_100km2": 30.16
+      },
+      {
+        "id": "E09000024",
+        "lad_name": "Merton",
+        "km": 14.6,
+        "area_km2": 37.62403840564728,
+        "km_per_100km2": 38.8
+      },
+      {
+        "id": "E09000025",
+        "lad_name": "Newham",
+        "km": 8,
+        "area_km2": 36.195900842445376,
+        "km_per_100km2": 22.1
+      },
+      {
+        "id": "E09000026",
+        "lad_name": "Redbridge",
+        "km": 0,
+        "area_km2": 56.39613091322327,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "E09000027",
+        "lad_name": "Richmond upon Thames",
+        "km": 17.2,
+        "area_km2": 57.38742034629822,
+        "km_per_100km2": 29.97
+      },
+      {
+        "id": "E09000028",
+        "lad_name": "Southwark",
+        "km": 15.6,
+        "area_km2": 28.877696971076965,
+        "km_per_100km2": 54.02
+      },
+      {
+        "id": "E09000029",
+        "lad_name": "Sutton",
+        "km": 10.8,
+        "area_km2": 43.8463892904892,
+        "km_per_100km2": 24.63
+      },
+      {
+        "id": "E09000030",
+        "lad_name": "Tower Hamlets",
+        "km": 16.3,
+        "area_km2": 19.770868372520447,
+        "km_per_100km2": 82.44
+      },
+      {
+        "id": "E09000031",
+        "lad_name": "Waltham Forest",
+        "km": 4.1,
+        "area_km2": 38.81023182678985,
+        "km_per_100km2": 10.56
+      },
+      {
+        "id": "E09000032",
+        "lad_name": "Wandsworth",
+        "km": 8.5,
+        "area_km2": 34.26186761404419,
+        "km_per_100km2": 24.81
+      },
+      {
+        "id": "E09000033",
+        "lad_name": "Westminster",
+        "km": 3.6,
+        "area_km2": 21.48261147042084,
+        "km_per_100km2": 16.76
+      },
+      {
+        "id": "N09000001",
+        "lad_name": "Antrim and Newtownabbey",
+        "km": 26.5,
+        "area_km2": 728.1865340113296,
+        "km_per_100km2": 3.64
+      },
+      {
+        "id": "N09000002",
+        "lad_name": "Armagh City, Banbridge and Craigavon",
+        "km": 34.5,
+        "area_km2": 1437.0685730778694,
+        "km_per_100km2": 2.4
+      },
+      {
+        "id": "N09000003",
+        "lad_name": "Belfast",
+        "km": 32,
+        "area_km2": 137.71665202510837,
+        "km_per_100km2": 23.24
+      },
+      {
+        "id": "N09000004",
+        "lad_name": "Causeway Coast and Glens",
+        "km": 28.1,
+        "area_km2": 1985.5346707179297,
+        "km_per_100km2": 1.42
+      },
+      {
+        "id": "N09000005",
+        "lad_name": "Derry City and Strabane",
+        "km": 39.1,
+        "area_km2": 1251.241583007797,
+        "km_per_100km2": 3.12
+      },
+      {
+        "id": "N09000006",
+        "lad_name": "Fermanagh and Omagh",
+        "km": 12.3,
+        "area_km2": 3012.114892364385,
+        "km_per_100km2": 0.41
+      },
+      {
+        "id": "N09000007",
+        "lad_name": "Lisburn and Castlereagh",
+        "km": 16.1,
+        "area_km2": 510.4380483216781,
+        "km_per_100km2": 3.15
+      },
+      {
+        "id": "N09000008",
+        "lad_name": "Mid and East Antrim",
+        "km": 6.1,
+        "area_km2": 1061.3554609353905,
+        "km_per_100km2": 0.57
+      },
+      {
+        "id": "N09000009",
+        "lad_name": "Mid Ulster",
+        "km": 0,
+        "area_km2": 1957.293776362448,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "N09000010",
+        "lad_name": "Newry, Mourne and Down",
+        "km": 10.4,
+        "area_km2": 1682.3405967143556,
+        "km_per_100km2": 0.62
+      },
+      {
+        "id": "N09000011",
+        "lad_name": "Ards and North Down",
+        "km": 18.5,
+        "area_km2": 566.4729913971253,
+        "km_per_100km2": 3.27
+      },
+      {
+        "id": "S12000005",
+        "lad_name": "Clackmannanshire",
+        "km": 41.5,
+        "area_km2": 159.1843228031311,
+        "km_per_100km2": 26.07
+      },
+      {
+        "id": "S12000006",
+        "lad_name": "Dumfries and Galloway",
+        "km": 263.7,
+        "area_km2": 6436.564184852181,
+        "km_per_100km2": 4.1
+      },
+      {
+        "id": "S12000008",
+        "lad_name": "East Ayrshire",
+        "km": 4,
+        "area_km2": 1270.3480223410186,
+        "km_per_100km2": 0.31
+      },
+      {
+        "id": "S12000010",
+        "lad_name": "East Lothian",
+        "km": 69,
+        "area_km2": 679.2415182088013,
+        "km_per_100km2": 10.16
+      },
+      {
+        "id": "S12000011",
+        "lad_name": "East Renfrewshire",
+        "km": 0,
+        "area_km2": 174.2472838734131,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "S12000013",
+        "lad_name": "Na h-Eileanan Siar",
+        "km": 0,
+        "area_km2": 3096.6603096374693,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "S12000014",
+        "lad_name": "Falkirk",
+        "km": 56.4,
+        "area_km2": 297.1370537237701,
+        "km_per_100km2": 18.98
+      },
+      {
+        "id": "S12000017",
+        "lad_name": "Highland",
+        "km": 397,
+        "area_km2": 26158.669774955823,
+        "km_per_100km2": 1.52
+      },
+      {
+        "id": "S12000018",
+        "lad_name": "Inverclyde",
+        "km": 32.7,
+        "area_km2": 161.9453115309906,
+        "km_per_100km2": 20.19
+      },
+      {
+        "id": "S12000019",
+        "lad_name": "Midlothian",
+        "km": 23.2,
+        "area_km2": 355.27203287677,
+        "km_per_100km2": 6.53
+      },
+      {
+        "id": "S12000020",
+        "lad_name": "Moray",
+        "km": 76.7,
+        "area_km2": 2237.560483038437,
+        "km_per_100km2": 3.43
+      },
+      {
+        "id": "S12000021",
+        "lad_name": "North Ayrshire",
+        "km": 87.8,
+        "area_km2": 885.2889427998123,
+        "km_per_100km2": 9.92
+      },
+      {
+        "id": "S12000023",
+        "lad_name": "Orkney Islands",
+        "km": 3.2,
+        "area_km2": 1015.0082483517,
+        "km_per_100km2": 0.32
+      },
+      {
+        "id": "S12000026",
+        "lad_name": "Scottish Borders",
+        "km": 64.9,
+        "area_km2": 4739.153668367615,
+        "km_per_100km2": 1.37
+      },
+      {
+        "id": "S12000027",
+        "lad_name": "Shetland Islands",
+        "km": 0,
+        "area_km2": 1468.8302442441102,
+        "km_per_100km2": 0
+      },
+      {
+        "id": "S12000028",
+        "lad_name": "South Ayrshire",
+        "km": 83.7,
+        "area_km2": 1224.36642006884,
+        "km_per_100km2": 6.84
+      },
+      {
+        "id": "S12000029",
+        "lad_name": "South Lanarkshire",
+        "km": 96.3,
+        "area_km2": 1773.8911081638946,
+        "km_per_100km2": 5.43
+      },
+      {
+        "id": "S12000030",
+        "lad_name": "Stirling",
+        "km": 139.2,
+        "area_km2": 2252.5343777160338,
+        "km_per_100km2": 6.18
+      },
+      {
+        "id": "S12000033",
+        "lad_name": "Aberdeen City",
+        "km": 48.9,
+        "area_km2": 185.5727380744629,
+        "km_per_100km2": 26.35
+      },
+      {
+        "id": "S12000034",
+        "lad_name": "Aberdeenshire",
+        "km": 214.2,
+        "area_km2": 6318.005866915177,
+        "km_per_100km2": 3.39
+      },
+      {
+        "id": "S12000035",
+        "lad_name": "Argyll and Bute",
+        "km": 53.2,
+        "area_km2": 7005.3402427126575,
+        "km_per_100km2": 0.76
+      },
+      {
+        "id": "S12000036",
+        "lad_name": "City of Edinburgh",
+        "km": 84.2,
+        "area_km2": 263.394255314743,
+        "km_per_100km2": 31.97
+      },
+      {
+        "id": "S12000038",
+        "lad_name": "Renfrewshire",
+        "km": 37.3,
+        "area_km2": 261.489124223999,
+        "km_per_100km2": 14.26
+      },
+      {
+        "id": "S12000039",
+        "lad_name": "West Dunbartonshire",
+        "km": 34.3,
+        "area_km2": 177.3119773093872,
+        "km_per_100km2": 19.34
+      },
+      {
+        "id": "S12000040",
+        "lad_name": "West Lothian",
+        "km": 77.5,
+        "area_km2": 428.7681885138092,
+        "km_per_100km2": 18.08
+      },
+      {
+        "id": "S12000041",
+        "lad_name": "Angus",
+        "km": 53.9,
+        "area_km2": 2185.041777123321,
+        "km_per_100km2": 2.47
+      },
+      {
+        "id": "S12000042",
+        "lad_name": "Dundee City",
+        "km": 15.3,
+        "area_km2": 59.79977669393921,
+        "km_per_100km2": 25.59
+      },
+      {
+        "id": "S12000045",
+        "lad_name": "East Dunbartonshire",
+        "km": 28.4,
+        "area_km2": 174.4900663646698,
+        "km_per_100km2": 16.28
+      },
+      {
+        "id": "S12000047",
+        "lad_name": "Fife",
+        "km": 222,
+        "area_km2": 1325.1892121400604,
+        "km_per_100km2": 16.75
+      },
+      {
+        "id": "S12000048",
+        "lad_name": "Perth and Kinross",
+        "km": 203.6,
+        "area_km2": 5383.771409263977,
+        "km_per_100km2": 3.78
+      },
+      {
+        "id": "S12000049",
+        "lad_name": "Glasgow City",
+        "km": 53.4,
+        "area_km2": 174.6229312260437,
+        "km_per_100km2": 30.58
+      },
+      {
+        "id": "S12000050",
+        "lad_name": "North Lanarkshire",
+        "km": 34.5,
+        "area_km2": 472.2997896976166,
+        "km_per_100km2": 7.3
+      },
+      {
+        "id": "W06000001",
+        "lad_name": "Isle of Anglesey",
+        "km": 125.8,
+        "area_km2": 715.1994137439347,
+        "km_per_100km2": 17.59
+      },
+      {
+        "id": "W06000002",
+        "lad_name": "Gwynedd",
+        "km": 273.9,
+        "area_km2": 2548.574691287185,
+        "km_per_100km2": 10.75
+      },
+      {
+        "id": "W06000003",
+        "lad_name": "Conwy",
+        "km": 60,
+        "area_km2": 1130.1826844610596,
+        "km_per_100km2": 5.31
+      },
+      {
+        "id": "W06000004",
+        "lad_name": "Denbighshire",
+        "km": 46.7,
+        "area_km2": 838.7124222434693,
+        "km_per_100km2": 5.57
+      },
+      {
+        "id": "W06000005",
+        "lad_name": "Flintshire",
+        "km": 65.1,
+        "area_km2": 439.8308365153199,
+        "km_per_100km2": 14.8
+      },
+      {
+        "id": "W06000006",
+        "lad_name": "Wrexham",
+        "km": 8.6,
+        "area_km2": 503.7706426991577,
+        "km_per_100km2": 1.71
+      },
+      {
+        "id": "W06000008",
+        "lad_name": "Ceredigion",
+        "km": 91.4,
+        "area_km2": 1788.3655192204133,
+        "km_per_100km2": 5.11
+      },
+      {
+        "id": "W06000009",
+        "lad_name": "Pembrokeshire",
+        "km": 218.8,
+        "area_km2": 1618.2573925182685,
+        "km_per_100km2": 13.52
+      },
+      {
+        "id": "W06000010",
+        "lad_name": "Carmarthenshire",
+        "km": 194,
+        "area_km2": 2371.1178020802536,
+        "km_per_100km2": 8.18
+      },
+      {
+        "id": "W06000011",
+        "lad_name": "Swansea",
+        "km": 49.4,
+        "area_km2": 377.6436366104775,
+        "km_per_100km2": 13.08
+      },
+      {
+        "id": "W06000012",
+        "lad_name": "Neath Port Talbot",
+        "km": 118.8,
+        "area_km2": 442.27400665113447,
+        "km_per_100km2": 26.86
+      },
+      {
+        "id": "W06000013",
+        "lad_name": "Bridgend",
+        "km": 41.1,
+        "area_km2": 250.7853047458916,
+        "km_per_100km2": 16.39
+      },
+      {
+        "id": "W06000014",
+        "lad_name": "Vale of Glamorgan",
+        "km": 53,
+        "area_km2": 331.26139489188006,
+        "km_per_100km2": 16
+      },
+      {
+        "id": "W06000015",
+        "lad_name": "Cardiff",
+        "km": 27.4,
+        "area_km2": 142.30398237810135,
+        "km_per_100km2": 19.25
+      },
+      {
+        "id": "W06000016",
+        "lad_name": "Rhondda Cynon Taf",
+        "km": 115.1,
+        "area_km2": 424.1523468331261,
+        "km_per_100km2": 27.14
+      },
+      {
+        "id": "W06000018",
+        "lad_name": "Caerphilly",
+        "km": 99.1,
+        "area_km2": 277.3854932617836,
+        "km_per_100km2": 35.73
+      },
+      {
+        "id": "W06000019",
+        "lad_name": "Blaenau Gwent",
+        "km": 56,
+        "area_km2": 108.72884876937104,
+        "km_per_100km2": 51.5
+      },
+      {
+        "id": "W06000020",
+        "lad_name": "Torfaen",
+        "km": 47.3,
+        "area_km2": 126.24097928884888,
+        "km_per_100km2": 37.47
+      },
+      {
+        "id": "W06000021",
+        "lad_name": "Monmouthshire",
+        "km": 208.1,
+        "area_km2": 850.3129032787818,
+        "km_per_100km2": 24.47
+      },
+      {
+        "id": "W06000022",
+        "lad_name": "Newport",
+        "km": 63,
+        "area_km2": 190.4380033168068,
+        "km_per_100km2": 33.08
+      },
+      {
+        "id": "W06000023",
+        "lad_name": "Powys",
+        "km": 387.9,
+        "area_km2": 5195.305737398269,
+        "km_per_100km2": 7.47
+      },
+      {
+        "id": "W06000024",
+        "lad_name": "Merthyr Tydfil",
+        "km": 50.2,
+        "area_km2": 111.95628358020782,
+        "km_per_100km2": 44.84
+      }
+    ],
+    "data-d12f6e40356906b2e83e5f69ec388353": [
+      {
+        "name": "City of London",
+        "lon": -0.0916620097774295,
+        "lat": 51.51459414597083
+      },
+      {
+        "name": "Barking and Dagenham",
+        "lon": 0.1337720756691289,
+        "lat": 51.54548036090274
+      },
+      {"name": "Barnet", "lon": -0.20973791008773934, "lat": 51.61601240493907},
+      {"name": "Bexley", "lon": 0.14048267259282943, "lat": 51.45894509163039},
+      {"name": "Brent", "lon": -0.26778638111406583, "lat": 51.55877218658398},
+      {"name": "Bromley", "lon": 0.05120411235064451, "lat": 51.37197468993797},
+      {
+        "name": "Camden",
+        "lon": -0.15707925410815354,
+        "lat": 51.546209946179076
+      },
+      {"name": "Croydon", "lon": -0.0873793477952685, "lat": 51.35510716810272},
+      {"name": "Ealing", "lon": -0.3309320756997149, "lat": 51.52262032917211},
+      {
+        "name": "Enfield",
+        "lon": -0.08699541019577976,
+        "lat": 51.651029411973184
+      },
+      {
+        "name": "Greenwich",
+        "lon": 0.0564451786379246,
+        "lat": 51.47271804256396
+      },
+      {
+        "name": "Hackney",
+        "lon": -0.06327101017668037,
+        "lat": 51.552049931983404
+      },
+      {
+        "name": "Hammersmith and Fulham",
+        "lon": -0.22137019233234595,
+        "lat": 51.49635690054242
+      },
+      {
+        "name": "Haringey",
+        "lon": -0.10755904768155873,
+        "lat": 51.59033203197742
+      },
+      {"name": "Harrow", "lon": -0.34128324605743066, "lat": 51.5978638925967},
+      {"name": "Havering", "lon": 0.2211847569503238, "lat": 51.56438526092388},
+      {
+        "name": "Hillingdon",
+        "lon": -0.4456230948742774,
+        "lat": 51.54153941465927
+      },
+      {
+        "name": "Hounslow",
+        "lon": -0.36678475490268125,
+        "lat": 51.46866522263247
+      },
+      {"name": "Islington", "lon": -0.11034913151053, "lat": 51.54840484111182},
+      {
+        "name": "Kensington and Chelsea",
+        "lon": -0.19327154131412938,
+        "lat": 51.50157983374184
+      },
+      {
+        "name": "Kingston upon Thames",
+        "lon": -0.28702121767916206,
+        "lat": 51.38778202156449
+      },
+      {
+        "name": "Lambeth",
+        "lon": -0.11845947937704596,
+        "lat": 51.453320421097565
+      },
+      {
+        "name": "Lewisham",
+        "lon": -0.020179937227551296,
+        "lat": 51.44812292483813
+      },
+      {"name": "Merton", "lon": -0.1971893221891019, "lat": 51.409974715509364},
+      {"name": "Newham", "lon": 0.03639186746694562, "lat": 51.528321818068704},
+      {
+        "name": "Redbridge",
+        "lon": 0.07580975204826719,
+        "lat": 51.585168132367315
+      },
+      {
+        "name": "Richmond upon Thames",
+        "lon": -0.31319864683853,
+        "lat": 51.44206472769008
+      },
+      {
+        "name": "Southwark",
+        "lon": -0.07449726771010325,
+        "lat": 51.47317614391245
+      },
+      {"name": "Sutton", "lon": -0.1772831744101471, "lat": 51.36211723082967},
+      {
+        "name": "Tower Hamlets",
+        "lon": -0.036199912530744754,
+        "lat": 51.51730896714399
+      },
+      {
+        "name": "Waltham Forest",
+        "lon": -0.012711687305765657,
+        "lat": 51.5941500672812
+      },
+      {
+        "name": "Wandsworth",
+        "lon": -0.18712985458574438,
+        "lat": 51.451438905980126
+      },
+      {
+        "name": "Westminster",
+        "lon": -0.1617997448269527,
+        "lat": 51.513929658678684
+      }
+    ]
+  }
+}
