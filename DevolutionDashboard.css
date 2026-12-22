@@ -1,0 +1,560 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  color: #080911;
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+/*+++++++++++++++++++++++++++++++++++++++ 
+GRID CONFIGURATION
+++++++++++++++++++++++++++++++++++++++ */ 
+/*3 column*/
+.layout-grid {
+  display: grid;
+  grid-template-columns: minmax(20px, 1fr) minmax(0, 1200px) minmax(20px, 1fr);
+}
+/*Everything falls in the middle grid by defect*/
+.layout-grid > * {
+  grid-column: 2;
+}
+
+/* +++++++++++++++++++++++++++++++++++++++
+NAV BAR
+  +++++++++++++++++++++++++++++++++++++++ */
+.navbar {
+  position: fixed;          
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-sizing: border-box;
+  z-index: 1000;
+
+  background-color: rgba(255, 255, 255, 0);   /* transparent */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+}
+
+/*Navbar uses the 3 grid */
+.layout-grid .navbar {
+  grid-column: 1 / -1;
+  padding: 5px 20px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: #024473;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+
+/* +++++++++++++++++++++++++++++++++++++++
+  HERO PHOTOGRAPHY
+   +++++++++++++++++++++++++++++++++++++++ */
+
+  .hero {
+    position: relative;
+    box-sizing: border-box;    /* so padding doesn't add to the 100vh */
+    min-height: 100vh;
+    min-height: 100svh;     /* visible height on phones */
+    background-image: url('238A9884.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    }
+/*Hero uses the 3 grid */
+  .layout-grid .hero {
+    grid-column: 1 / -1;
+    padding: 5px 20px;
+    }
+
+  .hero-content {
+    padding-left: 10%;
+    padding-right: 5%;
+    }
+
+/*Header*/
+  .hero-header {
+    font-size: 0.8rem;
+    color: #024473;
+    padding: 1px 1px;
+    line-height: 1.6;
+    font-weight: 300;
+    margin-top: 2px;
+    text-align: left;
+    }
+/*Upper subtitle */
+  .hero-tag {
+    display: inline-block;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 10px 20px;
+    text-align: left;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    }
+
+/*Main title (scales down on small screens)*/
+  .hero h1 {
+    font-size: clamp(2.5rem, 8vw, 5.5rem);
+    font-weight: 700;
+    backdrop-filter: blur(5px);  
+    color: #024473;
+    line-height: 1.1;
+    margin-top: 10px;
+    margin-bottom: 0px;
+    text-align: left;
+    }
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    color: #fff;
+    backdrop-filter: blur(5px);
+    line-height: 1.6;
+    font-weight: 600;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.hero-credit {
+    position: absolute;
+    bottom: 5%;
+    right: 7.5%;
+    font-size: 0.8rem;
+    font-style: italic;
+    color: #024473;
+    }
+
+/* +++++++++++++++++++++++++++++++++++++++
+  BASICS
+   +++++++++++++++++++++++++++++++++++++++ */
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #229399;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+/* We want the headings to be a little bigger than the paragraph text */
+.big { /* This is the class we created in the HTML file, you can use it to style any element */
+  font-size: 2.5em;
+}
+
+h2 {
+  font-size: 1.75em;
+}
+
+.small {
+  font-size: 1.25em;
+}
+
+/* Paragraph */
+p {
+  margin-bottom: 1em;
+  font-weight: 300;
+  text-align: justify;
+}
+
+section {
+  margin-bottom: 2.5em;  /* We want a little more space between sections */
+}
+
+/* Links */
+/* We want the links to be a little more visible  and a different color */
+a {
+  color: #8be8ce;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+  
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/*Chart buttons (used by CC8: not modified)*/
+
+.chart-buttons { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
+
+.chart-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #2f7f9e;
+  border-radius: 999px;
+  background: #fff;
+  color: #2f7f9e;
+  font: inherit;
+  cursor: pointer;
+}
+.chart-btn:hover { background: #eaf4f8; }
+.chart-btn.is-active { background: #2f7f9e; color: #fff; }
+.chart-btn:focus-visible { outline: 3px solid #f4b400; outline-offset: 2px; }
+
+.chart-panel[hidden] { display: none; }  
+
+.chart-panel[hidden] { display: none; }
+
+/* Charts CC1 to CC6: the Vega-Lite chart fills its figure (width: "container").
+   Scoped to .chart-fit so the CC8 charts are not affected. */
+.chart-fit {
+  margin: 1rem 0;
+}
+
+.chart-fit .vega-embed {
+  width: 100%;
+}
+
+/* +++++++++++++++++++++++++++++++++++++++
+  BLOCK - PHOTO/GRAPH + TEXT
+  +++++++++++++++++++++++++++++++++++++++ */
+.block {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.block:last-child {
+  margin-bottom: 0;          /* the section's padding already gives the space */
+}
+
+/* Swaps the sides: text on the left, chart on the right */
+.block--reversed {
+  flex-direction: row-reverse;
+}
+
+.block__media,
+.block__text {
+  min-width: 0;              /* prevents charts/images from overflowing */
+  margin: 0;
+}
+
+/* Chart gets more weight than the text (60/40) */
+.block__media { flex: 3 1 0; }
+.block__text  { flex: 2 1 0; }
+
+.block__media img,
+.block__media iframe {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 0;
+}
+
+.block__media iframe {
+  aspect-ratio: 4 / 3;       /* iframes have no natural height */
+}
+
+/*+++++++++++++++++++++++++++++++++++++++ 
+BUTTOM
+++++++++++++++++++++++++++++++++++++++ */ 
+
+/* CSS */
+.btn {
+  align-items: center;
+  appearance: none;
+  background-color: #fff;
+  border-radius: 24px;
+  border-style: none;
+  box-shadow: rgba(0, 0, 0, .2) 0 3px 5px -1px,rgba(0, 0, 0, .14) 0 6px 10px 0,rgba(0, 0, 0, .12) 0 1px 18px 0;
+  box-sizing: border-box;
+  color: #024473;
+  cursor: pointer;
+  display: inline-flex;
+  fill: currentcolor;
+  font-family: "Google Sans",Roboto,Arial,sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 48px;
+  justify-content: center;
+  letter-spacing: .25px;
+  line-height: normal;
+  max-width: 100%;
+  overflow: visible;
+  padding: 2px 24px;
+  position: relative;
+  text-align: center;
+  text-transform: none;
+  transition: box-shadow 280ms cubic-bezier(.4, 0, .2, 1),opacity 15ms linear 30ms,transform 270ms cubic-bezier(0, 0, .2, 1) 0ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: auto;
+  will-change: transform,opacity;
+  z-index: 0;
+}
+
+.btn:hover {
+  background: #F6F9FE;
+  color: #174ea6;
+  text-decoration: none;
+}
+
+.btn:active {
+  box-shadow: 0 4px 4px 0 rgb(60 64 67 / 30%), 0 8px 12px 6px rgb(60 64 67 / 15%);
+  outline: none;
+}
+
+/* Visible focus ring for keyboard users */
+.btn:focus-visible {
+  outline: 3px solid #4285f4;
+  outline-offset: 2px;
+}
+
+.btn:not(:disabled) {
+  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
+}
+
+.btn:not(:disabled):hover {
+  box-shadow: rgba(60, 64, 67, .3) 0 2px 3px 0, rgba(60, 64, 67, .15) 0 6px 10px 4px;
+}
+
+.btn:not(:disabled):active {
+  box-shadow: rgba(60, 64, 67, .3) 0 4px 4px 0, rgba(60, 64, 67, .15) 0 8px 12px 6px;
+}
+
+.btn:disabled {
+  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
+}
+
+/* +++++++++++++++++++++++++++++++++++++++
+  SECTION NAVIGATION (dots)
+  +++++++++++++++++++++++++++++++++++++++ */
+
+/* Smooth jump to a section, leaving room for the fixed navbar */
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 80px; }
+
+/* Room at the end of the page so the dots never cover the last section */
+.layout-grid { padding-bottom: 5rem; }
+
+.section-nav {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  padding: 10px 18px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border-radius: 999px;
+  box-shadow: rgba(60, 64, 67, .3) 0 1px 3px 0, rgba(60, 64, 67, .15) 0 4px 8px 3px;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+/* Hidden while the hero photo is on screen (the script toggles this class) */
+.section-nav.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.section-nav ul {
+  display: flex;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* The dot */
+.section-nav a {
+  position: relative;
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #7a8a90;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Bigger invisible click area (the dot alone is too small to tap) */
+.section-nav a::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+
+.section-nav a:hover,
+.section-nav a[aria-current="true"] {
+  background: #229399;
+}
+
+.section-nav a[aria-current="true"] {
+  transform: scale(1.35);
+}
+
+.section-nav a:focus-visible {
+  outline: 3px solid #f4b400;
+  outline-offset: 3px;
+}
+
+/* Section name: appears above the dot on hover or keyboard focus */
+.section-nav__label {
+  position: absolute;
+  bottom: calc(100% + 16px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #080911;
+  color: #fff;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+.section-nav a:focus-visible .section-nav__label {
+  opacity: 1;
+}
+
+/* Only on devices with a real mouse: on touch screens "hover" sticks after a tap */
+@media (hover: hover) {
+  .section-nav a:hover .section-nav__label {
+    opacity: 1;
+  }
+}
+
+/* Touch screens: more space between dots so each one is easy to tap */
+@media (pointer: coarse) {
+  .section-nav ul { gap: 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .section-nav a,
+  .section-nav__label { transition: none; }
+}
+
+/* +++++++++++++++++++++++++++++++++++++++
+  FULL-SCREEN SECTIONS
+  +++++++++++++++++++++++++++++++++++++++ */
+
+/* The page itself can never scroll sideways */
+html {
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+/* Every section with an id is at least as tall as the screen, except the hero (already full-screen)
+   and CC8 (not modified). A new section only needs an id to follow this layout.
+   min-height (not height): a longer section simply grows.
+   100svh = visible height on phones (without the browser bars); 100vh is the fallback. */
+section[id]:not(#hero, #cc8) {
+  min-height: 100vh;
+  min-height: 100svh;
+  box-sizing: border-box;
+  padding: 5rem 0;             /* clears the fixed navbar (top) and the dots (bottom) */
+  margin-bottom: 0;            /* sections touch each other: no gap that mixes them */
+  scroll-margin-top: 0;        /* the section's top edge lands on the top of the screen */
+
+  /* One column that can shrink: wide content (charts) can't make the section wider.
+     Content is centred vertically when it is shorter than the screen. */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+}
+
+/* +++++++++++++++++++++++++++++++++++++++
+  PHONES
+  +++++++++++++++++++++++++++++++++++++++ */
+@media (max-width: 700px) {
+  /* Navbar: logo and buttons stack instead of overflowing the screen */
+  .layout-grid .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem 1rem;
+    padding: 8px 12px;
+  }
+
+  .logo {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .navbar ul {
+    gap: 0.6rem;
+  }
+
+  .btn {
+    height: 36px;
+    padding: 2px 16px;
+    font-size: 13px;
+  }
+
+  /* More room at the top for the taller navbar */
+  section[id]:not(#hero, #cc8) {
+    padding: 6.5rem 0 4.5rem;
+  }
+
+  /* Hero */
+  .hero-content {
+    padding: 0 6%;
+  }
+
+  .hero-tag {
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    padding: 8px 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 1.15rem;
+  }
+
+  .hero-credit {
+    left: 20px;
+    right: 20px;
+    bottom: 4%;
+    text-align: right;
+  }
+
+  h2 { font-size: 1.5em; }
+
+  /* Blocks: stack, chart always on top; align-items: stretch so charts use the full width */
+  .block,
+  .block--reversed {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .block__media,
+  .block__text {
+    flex: 1 1 auto;          /* flex-basis 0 is unreliable in a column */
+  }
+}
