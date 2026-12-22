@@ -97,7 +97,7 @@ NAV BAR
 /*Header*/
   .hero-header {
     font-size: 0.8rem;
-    color: #024473;
+    color: #6a7302;
     padding: 1px 1px;
     line-height: 1.6;
     font-weight: 300;
@@ -125,7 +125,7 @@ NAV BAR
     font-size: clamp(2.5rem, 8vw, 5.5rem);
     font-weight: 700;
     backdrop-filter: blur(5px);  
-    color: #024473;
+    color: #6a7302;
     line-height: 1.1;
     margin-top: 10px;
     margin-bottom: 0px;
@@ -157,7 +157,7 @@ NAV BAR
 
 /* Headings */
 h1, h2, h3, h4, h5, h6 {
-  color: #229399;
+  color: #6a7302;
   margin-top: 24px;
   margin-bottom: 16px;
   font-weight: 600;
