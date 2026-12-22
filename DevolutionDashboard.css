@@ -62,7 +62,7 @@ NAV BAR
 }
 
 .navbar a {
-  color: #024473;
+  color: #e8c00e;
   text-decoration: none;
   transition: color 0.3s ease;
 }
@@ -97,11 +97,13 @@ NAV BAR
 /*Header*/
   .hero-header {
     font-size: 0.8rem;
-    color: #6a7302;
+    color: #e8c00e;
+    position: relative;
+    top: 40px; 
     padding: 1px 1px;
     line-height: 1.6;
     font-weight: 300;
-    margin-top: 2px;
+    margin-top: 20px;
     text-align: left;
     }
 /*Upper subtitle */
@@ -125,7 +127,7 @@ NAV BAR
     font-size: clamp(2.5rem, 8vw, 5.5rem);
     font-weight: 700;
     backdrop-filter: blur(5px);  
-    color: #6a7302;
+    color: #e8c00e;
     line-height: 1.1;
     margin-top: 10px;
     margin-bottom: 0px;
@@ -148,7 +150,7 @@ NAV BAR
     right: 7.5%;
     font-size: 0.8rem;
     font-style: italic;
-    color: #024473;
+    color: #e8c00e;
     }
 
 /* +++++++++++++++++++++++++++++++++++++++
