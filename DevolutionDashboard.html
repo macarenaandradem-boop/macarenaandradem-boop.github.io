@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Macarena Andrade Muñoz - UK Devolution Dashboard (CC6. Loops) for PP434 Automated Data Visualisation for Policymaking -->
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Macarena Andrade M. - UK Devolution Dashboard</title>
+
+    <!-- Same stylesheet as the portfolio page -->
+    <link rel="stylesheet" type="text/css" href="portafolio.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+    <!-- The only styling added on top of portafolio.css: the 3x2 chart grid.
+         You can move these rules into portafolio.css if you prefer. -->
+    <style>
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));   /* 3 columns x 2 rows on desktop */
+            gap: 1.5rem;
+        }
+        .dashboard-cell { min-width: 0; }                         /* lets charts shrink inside the grid */
+        .dashboard-note { margin-top: 0.5rem; font-size: 0.9rem; }
+        .series-list { padding-left: 1.2rem; }
+
+        @media (max-width: 1000px) {                              /* tablets: 2 columns x 3 rows */
+            .dashboard-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 640px) {                               /* phones: 1 column */
+            .dashboard-grid { grid-template-columns: minmax(0, 1fr); }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="layout-grid">
+
+        <!-- Navigation bar (same as the other pages, plus a link to this page) -->
+        <nav class="navbar">
+            <div class="logo">
+                Macarena Andrade Muñoz |
+                <a href="https://www.linkedin.com/in/macarena-andrade-muñoz">LinkedIn</a> |
+                <a href="https://www.github.com/macarenaandradem-boop">GitHub</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="https://macarenaandradem-boop.github.io/landing.html" class="btn">Landing</a></li>
+                <li><a href="https://macarenaandradem-boop.github.io/index.html" class="btn">Project</a></li>
+                <li><a href="https://macarenaandradem-boop.github.io/DevolutionDashboard.html" class="btn">Dashboard</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero section -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <p class="hero-tag">PP434 - Automated Data Visualisation for Policymaking - London School of Economics and Political Science</p>
+                <h1>UK Devolution Dashboard</h1>
+                <p class="hero-subtitle">CC6. Loops</p>
+            </div>
+            <span class="hero-credit">
+                Torres del Paine Conservation Reserve, Chile. Image: Macarena Andrade Muñoz (2026)
+                <a href="https://www.instagram.com/mandramu.photography/" target="_blank" rel="noopener" aria-label="Instagram: mandramu.photography">
+                    <i class="fa-brands fa-instagram" style="font-size: 24px;"></i>
+                </a>
+            </span>
+        </section>
+
+        <!-- ======== CC6: introduction ======== -->
+        <section id="cc6">
+            <div class="chart-description">
+                <h2> CC6. Loops. Build a UK devolution dashboard </h2>
+                <h3> [Title of your dashboard] </h3>
+                <!-- TODO: say which option you chose:
+                     (a) 6 series for the same devolved region, or (b) the same series for 6 different regions.
+                     Charts must be time series and focus on the regions you specify. -->
+                <p> [Which devolved region(s) you cover, which topic(s), and why you chose them.] </p>
+            </div>
+        </section>
+
+        <!-- ======== 1st point: batch download with a loop (Python) ======== -->
+        <section id="cc6-data">
+            <div class="chart-description">
+                <h2> 1st point. Batch download with a loop </h2>
+                <h3> [Where the data comes from] </h3>
+                <p> [Describe the data source(s) and how the Python loop downloads the six series as JSON files.
+                    Mention where the files are stored: your GitHub repository, used as "raw" files.] </p>
+
+                <!-- TODO: one line per series, linking to its raw JSON file on GitHub -->
+                <ul class="series-list">
+                    <li> [Series 1: name, unit, period] - <a href="#">raw JSON</a> </li>
+                    <li> [Series 2: name, unit, period] - <a href="#">raw JSON</a> </li>
+                    <li> [Series 3: name, unit, period] - <a href="#">raw JSON</a> </li>
+                    <li> [Series 4: name, unit, period] - <a href="#">raw JSON</a> </li>
+                    <li> [Series 5: name, unit, period] - <a href="#">raw JSON</a> </li>
+                    <li> [Series 6: name, unit, period] - <a href="#">raw JSON</a> </li>
+                </ul>
+
+                <!-- TODO: replace "#" with the link to your Colab notebook. It must be publicly accessible
+                     (Share > General access > Anyone with the link). -->
+                <p> See the data analysis in <a href="#">Colab</a>. </p>
+            </div>
+        </section>
+
+        <!-- ======== 2nd point: dashboard with the six charts, embedded by a loop (JavaScript) ======== -->
+        <section id="cc6-dashboard">
+            <div class="chart-description">
+                <h2> 2nd point. Dashboard </h2>
+                <h3> [What the six charts show together] </h3>
+                <p> [Short explanation of the dashboard and what a reader should take from it.] </p>
+                <p> Technical note: the six charts are embedded by one function that is written once and called inside a loop. </p>
+            </div>
+
+            <!-- Grid of six charts: 3 columns x 2 rows (see the CSS above).
+                 Each figure has an id; the JavaScript loop below embeds one chart in each. -->
+            <div class="dashboard-grid">
+                <div class="dashboard-cell">
+                    <figure class="chart-fit" id="DevChart1"></figure>
+                    <p class="dashboard-note"> [Chart 1: one-line description] </p>
+                </div>
+                <div class="dashboard-cell">
+                    <figure class="chart-fit" id="DevChart2"></figure>
+                    <p class="dashboard-note"> [Chart 2: one-line description] </p>
+                </div>
+                <div class="dashboard-cell">
+                    <figure class="chart-fit" id="DevChart3"></figure>
+                    <p class="dashboard-note"> [Chart 3: one-line description] </p>
+                </div>
+                <div class="dashboard-cell">
+                    <figure class="chart-fit" id="DevChart4"></figure>
+                    <p class="dashboard-note"> [Chart 4: one-line description] </p>
+                </div>
+                <div class="dashboard-cell">
+                    <figure class="chart-fit" id="DevChart5"></figure>
+                    <p class="dashboard-note"> [Chart 5: one-line description] </p>
+                </div>
+                <div class="dashboard-cell">
+                    <figure class="chart-fit" id="DevChart6"></figure>
+                    <p class="dashboard-note"> [Chart 6: one-line description] </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Section navigation: one dot per section, fixed at the bottom.
+         The text inside each link is the label shown on hover/focus. -->
+    <nav class="section-nav" aria-label="Page sections">
+        <ul>
+            <li><a href="#cc6"><span class="section-nav__label">CC6. Loops</span></a></li>
+            <li><a href="#cc6-data"><span class="section-nav__label">1st point. Batch download</span></a></li>
+            <li><a href="#cc6-dashboard"><span class="section-nav__label">2nd point. Dashboard</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- Section navigation (dots). Separate script so it works even if the chart libraries fail to load -->
+    <script>
+        const sectionNav = document.querySelector(".section-nav");
+        const navLinks = document.querySelectorAll(".section-nav a");
+        const navSections = [...navLinks]
+            .map(link => document.querySelector(link.getAttribute("href")))
+            .filter(Boolean);
+        const heroSection = document.getElementById("hero");
+
+        function setActiveDot(sectionId) {
+            navLinks.forEach(link => {
+                if (link.getAttribute("href") === `#${sectionId}`) {
+                    link.setAttribute("aria-current", "true");
+                } else {
+                    link.removeAttribute("aria-current");
+                }
+            });
+        }
+
+        function updateNavigation() {
+            // The dots stay hidden while the hero photo fills the screen
+            const inHero = heroSection.getBoundingClientRect().bottom > window.innerHeight * 0.6;
+            sectionNav.classList.toggle("is-hidden", inHero);
+
+            // The current section is the last one whose top has passed 40% of the screen height.
+            // At the very bottom of the page the last section is selected, so a short final section still works.
+            const line = window.innerHeight * 0.4;
+            const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+            let current = atBottom ? navSections[navSections.length - 1] : null;
+
+            if (!atBottom) {
+                navSections.forEach(section => {
+                    if (section.getBoundingClientRect().top <= line) current = section;
+                });
+            }
+            setActiveDot(current ? current.id : null);
+        }
+
+        window.addEventListener("scroll", updateNavigation, { passive: true });
+        window.addEventListener("resize", updateNavigation);
+        updateNavigation();
+    </script>
+
+    <script>
+        // ---------- Dashboard charts ----------
+        // Specs (Vega-Lite JSON) are stored in the GitHub repo. Edit the file names to match yours.
+        const BASE_URL = "https://raw.githubusercontent.com/macarenaandradem-boop/macarenaandradem-boop.github.io/refs/heads/main/";
+
+        const dashboardCharts = [
+            { id: "DevChart1", file: "devolution_chart1.json" },   // [series 1]
+            { id: "DevChart2", file: "devolution_chart2.json" },   // [series 2]
+            { id: "DevChart3", file: "devolution_chart3.json" },   // [series 3]
+            { id: "DevChart4", file: "devolution_chart4.json" },   // [series 4]
+            { id: "DevChart5", file: "devolution_chart5.json" },   // [series 5]
+            { id: "DevChart6", file: "devolution_chart6.json" }    // [series 6]
+        ];
+
+        const views = {};
+
+        // Charts made of several panels (concat, facet, repeat, row/column) don't support width: "container"
+        const MULTI_VIEW_KEYS = ["hconcat", "vconcat", "concat", "facet", "repeat"];
+
+        function isMultiView(spec) {
+            const encoding = spec.encoding || {};
+            return MULTI_VIEW_KEYS.some(key => key in spec)
+                || "row" in encoding || "column" in encoding || "facet" in encoding;
+        }
+
+        // Multiplies every fixed width in a spec by k (also inside nested panels, but never the data)
+        function scaleWidths(node, k) {
+            if (Array.isArray(node)) {
+                node.forEach(item => scaleWidths(item, k));
+            } else if (node && typeof node === "object") {
+                ["width", "continuousWidth", "discreteWidth"].forEach(key => {
+                    if (typeof node[key] === "number") {
+                        node[key] = Math.max(20, Math.floor(node[key] * k));
+                    } else if (key === "width" && node[key] && typeof node[key].step === "number") {
+                        node[key].step = Math.max(3, Math.floor(node[key].step * k));
+                    }
+                });
+                Object.entries(node).forEach(([key, value]) => {
+                    if (key !== "data" && key !== "datasets") scaleWidths(value, k);
+                });
+            }
+        }
+
+        // Embeds a multi-panel chart and shrinks its panels until it fits inside its column
+        async function embedToFit(id, spec) {
+            const target = document.getElementById(id);
+            let result = await vegaEmbed(target, spec);
+
+            for (let attempt = 0; attempt < 5; attempt++) {
+                const box = target.querySelector(".vega-embed");
+                const drawing = target.querySelector("canvas, svg.marks");
+                if (!box || !drawing) break;
+
+                const available = box.clientWidth - parseFloat(getComputedStyle(box).paddingRight);
+                const rendered = drawing.getBoundingClientRect().width;
+                if (available < 100 || rendered <= available) break;
+
+                scaleWidths(spec, (available / rendered) * 0.97);
+                result.finalize();
+                result = await vegaEmbed(target, spec);
+            }
+            return result;
+        }
+
+        // The embed function: written ONCE, called six times by the loop below
+        async function renderChart(id, file) {
+            try {
+                const response = await fetch(BASE_URL + file);
+                if (!response.ok) throw new Error(`HTTP ${response.status} for ${file}`);
+                const spec = await response.json();
+                let result;
+
+                // On phones, put legends below the chart so the plot keeps its width
+                if (window.innerWidth < 700) {
+                    spec.config = spec.config || {};
+                    spec.config.legend = Object.assign({}, spec.config.legend, { orient: "bottom" });
+                }
+
+                if (isMultiView(spec)) {
+                    result = await embedToFit(id, spec);
+                } else {
+                    // Fill the container instead of using the fixed width saved in the JSON
+                    spec.width = "container";
+                    spec.autosize = { type: "fit", contains: "padding" };
+                    result = await vegaEmbed(`#${id}`, spec);
+                }
+                views[id] = result.view;
+            } catch (error) {
+                console.error(`Chart ${id} failed to load:`, error);
+                document.getElementById(id).textContent = "This chart is not available yet.";
+            }
+        }
+
+        // THE LOOP: iterates once per chart (six times) and embeds each one
+        for (const chart of dashboardCharts) {
+            renderChart(chart.id, chart.file);
+        }
+
+        // Re-measure the charts when the window changes size
+        window.addEventListener("resize", () => {
+            Object.values(views).forEach(view => view.resize().runAsync());
+        });
+    </script>
+</body>
+
+</html>
